@@ -39,6 +39,7 @@ If you're using one of the following application technologies please read the re
 * [[Sinatra Integration]]
 * [[Ramaze Integration]]
 * [[Webby Integration]]
+* [[nanoc Integration]]
 
 If you're using compass stand-alone:
 
