@@ -1,27 +1,3 @@
-h2. Importing
+h1. This Page Has Moved
 
-You can include the liquid grid (let's say in application.sass) like:
-<pre><code>
-@import blueprint/modules/liquid.sass
-+blueprint-liquid-grid
-</code></pre>
-
-h2. Usage
-
-The original liquid grid documentation is "here":http://groups.google.com/group/blueprintcss/msg/d7171a8bef20b9a2.
-
-According to the author, if the 24 column grid layout is preserved, the css for liquid or fixed layouts can be the same.
-
-bq. If you stick with Base 24, you can literally  use the exact same liquid.css file with every project and only have to toggle the .container  width value to switch from fixed to liquid layouts. 
-
-h3. Examples
-
-By default the container takes  80% of the canvas, you can reset it by:
-<pre><code>
-.container
-  width: 99%
-</code></pre>
-
-h2. Discussion
-
-There is a "discussion of this module":http://groups.google.com/group/compass-users/browse_thread/thread/ec0da934c4da0511 on the Compass Google Group (why not join?!) 
+Please go here: "http://compass-style.org/docs/reference/blueprint/liquid/":http://compass-style.org/docs/reference/blueprint/liquid/
