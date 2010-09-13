@@ -35,6 +35,7 @@ Style mixins provide styles that can be mixed into any selector.
 | %{white-space:nowrap;}@+colspacer@% | Mixin to an @hr@ that should span the column containing it but not be visible (adds vertical space) |
 
 h2. Constants
+
 | *Name* | *Overridable?* | *Default Value* | *Description* |
 | %{white-space:nowrap;}@!layout_grid_columns@% | No | 24 | The number of grid units within a container. |
 | %{white-space:nowrap;}@!layout_grid_width@% | No | 30px | The width of a grid unit less the grid margin |
