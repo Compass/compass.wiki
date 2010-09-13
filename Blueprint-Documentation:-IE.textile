@@ -1,17 +1,3 @@
-h2. Basics
+h1. This Page Has Moved
 
-This applies some styles that are useful for combat with Internet Explorer. They are not cure-alls, but serve as very helpful pointers. Make sure you read the source code.
-
-h2. Source
-
-"Blueprint IE Mixin":http://github.com/chriseppstein/compass/blob/master/frameworks/blueprint/stylesheets/blueprint/_ie.sass
-
-h2. Importing
-
-To import the IE stylesheet:
-
-<pre><code>	
-<!--[if IE]>
-  <link rel="stylesheet" href="static/compass/stylesheets/ie.css" type="text/css" media="screen" title="no title" charset="utf-8">
-<![endif]-->
-</code></pre>
+Please go to: "http://compass-style.org/docs/reference/blueprint/ie/":http://compass-style.org/docs/reference/blueprint/ie/
