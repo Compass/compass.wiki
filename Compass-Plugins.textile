@@ -5,6 +5,7 @@ For instructions on how to install a plugin, please refer to the individual plug
 h1. Released Plugins
 
 * "960.gs":http://github.com/chriseppstein/compass-960-plugin
+* "Baseline":http://github.com/tdreyno/compass-baseline
 * "Compass Colors":http://github.com/chriseppstein/compass-colors
 * "Drupal Zen":http://github.com/bangpound/compass-drupal-zen-plugin
 * "GraphPaper":http://github.com/alexcabrera/graphpaper
