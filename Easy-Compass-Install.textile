@@ -8,5 +8,6 @@ It's as easy as _1, 2, 3!_
 config.gem "compass"</b>
 
 2. Run <b>rake gems:install</b>
-
-2. Then <b>compass --rails .</b>
+<notextile>
+3. Then <b>compass --rails .</b>
+</notextile>
