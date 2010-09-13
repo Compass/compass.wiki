@@ -1,0 +1,18 @@
+h2. Source
+
+See the "Blueprint link Icons Pattern":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/templates/link_icons.
+
+h2. Notes
+
+This is used to automatically add images to a document that links to certain types of files (See the image names and source code to determine which images can be used).
+
+h2. Images used
+
+'link_icons/doc.png'
+image 'link_icons/email.png'
+image 'link_icons/external.png'
+image 'link_icons/feed.png'
+image 'link_icons/im.png'
+image 'link_icons/pdf.png'
+image 'link_icons/visited.png'
+image 'link_icons/xls.png'
