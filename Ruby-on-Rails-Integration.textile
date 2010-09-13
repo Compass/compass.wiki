@@ -4,3 +4,5 @@ cd your-rails-project
 compass --rails
 </code>
 </pre>
+
+Note: This is *Not Implemented* yet.
