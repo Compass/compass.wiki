@@ -27,4 +27,8 @@ If you don't have git installed, you can just "download an archive":http://githu
 
 h2. Learn Sass
 
-If you don't yet know Sass, please take the time to read through the documentation:http://haml.hamptoncatlin.com/docs/rdoc/classes/Sass.html. 
+If you don't yet know Sass, please take the time to read through the "documentation":http://haml.hamptoncatlin.com/docs/rdoc/classes/Sass.html.
+
+h2. Syntax Highlighting
+
+A complete "list of Syntax Highlighting tools":http://groups-beta.google.com/group/haml/web/syntax-highlighting for Sass.
