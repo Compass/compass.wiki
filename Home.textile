@@ -30,6 +30,7 @@ Code less, do more. Wickedly cool<span style="position: relative">.<span style="
 h2{clear:both}. Want _maintainable_, *semantic* CSS? Compass will show you the way.
 
 * [[Getting Started]] - Download, Install, and set up your first project in minutes.
+* [[Configuration Reference]] - Complete details on the compass configuration file and available options.
 * [[Supported Frameworks]] - Summary of each supported framework, ported version, status, etc.
 ** [[Compass Core Documentation]]
 ** [[Blueprint Documentation]]
