@@ -10,6 +10,8 @@ To import the Compass Reset Module to any Sass File:
 </code>
 </pre>
 
+This will automatically add reset styles to the generated css.
+
 h2. Style Mixins
 
 Style mixins provide styles that can be mixed into any selector.
