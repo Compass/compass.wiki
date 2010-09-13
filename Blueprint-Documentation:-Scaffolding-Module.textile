@@ -4,7 +4,7 @@ See the "Blueprint Scaffolding Module":http://github.com/chriseppstein/compass/t
 
 h2. Importing
 
-To import the Blueprint Colors Module to any Sass File:
+To import the Blueprint Scaffolding Module to any Sass File:
 
 <pre><code>@import blueprint/modules/scaffolding.sass</code></pre>
 
