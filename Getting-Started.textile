@@ -1,7 +1,11 @@
+h2. Important Note
+
+Compass is using some very new features of Sass. You need to install the lastest haml code to run Compass.
+
 h2. Install Dependencies
 
 # Ruby - How to "install Ruby":http://www.google.com/search?q=install+ruby is outside the scope of this document. But it's really easy so don't let not having it deter you. 
-# Sass - Sass is part of the Ruby-based project called "Haml":http://haml.hamptoncatlin.com/download/. Compass is using some very new features of Sass. You'll need their lastest code to run Compass.
+# Sass - Sass is part of the Ruby-based project called "Haml":http://haml.hamptoncatlin.com/download/. 
 
 <pre>
 <code>
