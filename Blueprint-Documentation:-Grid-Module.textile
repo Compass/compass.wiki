@@ -22,4 +22,22 @@ Style mixins provide styles that can be mixed into any selector.
 
 | *Mixin* | *Description* |
 | %{white-space:nowrap;}@+container@% | Defines the selector as container of columns. |
-| %{white-space:nowrap;}@+column(n[, last])@% | Defines the selector as a column. The first argument is the number of grid columns to span and the second argument is a boolean that indicates whether the column is the last in the current row. E.g. @+column(12)@ or @+column(8, true)@|
+| %{white-space:nowrap;}@+column(n[, last])@% | Defines the selector as a column. The first argument is the number of grid units to span and the second argument is a boolean that indicates whether the column is the last in the current row. E.g. @+column(12)@ or @+column(8, true)@ |
+| %{white-space:nowrap;}@+span(n[, last])@% | Defines the selector as spanning @n@ grid units in width without bringing along the other column styles. This is useful on non div elements where alignment is required but floating is not. The first argument is the number of grid units to span and the second argument is a boolean that indicates whether the column is the last in the current row. E.g. @+span(12)@ or @+span(8, true)@ |
+| %{white-space:nowrap;}@+last@% | Declares a column is the last column in its row. This mixin is useful when you need to apply last styles separately from the column declaration. E.g. @+last@ |
+| %{white-space:nowrap;}@+append(n)@% | Appends n grid units to the right of the column. E.g. @+append(2)@ |
+| %{white-space:nowrap;}@+prepend(n)@% | Prepends n grid units to the left of the column. E.g. @+prepend(2)@ |
+| %{white-space:nowrap;}@+pull(n)@% | Move a column @n@ grid units to the left. E.g. @+pull(2)@ |
+| %{white-space:nowrap;}@+push(n)@% | Move a column @n@ grid units to the right. E.g. @+push(2)@ |
+| %{white-space:nowrap;}@+border@% | Border on right hand side of a column. |
+| %{white-space:nowrap;}@+colborder@% | Border on right hand side of a column. Consumes one grid unit. |
+| %{white-space:nowrap;}@+colruler@% | Mixin to an @hr@ that should span the column containing it. |
+| %{white-space:nowrap;}@+colspacer@% | Mixin to an @hr@ that should span the column containing it but not be visible (adds vertical space) |
+
+h2. Constants
+| *Name* | *Overridable?* | *Default Value* | *Description* |
+| %{white-space:nowrap;}@!layout_grid_columns@% | No | 24 | The number of grid units within a container. |
+| %{white-space:nowrap;}@!layout_grid_width@% | No | 30px | The width of a grid unit less the grid margin |
+| %{white-space:nowrap;}@!layout_grid_margin@% | No | 10px | The width of a grid margin |
+| %{white-space:nowrap;}@!layout_grid_outer_width@% | No | 40px | The width of a grid unit |
+| %{white-space:nowrap;}@!layout_grid_size@% | No | 950px | The width of a grid container |
