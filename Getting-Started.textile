@@ -1,14 +1,14 @@
 h2. Downloading
 
-# Click the "Download" Button on the "Compass Main Page"[http://github.com/chriseppstein/compass/tree/master].
+# Click the "Download" Button on the "Compass Main Page":http://github.com/chriseppstein/compass/tree/master.
 # Choose a file format
 # Unpack the downloaded file
 
 h2. Installing
 
 h3. Dependencies
-# Ruby - How to "install Ruby"[http://www.google.com/search?q=install+ruby] is outside the scope of this document. But it's really easy so don't let not having it deter you. 
-# Sass - Sass is part of the Ruby-based project called "Haml"[http://haml.hamptoncatlin.com/download/]. Compass is using some very new features of Sass. You'll need their lastest code to run Compass.
+# Ruby - How to "install Ruby":http://www.google.com/search?q=install+ruby is outside the scope of this document. But it's really easy so don't let not having it deter you. 
+# Sass - Sass is part of the Ruby-based project called "Haml":http://haml.hamptoncatlin.com/download/. Compass is using some very new features of Sass. You'll need their lastest code to run Compass.
 @git clone git://github.com/nex3/haml.git
 cd haml
 rake install@
