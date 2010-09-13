@@ -11,8 +11,7 @@ for existing application, use the application template rake task:
 You can also set the environment variable NO_SUDO to true to disable sudo usage in the script
 <code>$ rake rails:template LOCATION=http://compass-style.org/rails/installer NO_SUDO=true</code>
 
-If you have an existing application, and are already using Haml, and don't want to use the application template (which tries to install Haml for you), you can manually use the command that the 'rake rails:template' task uses:
-<code>$ compass --rails -f blueprint . --css-dir=public/stylesheets/compiled --sass-dir=app/stylesheets</code>
+If you have an existing application, and are already using Haml, and don't want to use the application template (which tries to install Haml for you), you can manually install compass by "following these directions":http://compass-style.org/docs/
 
 h2. Screencast!
 
@@ -21,4 +20,6 @@ Having issues? Watch this quick screencast on how to set everything up:
 
 h2. Rails Pre-2.3:
 
-Please follow the instructions found at "Compass Sample Rails Application":http://github.com/chriseppstein/compass-rails-sample-application
+Please follow "these instructions":http://compass-style.org/docs/
+
+Compass does not support Rails before 2.2.
