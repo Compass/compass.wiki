@@ -15,6 +15,7 @@ h1. Released Plugins
 h2. Sass Libraries
 
 * "Handcrafted Rounded Corners":http://github.com/handcrafted/handcrafted-compass-mixins/blob/master/_border-radius.sass
+* "Ntreadway JQuery tools tabs":http://github.com/ntreadway/JQuery.tools.tabs.sass
 
 h2. Plugins that are Works-In-Progress
 
