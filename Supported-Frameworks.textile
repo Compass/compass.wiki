@@ -1,5 +1,5 @@
 | *Framework* | *Version* | *Status* | *Homepage* | *Documentation* |
-| Compass Core | N/A | Alpha | "http://compass-style.org":http://github.com/chriseppstein/compass | [[Compass Core Documentation]] |
+| Compass Core | N/A | Alpha | "http://compass-style.org":http://compass-style.org | [[Compass Core Documentation]] |
 | Blueprint | 0.7.1 | Stable | "http://blueprintcss.org/":http://blueprintcss.org/ | [[Blueprint Documentation]] |
 | YUI | 2.5.2 | Beta | "http://developer.yahoo.com/yui/grids/":http://developer.yahoo.com/yui/grids/ | [[YUI Documentation]] |
 | 960 | 1.0 | Beta | "http://960.gs/":http://960.gs/ | "Compass 960 Plugin":http://github.com/chriseppstein/compass-960-plugin |
