@@ -99,7 +99,7 @@ If you want to use the blueprint CSS presentational class names (e.g., to aid wi
   +blueprint
 </pre>
 
-and then delete the remaining lines underneath it.
+and then delete the remaining lines underneath it.  Don't forget to recompile.
 
 h2. Learn Sass
 
