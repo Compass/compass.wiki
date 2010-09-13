@@ -2,11 +2,11 @@ The Reset module provides mixins that allow you to reset your html so that every
 
 h2. Importing
 
-To import the Compass Reset Module to any Sass File:
+To import the Blueprint Grid Module to any Sass File:
 
 <pre>
 <code>
-@import compass/reset
+@import blueprint/modules/grid
 </code>
 </pre>
 
