@@ -1,4 +1,4 @@
-The source of the debug module can be found "here":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/modules/_debug.sass.
+The source of the debug module can be found "here":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/_debug.sass.
 
 h2. Importing
 
