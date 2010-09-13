@@ -42,9 +42,7 @@ cd project-name
 </pre>
 
 Sass files are in the src directory -- edit these.
-CSS files are in the stylesheets directory -- @<link ...>@ these.  As shown in the screencast above, if your project directory is not the root of your web server, in index.html, change
-@<link href="/stylesheets...@ to
-@<link href="stylesheets...@ to make them relative.
+CSS files are in the stylesheets directory -- @<link ...>@ these.
 
 The blueprint framework files that screen.sass "@imports":http://sass-lang.com/docs/yardoc/file.SASS_REFERENCE.html#import are stored under your Ruby gems repository &ndash; someplace like <tt>/usr/local/lib/ruby/gems/1.9.1/gems/compass-0.8.17/frameworks/blueprint</tt>.  Similar files exist for the other built-in frameworks, such as YUI and Compass.
 
@@ -58,7 +56,10 @@ A manual recompile is also possible:
 
 h2. Your First HTML File
 
-Here is an index.html file that does not use any blueprint presentational class names (like __span-4__):
+Below is a sample index.html file that does not use any blueprint presentational class names (like __span-4__).
+If your project directory is in the document root directory of your web server, change
+@<link href="stylesheets...@ to
+@<link href="/stylesheets...@
 
 <pre>
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN"
@@ -89,8 +90,16 @@ Here is an index.html file that does not use any blueprint presentational class 
 </body>
 </html>
 </pre>
-
 </code>
+
+If you want to use the blueprint CSS presentational class names (e.g., to aid with porting some existing blueprint stylesheets), uncomment the "+blueprint" line in screen.sass:
+
+<pre>
+  // To generate css equivalent to the blueprint css but with your configuration applied, uncomment:
+  +blueprint
+</pre>
+
+and then delete the remaining lines underneath it.
 
 h2. Learn Sass
 
