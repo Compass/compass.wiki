@@ -1,35 +1,3 @@
-h2. Source
+h1. This Page Has Moved
 
-See the "Fancy Type Module":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/_fancy_type.sass.
-
-h2. Importing
-
-To import the Blueprint Fancy Type Module to any Sass File:
-
-<pre><code>@import blueprint/modules/fancy_type.sass</code></pre>
-
-Then you have to mix it in:
-
-<pre><code>
-      body
-        +fancy-type
-</code></pre>
-
-You get some styles to mix in and some very interesting tools -- check out the source code to see what it does!
-
-Here is part of the source code:
-
-<pre><code>
-=fancy-type
-  +fancy-paragraphs
-  .caps
-    +caps
-  .dquo
-    +dquo
-  .alt
-    +alt
-</code></pre>
-
-h2. Constants
-
-All of the Blueprint Color constants can be overridden. For details on overriding constants see [[Overriding Constants]].
+Please go to: "http://compass-style.org/docs/reference/blueprint/fancy_type/":http://compass-style.org/docs/reference/blueprint/fancy_type/
