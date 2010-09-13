@@ -1,6 +1,19 @@
+h2. Blueprint Basic Library
 
-h1. Modules
+The basic library is the starting point for working with blueprint in compass. It can be used to generate CSS that is virtually identical to the Blueprint CSS. If all you want is an easy way to customize the grid or typography, you'll be using these libraries which are built on top of the blueprint modules.
+* [[Blueprint Documentation: Screen]]
+* [[Blueprint Documentation: Print]]
+* [[Blueprint Documentation: IE]]
 
-[[Blueprint Documentation: Grid Module]]
+h2. Blueprint Modules
 
-Placeholder. Feel free to add documentation here.
+Blueprint modules give you access to the blueprint internals so that you can generate semantic stylesheets.
+* [[Blueprint Documentation: Colors Module]]
+* [[Blueprint Documentation: Debug Module]]
+* [[Blueprint Documentation: Fancy Type Module]]
+* [[Blueprint Documentation: Form Module]]
+* [[Blueprint Documentation: Grid Module]]
+* [[Blueprint Documentation: Interaction Module]]
+* [[Blueprint Documentation: Liquid Grid Module]]
+* [[Blueprint Documentation: Scaffolding Module]]
+* [[Blueprint Documentation: Utilities Module]]
