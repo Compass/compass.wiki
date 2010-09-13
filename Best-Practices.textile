@@ -1,1 +1,25 @@
-Nothing to see here yet. Feel free to take a swing at it!
+h2. Use a Base stylesheet file
+
+p. Create a <code>_base.sass</code> partial to initialize your stylesheets with common variables and the framework utilities you plan to use:
+
+h3. _base.sass
+<pre>
+@import compass/reset.sass
+@import compass/utilities.sass
+@import blueprint/screen.sass
+
+!font_color           = #333
+
+!layout_grid_columns = 24
+!layout_grid_width = 30px
+!layout_grid_margin = 10px
+
+// etc.
+</pre>
+
+p. Then you can include this file in all other stylesheets:
+
+h3. application.sass
+<pre>
+@import base.sass
+</pre>
