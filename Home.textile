@@ -38,6 +38,7 @@ h2{clear:both}. Want _maintainable_, *semantic* CSS? Compass will show you the w
 ** [[Ruby on Rails Integration]] 
 ** [[Merb Integration]]
 ** [[Staticmatic Integration]]
+** [[Sinatra Integration]]
 ** [[Webby Integration]]
 * [[Scaffolds]] - Use others' designs to save time. Designers: share your designs easily.
 
