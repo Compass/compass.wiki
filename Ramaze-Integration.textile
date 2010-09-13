@@ -5,14 +5,14 @@ In theory you can place this in another file or you can load a compass configura
 <pre><code>engine :Sass
 Compass.configuration do |config|
   config.project_path = File.join(File.dirname(__FILE__), "..")
-  config.css_dir = "views/stylesheets"
-  config.sass_dir = "views/sass"
-  config.images_dir = "views/images"
+  config.css_dir = "public/css"
+  config.sass_dir = "view/"
+  config.images_dir = "public/images"
   config.http_path = "/"
   config.http_images_path ="/images"
-  config.http_stylesheets_path = "/stylesheets"
+  config.http_stylesheets_path = "/css"
   config.http_javascripts_path = "/javascripts"
   config.output_style = :compact
 end
-trait[:sass_options] = Compass.configuration.to_sass_options
+trait[:sass_options] = Compass.configuration.to_sass_engine_options
 </code></pre>
