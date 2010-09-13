@@ -34,6 +34,7 @@ If you're using one of the following application technologies please read the re
 * [[Ruby on Rails Integration]] 
 * [[Merb Integration]]
 * [[Staticmatic Integration]]
+* [[Sinatra Integration]]
 * [[Ramaze Integration]]
 
 If you're using compass stand-alone:
