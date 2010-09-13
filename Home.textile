@@ -1,6 +1,4 @@
-h1. Compass
-
-!>{width:75px; margin: -40px 0px 10px 10px;}http://github.com/chriseppstein/compass-merb-sample-application/tree/master%2Fpublic%2Fimages%2Fcompass.png?raw=true!
+!{margin: 0px 0px 10px 10px;}http://compass-style.org/images/compass.png!
 
 Compass is a CSS Meta-Framework that provides ports of the best of breed CSS frameworks to Sass and ready to use in your ruby-based web application or stand-alone via a simple command-line interface.
 
@@ -76,7 +74,7 @@ p(. So do we. If you have good ideas for how to QA a visual project where browse
 
 +Are you a Designer?+
 
-p(. We'd love to get a cool logo for compass.
+p(. The Compass website is going to need some love eventually. Let us know if you'd be willing to help.
 
 +Want to help promote Compass?+
 
