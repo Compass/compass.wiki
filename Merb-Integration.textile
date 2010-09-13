@@ -6,7 +6,7 @@ h2. Add dependencies to @config/dependencies.rb@
 <code>
   ...
   dependency "merb-haml", merb_gems_version
-  dependency "chriseppstein-compass", :require_as => 'compass' 
+  dependency "compass" 
   ...
 </code>
 </pre>
