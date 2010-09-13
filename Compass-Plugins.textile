@@ -9,6 +9,7 @@ h1. Released Plugins
 * "GraphPaper":http://github.com/alexcabrera/graphpaper
 * "Susy":http://github.com/ericam/compass-susy-plugin
 * "Compass Colors":http://github.com/chriseppstein/compass-colors
+* "Slickmap":http://github.com/tdreyno/compass-slickmap
 
 h2. Sass Libraries
 
