@@ -1,5 +1,3 @@
-h1. StaticMatic Integration
-
 To load compass into your Staticmatic project, set up your <code>src/configuration.rb</code> with the following options:
 
 <notextile><pre><code>require 'compass'
