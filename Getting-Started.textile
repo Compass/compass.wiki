@@ -7,17 +7,7 @@ Compass is using some very new features of Sass. You *must* install the lastest 
 h2. Install Dependencies
 
 # Ruby - How to "install Ruby":http://www.google.com/search?q=install+ruby is outside the scope of this document. But it's really easy so don't let not having it deter you. 
-# Sass - Sass is part of the Ruby-based project called "Haml":http://haml.hamptoncatlin.com/download/. 
-
-<pre>
-<code>
-  git clone git://github.com/nex3/haml.git
-  cd haml
-  sudo rake install
-</code>
-</pre>
-
-If you don't have git installed, you can just "download an archive":http://github.com/nex3/haml/tarball/master
+# Sass - Sass is part of the Ruby-based project called "Haml":http://haml.hamptoncatlin.com/download/. It will be installed as a dependency of compass automatically during the next step. Please note that compass requires "haml-edge" which is a different gem than "haml" because it tracks recent development of the haml project instead of the stable version. Some users may encounter problems if both are installed. So if you have haml installed, it's recommended that you uninstall it: @sudo gem uninstall haml@
 
 h2. Install Compass
 
