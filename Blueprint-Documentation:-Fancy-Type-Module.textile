@@ -15,7 +15,9 @@ Then you have to mix it in:
         +fancy-type
 </code></pre>
 
-You get this: 
+You get some styles to mix in and some very interesting tools -- check out the source code to see what it does!
+
+Here is par of the source code:
 
 <pre><code>
 =fancy-type
@@ -27,8 +29,6 @@ You get this:
   .alt
     +alt
 </code></pre>
-
-Read the source code to understand what is going on!
 
 h2. Constants
 
