@@ -1,11 +1,12 @@
 To load compass into your Webby project, set up your <code>Sitefile</code> with the following options:
 <pre><code>require 'compass'
 
-Webby.site.sass_options.update( { 
-  :load_paths => 
-    [File.join(File.expand_path(File.dirname(__FILE__)), 'src', 'stylesheets' )] +
-    Compass::Frameworks::ALL.map{|f| f.stylesheets_directory }
-} )
+Compass.configuration do |config|
+  config.project_path = File.dirname(__FILE__)
+  config.sass_dir = File.join('src', 'stylesheets' )
+end
+
+Webby.site.sass_options.update(Compass.sass_engine_options)
 </code></pre>
 
 If you haven't already done so, install the gem:
