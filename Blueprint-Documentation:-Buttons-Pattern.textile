@@ -10,4 +10,4 @@ h2. Discussion
 
 This module is quite useful as a pattern for understanding how larger modules of functionality can be created with Compass. 
 
-It was inspired by the "ParticleTree technique":http://particletree.com/features/rediscovering-the-button-element/ .
+It was inspired by the "ParticleTree technique":http://particletree.com/features/rediscovering-the-button-element/.
