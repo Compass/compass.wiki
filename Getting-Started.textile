@@ -53,6 +53,8 @@ If you're using compass stand-alone:
 </code>
 </pre>
 
+Help!?  Where are the blueprint CSS files I @import-ed?
+
 h2. Learn Sass
 
 If you don't yet know Sass, please take the time to read through the "documentation":http://sass-lang.com/docs.html.
