@@ -6,7 +6,7 @@ No class or element mixins are provided by this module.
 
 h2. Style Mixins
 
-Style mixins provide styles, but not any classes that can be used. Use them by mixing them into a selector.
+Style mixins provide styles to the selector they are mixed into.
 
 | %{white-space:nowrap;}@+clearfix@% | If an element contains only floated elements, use mixin to make sure the bottom falls below the contained elements. |
 | %{white-space:nowrap;}@+nowrap@% | Because @white-space: nowrap@ is too much typing, don't you agree? |
