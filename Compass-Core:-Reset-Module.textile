@@ -30,4 +30,4 @@ Style mixins provide styles that can be mixed into any selector.
 | %{white-space:nowrap;}@+reset-table-cell@% | Resets @th@, @td@ and @caption@ tags |
 | %{white-space:nowrap;}@+reset-table@% | Resets the @table@ tag |
 | %{white-space:nowrap;}@+reset-body@% | Reset the @body@ tag |
-| %{white-space:nowrap;}@+reset-display@% | Reset the @display@ property to the default state. This one is a little strange, "read the docs":http://github.com/chriseppstein/compass/blob/master/lib/compass/frameworks/compass/stylesheets/compass/utilities/general/_reset.sass#L124. |
+| %{white-space:nowrap;}@+reset-display@% | Reset the @display@ property to the default state. This one is a little strange, "read the docs":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/utilities/general/_reset.sass#LID124. |
