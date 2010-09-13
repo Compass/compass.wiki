@@ -3,7 +3,6 @@
 * Allow unpacking of plugins into a project for development purposes
 * Merb
 ** merb project generator for the compass command line to guide the user through configuration and install any files.
-* Nanoc support
 * Framework Support
 ** YAML
 ** Emastic
