@@ -80,7 +80,7 @@ You can import any List Sub-Module with:
 |_<. %{white-space:nowrap;}Sub-Module% |_<. Mixin |_<. Description |
 | bullets | %{white-space:nowrap;}@+no-bullet@% | Turn off the bullet for an element of a list. |
 | bullets | %{white-space:nowrap;}@+no-bullets@% | Turn off all the bullets for a list. |
-|^. bullets |^. @+pretty-bullets(bullet_icon[, width, height, line_height, padding])@ | <pre>Makes a list use a background image for a bullet.
+|^. bullets |^. @+pretty-bullets(bullet_icon, width, height[, line_height, padding])@ | <pre>Makes a list use a background image for a bullet.
 It should be used like this for an icon that is 5x7:
 <code>ul.pretty
   +pretty-bullets(/images/my-icon.png, 5px, 7px)</code></pre> |
