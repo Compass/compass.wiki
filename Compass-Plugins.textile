@@ -8,7 +8,7 @@ h1. Released Plugins
 * "Baseline":http://github.com/tdreyno/compass-baseline
 * "Compass Colors":http://github.com/chriseppstein/compass-colors
 * "Drupal Zen":http://github.com/bangpound/compass-drupal-zen-plugin
-* "Fancy Buttons":http://github.com/imathis/fancy-buttons
+* "Fancy Buttons":http://github.com/imathis/fancy-buttons - Get beautiful buttons with CSS gradients that degrade nicely with no work.
 * "GraphPaper":http://github.com/alexcabrera/graphpaper
 * "Grid Coordinates":http://github.com/handcrafted/grid-coordinates
 * "Slickmap":http://github.com/tdreyno/compass-slickmap
