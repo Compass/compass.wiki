@@ -61,7 +61,7 @@ A manual recompile is also possible:
 
 h2. Your First HTML File
 
-Below is a sample project-name/index.html file that does not use any blueprint presentational class names (like __span-4__).
+Below is a sample project-name/index.html file that does not use any of the normal blueprint presentational class names (like __span-4__).  It uses the screen.css file you generated above with compass.
 If your project directory is in the document root directory of your web server, change
 @<link href="stylesheets...@ to
 @<link href="/stylesheets...@
