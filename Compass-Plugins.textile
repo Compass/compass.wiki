@@ -8,6 +8,7 @@ h1. Released Plugins
 * "Drupal Zen":http://github.com/bangpound/compass-drupal-zen-plugin
 * "GraphPaper":http://github.com/alexcabrera/graphpaper
 * "Susy":http://github.com/ericam/compass-susy-plugin
+* "Compass Colors":http://github.com/chriseppstein/compass-colors
 
 h2. Sass Libraries
 
