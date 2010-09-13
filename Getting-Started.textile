@@ -1,4 +1,4 @@
-Please read the "Compass Primer":http://acts-as-architect.blogspot.com/2008/11/compass-primer.html and then come back here. It goes over how to install and walks you through some basic editing tasks in a stand alone environment.
+Please read the "Compass Primer":http://acts-as-architect.blogspot.com/2008/11/compass-primer.html (but don't follow the installation instructions on that page) and then come back here. The Primer walks you through some basic editing tasks in a stand alone environment.
 
 h2. Important Note
 
