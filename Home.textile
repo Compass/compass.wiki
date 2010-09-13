@@ -39,12 +39,14 @@ h2{clear:both}. Want _maintainable_, *semantic* CSS? Compass will show you the w
 * [[Best Practices]] - How to easily build a Semantic web page using Compass.
 * [[Command Line Tool]] - Full documentation and usage examples for the @compass@ comand-line utility.
 * Application Server Integration - How to configure your application server to use Compass.
-** [[Ruby on Rails Integration]] 
-** [[Merb Integration]]
-** [[Staticmatic Integration]]
-** [[Sinatra Integration]]
-** [[Webby Integration]]
 ** "Jekyll Integration":http://chrononaut.net/2009/05/08/using-compass-with-jekyll.html
+** [[Merb Integration]]
+** [[nanoc Integration]]
+** [[Ramaze Integration]]
+** [[Ruby on Rails Integration]] 
+** [[Sinatra Integration]]
+** [[Staticmatic Integration]]
+** [[Webby Integration]]
 * [[Patterns]] - Copy and pasting CSS from a blog post is *lame*.
 ** [[Using Patterns]] - Use others' designs to save time while keeping your page semantic.
 ** [[Sharing Patterns]] - Share your designs for whole pages or UI widgets. Effortlessly distribute bug fixes to your users.
