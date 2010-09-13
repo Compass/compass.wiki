@@ -1,0 +1,25 @@
+The source of the debug module can be found "here":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/modules/_debug.sass.
+
+h2. Importing
+
+To import the Blueprint Debug Module to any Sass File:
+
+<pre>
+<code>
+@import blueprint/modules/debug.sass
+</code>
+</pre>
+
+h2. Class & Element Mixins
+
+Class mixins provide classes and/or define styles for elements. These will be scoped according to the selector you mix them into or you can mix them into the top level of your stylesheet.
+
+| *Mixin* | *Description* |
+| %{white-space:nowrap;}@+blueprint-debug@% | Defines the .showgrid class that you can apply to your grid containers in order to check grid alignment. |
+
+h2. Style Mixins
+
+Style mixins provide styles that can be mixed into any selector.
+
+| *Mixin* | *Description* |
+| %{white-space:nowrap;}@+showgrid@% | Adds styles into the selector of your choice -- equivalent to the .showgrid class. |
