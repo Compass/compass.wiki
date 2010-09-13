@@ -11,7 +11,8 @@ Description:
 
 Options:
     -u, --update                     Update the current project
-    -f, --framework FRAMEWORK        Set up a new project using the selected framework. Legal values: compass (default), blueprint
+    -f, --framework FRAMEWORK        Set up a new project using the selected framework.
+                                     Legal values: compass (default), blueprint
         --force                      Force. Allows some commands to succeed when they would otherwise fail.
     -e, --environment ENV            Use sensible defaults for your current environment (development, production)
     -s, --output-style STYLE         Select a CSS output mode (nested, expanded, compact, compressed)
