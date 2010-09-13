@@ -123,16 +123,12 @@ Also note that you may find it bewildering to get started without reading the Co
 Check the source out someplace memorable:
 
 <pre>
-<code>
 cd ~/Desktop
 git clone git://github.com/chriseppstein/compass.git
-</code>
 </pre>
 
 or if you don't have access to git, this will take you to the source code that was installed via rubygems.
 
 <pre>
-<code>
 cd `compass --install-dir`
-</code>
 </pre>
