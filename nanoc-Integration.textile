@@ -1,4 +1,4 @@
-h2. Minimal integration: just drop it in.
+h2. Minimal integration: just drop it in
 
 One simple route for lightweight integration is to simply install compass inside nanoc. Then edit config.rb to point to the stylesheets you want to use. This means you have to have the Compass watch command running in a separate window from the Nanoc compilation process. 
 
@@ -32,7 +32,7 @@ To filter the stylesheets using Sass and Compass, call the sass filter with Sass
 <pre><code>filter :sass, Compass.sass_engine_options</code></pre>
 
 
-h2. Nanoc Projects using the formal approach:
+h2. Nanoc Projects using the formal approach
 
 * "nanoc Bootstrap":http://github.com/adamstac/nanoc-bootstrap - a base nanoc project with support for Haml, Sass, Compass, jQuery and more.
 * "nanoc & Compass Example Project":http://github.com/ddfreyne/nanoc-bootstrap-compass
