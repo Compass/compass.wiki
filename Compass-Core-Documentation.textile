@@ -1,4 +1,6 @@
-h1. Compass Core Modules
+Compass Core provides a common set of tools for use across all frameworks.
+
+h2. Compass Core Modules
 
 * [[Compass Core: Reset Module]]
-* "Utilities":[[Compass Core: Utilities Module]]
+* [[Compass Core: Utilities Module]]
