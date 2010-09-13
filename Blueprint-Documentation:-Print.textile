@@ -6,7 +6,6 @@ The print stylesheet does sensible things for print.
 =blueprint-show-link-urls
 &:after
 :content " (" attr(href) ")"
-:font-size 90%
 </code>
 
 which is pretty nice.
