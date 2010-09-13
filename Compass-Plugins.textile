@@ -5,15 +5,16 @@ For instructions on how to install a plugin, please refer to the individual plug
 h1. Released Plugins
 
 * "960.gs":http://github.com/chriseppstein/compass-960-plugin
+* "Compass Colors":http://github.com/chriseppstein/compass-colors
 * "Drupal Zen":http://github.com/bangpound/compass-drupal-zen-plugin
 * "GraphPaper":http://github.com/alexcabrera/graphpaper
-* "Susy":http://github.com/ericam/compass-susy-plugin
-* "Compass Colors":http://github.com/chriseppstein/compass-colors
+* "Grid Coordinates":http://github.com/handcrafted/compass-grid-coordinates-plugin
 * "Slickmap":http://github.com/tdreyno/compass-slickmap
+* "Susy":http://github.com/ericam/compass-susy-plugin
 
 h2. Sass Libraries
 
-* "Handcrafted Rounded Corners":http://github.com/handcrafted/handcrafted-rounded-corners
+* "Handcrafted Rounded Corners":http://github.com/handcrafted/handcrafted-compass-mixins/blob/master/_border-radius.sass
 
 h2. Plugins that are Works-In-Progress
 
