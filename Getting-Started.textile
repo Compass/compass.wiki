@@ -57,6 +57,12 @@ h2. Learn Sass
 
 If you don't yet know Sass, please take the time to read through the "documentation":http://sass-lang.com/docs.html.
 
+h2. Syntax Highlighting
+
+A complete "list of Syntax Highlighting tools":http://sass-lang.com/editors.html ("old link":http://groups-beta.google.com/group/haml/web/syntax-highlighting) for Sass.
+
+If you use TextMate, I recommend the Bundle by "SeaOfClouds":http://github.com/seaofclouds/sass-textmate-bundle
+
 h2. Compass Source Code
 
 Also note that you may find it bewildering to get started without reading the Compass source code. Reading the source code will help you understand
@@ -76,10 +82,3 @@ git clone git://github.com/chriseppstein/compass.git
 </pre>
 
 ... and keep it handy as a reference.
-
-
-h2. Syntax Highlighting
-
-A complete "list of Syntax Highlighting tools":http://groups-beta.google.com/group/haml/web/syntax-highlighting for Sass.
-
-If you use TextMate, I recommend the Bundle by "SeaOfClouds":http://github.com/seaofclouds/sass-textmate-bundle
