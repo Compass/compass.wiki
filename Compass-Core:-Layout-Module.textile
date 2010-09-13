@@ -20,7 +20,9 @@ h3. Usage:
 
 Mix into the top level:
 <pre>
+<notextile>
 +sticky-footer( 180px, "#root", "#root_footer", "#footer" )
+</notextile>
 </pre>
 
 You can specify the selectors for the three required elements. The default selectors are as shown above, but they can be changed using the last three optional parameters. The height is the only required parameter.
