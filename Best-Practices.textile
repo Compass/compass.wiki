@@ -24,4 +24,8 @@ h3. application.sass
 
 <pre>
 @import base.sass
+
+#wrapper
+  +container
+// etc.
 </pre>
