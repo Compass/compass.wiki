@@ -4,7 +4,7 @@ h2. Where?
 
 h2. Install
 
-Compass + Blueprint
+h3. Compass + Blueprint
 
 <pre>
 mkdir -p ~/Library/Application\ Support/TextMate/Bundles
@@ -13,7 +13,7 @@ git clone git://github.com/grimen/compass_blueprint_tmbundle.git 'Compass + Blue
 osascript -e 'tell app "TextMate" to reload bundles'
 </pre>
 
-SASS
+h3. SASS
 
 <pre>
 mkdir -p ~/Library/Application\ Support/TextMate/Bundles
