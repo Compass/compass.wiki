@@ -10,7 +10,7 @@ h2{clear:both}. What the Community is Saying about Compass
 
 <span style="font-size: 48px; position: absolute; top: 0px; left: 0px;">&ldquo;</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Compass is exactly how I expect a CSS framework should work.
 Code less, do more. Wickedly cool<span style="position: relative">.<span style="font-size: 48px; position: absolute; top: -14px; left: 5px;">&rdquo;</span></span>
-
+<span>&emdash;&nbsp;<a href="http://github.com/ltackett">ltackett</a></span>
 </div>
 
 h2{clear:both}. Want _maintainable_, *semantic* CSS? Compass will show you the way.
