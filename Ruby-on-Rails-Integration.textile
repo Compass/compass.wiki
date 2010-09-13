@@ -1,1 +1,15 @@
+h1. Rails 2.3 Users:
+
+You can install Compass/Sass into a new or existing rails app using our official rails application template:
+<code>$ rails <myrailsappnamehere> -m http://www.compass-style.org/rails/installer</code>
+
+for existing application, use the application template rake task.
+
+h2. Screencast!
+
+Having issues? Watch this quick screencast on how to set everything up:
+<object width="501" height="263"><param name="allowfullscreen" value="true" /><param name="allowscriptaccess" value="always" /><param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=6080671&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=00ADEF&amp;fullscreen=1" /><embed src="http://vimeo.com/moogaloop.swf?clip_id=6080671&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=00ADEF&amp;fullscreen=1" type="application/x-shockwave-flash" allowfullscreen="true" allowscriptaccess="always" width="501" height="263"></embed></object>
+
+h2. Rails Pre-2.3:
+
 Please follow the instructions found at "Compass Sample Rails Application":http://github.com/chriseppstein/compass-rails-sample-application
