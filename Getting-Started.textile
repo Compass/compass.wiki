@@ -58,6 +58,25 @@ h2. Learn Sass
 
 If you don't yet know Sass, please take the time to read through the "documentation":http://haml.hamptoncatlin.com/docs/rdoc/classes/Sass.html.
 
+Also note that you may find it bewildering to get started without reading the Compass source code. Reading the source code will help you 
+
+* Some of the included frameworks
+* Template code for each framework
+* Which mixins are available for you to use for a given framework 
+* What each mixin does in CSS. 
+
+Check the source out someplace memorable ....
+
+<pre>
+<code>
+cd ~/Desktop
+git clone git://github.com/chriseppstein/compass.git
+</code>
+</pre>
+
+... and keep it handy as a reference.
+
+
 h2. Syntax Highlighting
 
 A complete "list of Syntax Highlighting tools":http://groups-beta.google.com/group/haml/web/syntax-highlighting for Sass.
