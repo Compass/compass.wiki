@@ -6,22 +6,29 @@ See also [[Supported Frameworks]].
 
 h1. Released Plugins
 
-* "960.gs":http://github.com/chriseppstein/compass-960-plugin - a grid-based CSS framework
-* "Baseline":http://github.com/tdreyno/compass-baseline - a grid-based CSS framework with typography "http://baselinecss.com/":http://baselinecss.com/
-* "Compass Colors":http://github.com/chriseppstein/compass-colors - creates a <code>_theme.sass</code> "partial":http://sass-lang.com/docs/yardoc/file.SASS_REFERENCE.html#partials for working with colors in Sass, and generating color themes
+h2. Frameworks
+* "960.gs":http://github.com/chriseppstein/compass-960-plugin - a lightweight CSS framework for producing fixed-width grid-based layouts
+* "Grid Coordinates":http://github.com/adamstac/grid-coordinates - a lightweight CSS framework for producing fixed-width grid-based layouts, based on "1KB CSS Grid":http://1kbgrid.com/ (which was loosely based on 960.gs).  Supports nested grids.
+* "GraphPaper":http://github.com/alexcabrera/graphpaper - a lightweight CSS framework for producing fixed-width grid-based layouts
+* "Baseline":http://github.com/tdreyno/compass-baseline - a CSS framework for producing grid-based layouts (up to 8 columns) with typography.  See "http://baselinecss.com/":http://baselinecss.com/.
 * "Drupal Zen":http://github.com/bangpound/compass-drupal-zen-plugin - adds the Drupal Zen theme STARTERKIT to Compass
-* "Fancy Buttons":http://github.com/imathis/fancy-buttons - "mixins":http://sass-lang.com/tutorial.html#mixins to get beautiful buttons with CSS gradients that degrade nicely
-* "GraphPaper":http://github.com/alexcabrera/graphpaper
-* "Grid Coordinates":http://github.com/adamstac/grid-coordinates
-* "Slickmap":http://github.com/tdreyno/compass-slickmap
-* "Susy":http://github.com/ericam/compass-susy-plugin
+* "Susy":http://github.com/ericam/compass-susy-plugin - a semantic CSS framework creator. Susy is an expert at fluid grids in an elastic (or fluid, or fixed) shell that will never activate the horizontal scroll bar.
 
-h2. Sass Libraries
+h2. Colors
+* "Compass Colors":http://github.com/chriseppstein/compass-colors - for working with colors in Sass, and generating color themes
+
+h2. Widgets
+* "Fancy Buttons":http://github.com/imathis/fancy-buttons - "mixins":http://sass-lang.com/tutorial.html#mixins to get beautiful buttons with CSS gradients that degrade nicely.  Uses Compass Colors.
+
+h2. Misc
+* "Slickmap":http://github.com/tdreyno/compass-slickmap - plugin for "slickmap":http://astuteo.com/slickmap/ sitemaps
+
+h1. Sass Libraries
 
 * "Handcrafted Rounded Corners":http://github.com/handcrafted/handcrafted-compass-mixins/blob/master/_border-radius.sass
 * "Ntreadway JQuery tools tabs":http://github.com/ntreadway/JQuery.tools.tabs.sass
 
-h2. Plugins that are Works-In-Progress
+h1. Plugins that are Works-In-Progress
 
 * "Aristo":http://github.com/hpoydar/compass-aristo-plugin
 * "Elastic":http://github.com/marnen/compass-elastic-plugin
@@ -30,7 +37,7 @@ h2. Plugins that are Works-In-Progress
 * "Winston":http://github.com/Wolfr/winston-compass-plugin
 * "YAML":http://github.com/djmaze/compass-yaml-plugin
 
-h2. Other Sass-based Projects
+h1. Other Sass-based Projects
 
 * "Jazen's CSS Framework":http://github.com/jazen/css - Sass library that _should_ be a compass plugin. 
 * "Sassafras":http://github.com/teejayvanslyke/sassafras - Color Scheme Generator for Sass
