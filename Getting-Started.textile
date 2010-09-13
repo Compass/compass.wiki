@@ -1,4 +1,4 @@
-Please read the "Compass Primer":http://acts-as-architect.blogspot.com/2008/11/compass-primer.html (but don't follow the installation instructions on that page) and then come back here. The Primer walks you through some basic editing tasks in a stand alone environment.
+Please read the "Compass Primer":http://acts-as-architect.blogspot.com/2008/11/compass-primer.html (but don't follow the installation instructions on that page, and don't use the HTML -- they are out of date) and then come back here. The Primer walks you through some basic editing tasks in a stand alone environment.
 
 h2. Important Note
 
@@ -13,20 +13,13 @@ h2. Install Dependencies
 h2. Install Compass
 
 <pre>
-<code>
-  sudo gem install compass
-</code>
+sudo gem install compass
 </pre>
 
 h2. Updating Compass to the latest version
 
 If you've already installed compass previously, this will update compass for you.
-
-<pre>
-<code>
-  sudo gem update compass 
-</code>
-</pre>
+<pre>sudo gem update compass</pre>
 
 h2. Create your Project
 
@@ -44,27 +37,60 @@ If you're using one of the following application technologies please read the re
 If you're using compass stand-alone:
 
 <pre>
-<code>
-  compass -f blueprint project-name
-  cd project-name
-  # ... edit your sass files in the src directory...
-  # If you create an index.html file (in project-name) using the sample in
-  # the Compass Primer,  be sure to uncomment the "+blueprint" line in
-  # file src/screen.sass so that a .container class gets defined.  Otherwise
-  # you won't get any blueprint styling!  Also, as shown in the screencast above,
-  # if your project directory is not the root of your web server, in index.html, change
-  # <link href="/stylesheets... links to
-  # <link href="stylesheets... to make them relative
-  # Recompile:
-  compass -u
-  # use the css files in the stylesheets directory
-</code>
+compass -f blueprint project-name
+cd project-name
 </pre>
+
+Sass files are in the src directory -- edit these.
+CSS files are in the stylesheets directory -- @<link ...>@ these.  As shown in the screencast above, if your project directory is not the root of your web server, in index.html, change
+@<link href="/stylesheets...@ to
+@<link href="stylesheets...@ to make them relative.
+
+The blueprint framework files that screen.sass "@imports":http://sass-lang.com/docs/yardoc/file.SASS_REFERENCE.html#import are stored under your Ruby gems repository &ndash; someplace like <tt>/usr/local/lib/ruby/gems/1.9.1/gems/compass-0.8.17/frameworks/blueprint</tt>.  Similar files exist for the other built-in frameworks, such as YUI and Compass.
+
+h2. Automatic Recompiles
 
 Compass can "watch your project":http://wiki.github.com/chriseppstein/compass/command-line-tool#recompiling and automatically recompile files when it notices changes:
 <pre><code>compass -w</code></pre>
 
-Note, the blueprint framework files that screen.sass "@imports":http://sass-lang.com/docs/yardoc/file.SASS_REFERENCE.html#import are stored under your Ruby gems repository &ndash; someplace like <tt>/usr/local/lib/ruby/gems/1.9.1/gems/compass-0.8.17/frameworks/blueprint</tt>.  Similar files exist for the other built-in frameworks, such as YUI and Compass.
+A manual recompile is also possible:
+<pre>compass -u</pre>
+
+h2. Your First HTML File
+
+Here is an index.html file that does not use any blueprint presentational class names (like __span-4__):
+
+<pre>
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN"
+"http://www.w3.org/TR/html4/strict.dtd">
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <title>Blueprint test page</title>
+  <!-- Framework CSS -->
+  <link href="stylesheets/screen.css" media="screen, projection" rel="stylesheet" type="text/css">
+  <link href="stylesheets/print.css" media="print" rel="stylesheet" type="text/css">
+  <!--[if lt IE 8]>
+    <link href="stylesheets/ie.css" media="screen, projection" rel="stylesheet" type="text/css">
+  <![endif]-->
+</head>
+<body class="bp three-col">
+  <div id="container">
+    <div id="header">Header -------------------------</div>
+    <div id="sidebar">Sidebar
+    	<ul><li>one</li><li>two</li></ul>
+    </div>
+      <div id="content">
+        <h1>Welcome to Compass!</h1>
+        This is the main content.
+      </div>
+    <div id="footer">Footer ----------------------------</div>
+  </div>
+</body>
+</html>
+</pre>
+
+</code>
 
 h2. Learn Sass
 
