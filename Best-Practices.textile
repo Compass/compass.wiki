@@ -32,7 +32,7 @@ h3. application.sass
 // etc.
 </pre>
 
-It is important to import base.sass first, so that you can override compass default values.  See [[Overriding Constants]], for an example where the number of grid columns for blueprint is overridden/set to 32.
+It is important to define any compass/framework constants that you want to override in base.sass first, before @import-ing the framework files.  See [[Overriding Constants]], for an example of where the number of grid columns for blueprint is overridden/set to 32.
 Note that you can refer to <code>_base.sass</code> without the leading underscore, since it is a "partial":http://sass-lang.com/docs/yardoc/file.SASS_REFERENCE.html#partials.
 
 h2. Write your own Custom Mixins
