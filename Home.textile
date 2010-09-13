@@ -46,7 +46,7 @@ p(. Me too. If you have good ideas for how to QA a visual project where browser 
 
 +Are you a Designer?+
 
-p(. we'd love to get a cool logo for compass.
+p(. we'd love to get a cool logo for compass. It must be META!
 
 +Want to help promote Compass?+
 
