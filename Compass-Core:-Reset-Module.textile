@@ -10,13 +10,6 @@ To import the Compass Reset Module to any Sass File:
 </code>
 </pre>
 
-h2. Class & Element Mixins
-
-Class mixins provide classes or define styles for elements. These will be scoped according to the selector you mix them into.
-
-| %{white-space:nowrap;}@+reset-html@% |Mix into the html element selector to perform a complete reset for any page that includes the stylesheet. |
-| %{white-space:nowrap;}@+reset-body@% | Mix into a body element if you want to limit the reset to pages selected by body class or id |
-
 h2. Style Mixins
 
 Style mixins provide styles that can be mixed into any selector.
