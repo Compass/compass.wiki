@@ -1,9 +1,8 @@
-
 h2. Status
 
 A potential, just-maybe, under-discussion, pre-development pretty-please SASS fork of:
-http://code.google.com/p/better-web-readability-project/
+"The Web Readability Project":http://code.google.com/p/better-web-readability-project/
 
 h2. Discussion
 
-is on the awesome "Compass Mailing List": 
+is on the awesome "Compass Mailing List":http://groups.google.com/group/compass-users/browse_thread/thread/1eeda123d9e48737
