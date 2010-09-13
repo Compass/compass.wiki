@@ -1,0 +1,1 @@
+Please read "Tim Riley's blog post":http://log.openmonkey.com/post/73462983/using-compass-for-css-in-your-sinatra-application on this subject.
