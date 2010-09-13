@@ -8,7 +8,11 @@ You can include the liquid grid (let's say in application.sass) like:
 
 h2. Usage
 
-The original liquid grid documentation is "here":http://groups.google.com/group/blueprintcss/msg/d7171a8bef20b9a2
+The original liquid grid documentation is "here":http://groups.google.com/group/blueprintcss/msg/d7171a8bef20b9a2.
+
+According to the author, if the 24 column grid layout is preserved, the css for liquid or fixed layouts can be the same.
+
+bq. If you stick with Base 24, you can literally  use the exact same liquid.css file with every project and only have to toggle the .container  width value to switch from fixed to liquid layouts. 
 
 h3. Examples
 
