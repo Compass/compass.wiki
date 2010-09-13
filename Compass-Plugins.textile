@@ -4,6 +4,8 @@ Compass allows you to easily download, install, and upgrade plugins that share d
 
 For instructions on how to install a plugin, please refer to the individual plugin's instructions.
 
+Instructions on how to create your own extension (it's easy!): "http://compass-style.org/docs/tutorials/extensions/":http://compass-style.org/docs/tutorials/extensions/
+
 h1. Released Plugins
 
 h2. Frameworks
