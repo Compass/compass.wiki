@@ -19,7 +19,7 @@ h3. Examples
 By default the container takes  80% of the canvas, you can reset it by:
 <pre><code>
 .container
-  :width 99%
+  width: 99%
 </code></pre>
 
 h2. Discussion
