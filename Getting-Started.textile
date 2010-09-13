@@ -22,6 +22,7 @@ h2. Install Compass
 h2. Create your Project
 
 If you're using one of the following application technologies please read the respective pages:
+
 * [[Ruby on Rails Integration]] 
 * [[Merb Integration]]
 * [[Staticmatic Integration]]
@@ -30,6 +31,7 @@ If you're using one of the following application technologies please read the re
 * [[Webby Integration]]
 
 If you're using compass stand-alone:
+
 <pre>
 <code>
   compass -f blueprint project-name
