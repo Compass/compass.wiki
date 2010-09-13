@@ -1,35 +1,29 @@
-The Reset module provides mixins that allow you to reset your html so that every element has browser-supplied _no_ styling. The source of the reset module can be found "here":http://github.com/chriseppstein/compass/tree/master/frameworks/compass/stylesheets/compass/_reset.sass (and "here":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/utilities/general/_reset.sass).
+The Reset Module provides mixins that allow you to reset your html so that every element has browser-supplied _no_ styling. The source of the reset module can be found "here":http://github.com/chriseppstein/compass/tree/master/frameworks/compass/stylesheets/compass/_reset.sass (and ultimately "here":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/utilities/general/_reset.sass).
 
 h2. Importing
 
 To import the Compass Reset Module to any Sass File:
-
-<pre>
-<code>
-@import compass/reset
-</code>
-</pre>
+<pre><code>@import compass/reset</code></pre>
 
 This will automatically add reset styles to the generated css.
 
 h2. Class and Element Mixins
 
-| %{white-space:nowrap;}@+global-reset@% | Resets everything just like "Eric Meyer's Reset":http://meyerweb.com/eric/thoughts/2007/05/01/reset-reloaded/. |
-| %{white-space:nowrap;}@+nested-reset@% | Resets everything it can within a nested context. |
-| %{white-space:nowrap;}@+reset-html5@% | Resets HTML5 elements. |
-
-Regarding the +nested-reset, you shouldn't need to use this much. If you find yourself using selective resets frequently, you're probably not scoping your selectors well enough.
+| %{white-space:nowrap;}@+global-reset@% | Resets everything just like "Eric Meyer's Reset":http://meyerweb.com/eric/thoughts/2007/05/01/reset-reloaded/.  Note, using the above @import directive will automatically invoke this mixin. |
+| %{white-space:nowrap;}@+nested-reset@% | Invokes the box-model and font reset mixins on many HTML tags.  Use this to reset elements within a nested context (i.e., beneath a selector).  To reset the selector itself, mixin the appropriate reset mixin for that element type as well. This could be useful if you want to style a part of your page in a dramatically different way.  But if you find yourself using selective resets frequently, you're probably not scoping your selectors well enough.|
+| %{white-space:nowrap;}@+reset-html5@% | Resets HTML5 tags, e.g., section, article, header, etc. |
 
 h2. Style Mixins
 
 Style mixins provide styles that can be mixed into any selector.
 
-| %{white-space:nowrap;}@+reset-box-model@% | Resets the box model. |
-| %{white-space:nowrap;}@+reset-font@% | Resets the typography. |
-| %{white-space:nowrap;}@+reset-focus@% | Resets the focus state. |
-| %{white-space:nowrap;}@+reset-list-style@% | Resets the list style. |
-| %{white-space:nowrap;}@+reset-quotation@% | Resets @blockquote@ and @q@ tags |
-| %{white-space:nowrap;}@+reset-table-cell@% | Resets @th@, @td@ and @caption@ tags |
-| %{white-space:nowrap;}@+reset-table@% | Resets the @table@ tag |
-| %{white-space:nowrap;}@+reset-body@% | Reset the @body@ tag |
+| %{white-space:nowrap;}@+reset-box-model@% | Resets the box model: margin, padding, border, outline |
+| %{white-space:nowrap;}@+reset-font@% | Resets the typography |
+| %{white-space:nowrap;}@+reset-focus@% | Resets the focus state (__outline: 0__) |
+| %{white-space:nowrap;}@+reset-list-style@% | Resets __list-style__ to __none__ |
+| %{white-space:nowrap;}@+reset-quotation@% | Use with the @blockquote@ and @q@ tags |
+| %{white-space:nowrap;}@+reset-table-cell@% | Resets table cell properties; use with @th@, @td@ and @caption@ tags |
+| %{white-space:nowrap;}@+reset-table@% | Resets table properties |
+| %{white-space:nowrap;}@+reset-image-anchor-border@% | Resets __border__ to __none__ |
+| %{white-space:nowrap;}@+reset-body@% | Resets line-height, color, and background. Normally used with the @body@ tag |
 | %{white-space:nowrap;}@+reset-display@% | Reset the @display@ property to the default state. This one is a little strange, "read the docs":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/utilities/general/_reset.sass#LID124. |
