@@ -48,12 +48,16 @@ If you're using compass stand-alone:
   compass -f blueprint project-name
   cd project-name
   # ... edit your sass files in the src directory...
+  # If you create an index.html file (in project-name) using the sample in
+  # the Compass Primer,  be sure to uncomment the "+blueprint" line in
+  # file src/screen.sass so that a .container class gets defined.  Otherwise
+  # you won't get any blueprint styling!  Recompile:
   compass -u
   # use the css files in the stylesheets directory
 </code>
 </pre>
 
-Help!?  Where are the blueprint CSS files I @import-ed?
+Note, the blueprint (YUI and compass) framework files that screen.sass @imports are stored under your Ruby gems repository &ndash; someplace like <tt>/usr/local/lib/ruby/gems/1.9.1/gems/compass-0.8.17/frameworks/blueprint</tt>
 
 h2. Learn Sass
 
