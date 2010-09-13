@@ -55,7 +55,7 @@ You can import any Link Sub-Module with:
 
 |_<. %{white-space:nowrap;}Sub-Module% |_<. Mixin |_<. Description |
 | hover_link | %{white-space:nowrap;}@+hover-link@% | Styles a link that only has an underline when you hover over it. |
-|^. link_colors |^. %{white-space:nowrap;}@+link-colors(normal[, hover[, active[, visited[, focus]]]])@% | <pre>Set all the colors for a link with one mixin call.
+|^. link_colors |^. @+link-colors(normal[, hover, active, visited, focus])@ | <pre>Set all the colors for a link with one mixin call.
 Order of arguments is:
 normal, hover, active, visited, focus
 states not specified are left alone.
@@ -80,7 +80,7 @@ You can import any List Sub-Module with:
 |_<. %{white-space:nowrap;}Sub-Module% |_<. Mixin |_<. Description |
 | bullets | %{white-space:nowrap;}@+no-bullet@% | Turn off the bullet for an element of a list. |
 | bullets | %{white-space:nowrap;}@+no-bullets@% | Turn off all the bullets for a list. |
-|^. bullets |^. %{white-space:nowrap;}@+pretty-bullets(bullet_icon[, width[, height[, line_height[, padding]]]])@% | <pre>Makes a list use a background image for a bullet.
+|^. bullets |^. @+pretty-bullets(bullet_icon[, width, height, line_height, padding])@ | <pre>Makes a list use a background image for a bullet.
 It should be used like this for an icon that is 5x7:
 <code>ul.pretty
   +pretty-bullets(/images/my-icon.png, 5px, 7px)</code></pre> |
@@ -101,7 +101,7 @@ You can import any Table Sub-Module with:
 </pre>
 
 |_<. %{white-space:nowrap;}Sub-Module% |_<. Mixin |_<. Description |
-|^. alternating_rows_and_columns |^. %{white-space:nowrap;}@+alternating-rows-and-columns(even_row_color, odd_row_color, dark_intersection)@% | Sets background colors for a table so that rows and columns alternate and are shaded correctly. This requires that you annotate your table rows with .even or .odd and your columns with .even or .odd |
+|^. alternating_rows_and_columns |^. @+alternating-rows-and-columns(even_row_color, odd_row_color, dark_intersection)@ | Sets background colors for a table so that rows and columns alternate and are shaded correctly. This requires that you annotate your table rows with .even or .odd and your columns with .even or .odd |
 
 h2. Text Utilities
 
@@ -117,4 +117,4 @@ You can import any Text Sub-Module with:
 
 |_<. %{white-space:nowrap;}Sub-Module% |_<. Mixin |_<. Description |
 |^. nowrap |^. %{white-space:nowrap;}@+nowrap@% | Remembering whether or not there's a hyphen in white-space is too hard. |
-|^. replacement |^. %{white-space:nowrap;}@+replace-text(img[, x[, y]])@% | Hides html text and replaces it with an image. If you use this on an inline element, you will need to also set the display to either block or inline-block. |
+|^. replacement |^. %{white-space:nowrap;}@+replace-text(img[, x, y])@% | Hides html text and replaces it with an image. If you use this on an inline element, you will need to also set the display to either block or inline-block. |
