@@ -42,11 +42,11 @@ p(. Read the [[ToDo List]]. Then fork, modify, commit, push, request pull. Might
 
 +Want to make sure we don't break stuff?+
 
-p(. Me too. If you have good ideas for how to QA a visual project where browser support is a major issue, I'm all ears. Hopefully we won't screw up the frameworks during porting, but you never know.
+p(. So do we. If you have good ideas for how to QA a visual project where browser support is a major issue, We're all ears. Hopefully we won't screw up the frameworks during porting, but you never know.
 
 +Are you a Designer?+
 
-p(. we'd love to get a cool logo for compass. It must be META!
+p(. We'd love to get a cool logo for compass.
 
 +Want to help promote Compass?+
 
