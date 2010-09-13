@@ -21,6 +21,8 @@ h2. Bugs Reports, Discussions, Support
 
 Send a note to the "mailing list":http://groups.google.com/group/compass-users
 
+If you are getting an error about undefined constants or mixins, it's probably because you don't have the latest version of haml. Read the [[Getting Started]] page for installation instructions.
+
 h2. Contribute
 
 +Have an idea for a feature?+
