@@ -18,6 +18,8 @@ h2. Class and Element Mixins
 | %{white-space:nowrap;}@+nested-reset@% | Resets everything it can within a nested context. |
 | %{white-space:nowrap;}@+reset-html5@% | Resets HTML5 elements. |
 
+Regarding the +nested-reset, you shouldn't need to use this much. If you find yourself using selective resets frequently, you're probably not scoping your selectors well enough.
+
 h2. Style Mixins
 
 Style mixins provide styles that can be mixed into any selector.
