@@ -4,7 +4,7 @@ This applies some styles that are useful for combat with Internet Explorer. They
 
 h2. Source
 
-http://github.com/chriseppstein/compass/blob/5541512c7263969f463fade1105c8f87783d5529/frameworks/blueprint/stylesheets/blueprint/_ie.sass
+"Blueprint IE Mixin":http://github.com/chriseppstein/compass/blob/master/frameworks/blueprint/stylesheets/blueprint/_ie.sass
 
 h2. Importing
 
