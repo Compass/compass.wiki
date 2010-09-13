@@ -26,8 +26,6 @@ The "General Utilities":http://github.com/chriseppstein/compass/blob/master/fram
 |^.         |^. %{white-space:nowrap;}@+float(side)@% | alternate syntax for the above two |
 |^. hacks |^. %{white-space:nowrap;}@+has-layout@% | makes IE6 get layout (restores display to "block") |
 |              |^. @+bang-hack(property, hack_value, value)@ | uses the !important hack to set a different property value for IE6 and below |
-|^. min |^. %{white-space:nowrap;}@+min-height@% | cross browser min-height  |
-|          |^. %{white-space:nowrap;}@+min-width@% |  cross browser min-width |
 |^. reset |^. many mixins | see "Reset Module documentation":http://wiki.github.com/chriseppstein/compass/compass-core-reset-module  |
 |^. tag_cloud |^. %{white-space:nowrap;}@+tag-cloud([base_size])@% | Provides class names that adjust the font-sizes for a tag cloud. |
 
