@@ -1,10 +1,12 @@
 h1. Easy Compass Install
 
-# Add the following lines to your environment.rb
+It's as easy as *1, 2, 3*!
+
+1. Add the following lines to your environment.rb
 
 <b>config.gem "haml"
 config.gem "compass"</b>
 
-# <b>rake gems:install</b>
+2. Run <b>rake gems:install</b>
 
-# <b>compass --rails .</b>
+2. Then <b>compass --rails .</b>
