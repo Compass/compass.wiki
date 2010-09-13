@@ -16,17 +16,21 @@ h2. Tutorial
 
 h2. Basic Installation 
 
+<pre>
 sudo gem install compass
 sudo gem install compass-susy-plugin
 
 compass -r susy -f susy *project name*
+</pre>
 
 h2. Create a Rails app and add Compass with Susy
 
+<pre>
 rails *projectname*
 cd *projectname*
 haml --rails .
 compass -r susy -f susy --rails . 
+</pre>
 
 h2. Discussion
 
