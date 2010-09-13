@@ -1,5 +1,6 @@
-!>{width:75px}http://upload.wikimedia.org/wikipedia/commons/d/d9/Compass.svg!
 h1. Compass
+
+!<{width:75px}http://upload.wikimedia.org/wikipedia/commons/d/d9/Compass.svg!
 
 Compass is a CSS Meta-Framework that provides ports of the best of breed CSS frameworks to Sass and ready to use in your ruby-based web application or stand-alone via a simple command-line interface.
 
