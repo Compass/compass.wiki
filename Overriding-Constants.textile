@@ -1,4 +1,4 @@
-Sass provides a way of setting a variable using "conditional assignment". This is useful for initializing constants with a value unless they are already set. Compass uses conditional assignment for all configurable constants.
+Sass provides a way of setting a variable using "conditional assignment":http://sass-lang.com/docs/yardoc/file.SASS_REFERENCE.html#optional_assignment_. This is useful for initializing constants with a value unless they are already set. Compass uses conditional assignment for all configurable constants.
 
 To override a compass default value for any constant create a stylesheet named _base.sass and import it before importing any compass libraries into your stylesheet. In your base stylesheet, you can now define values for configurable constants.
 
