@@ -14,4 +14,4 @@ All of the Blueprint Color constants can be overridden. For details on overridin
 
 h2. Notes
 
-Gives you .small .large .top .bottom .clearfix .nowrap and .clear
+* Gives sensible enhancements corresponding to: <code>.small</code> <code>.large</code> <code>.top</code> <code>.bottom</code> <code>.clearfix</code> <code>.nowrap</code> and <code>.clear</code>
