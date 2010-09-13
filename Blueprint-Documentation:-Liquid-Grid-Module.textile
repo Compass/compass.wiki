@@ -1,8 +1,16 @@
+h2. Importing
+
 You can include the liquid grid (let's say in application.sass) like:
 <pre><code>
 @import blueprint/modules/liquid.sass
 +blueprint-liquid-grid
 </code></pre>
+
+h2. Usage
+
+The original liquid grid documentation is "here":http://groups.google.com/group/blueprintcss/msg/d7171a8bef20b9a2
+
+h3. Examples
 
 By default the container takes  80% of the canvas, you can reset it by:
 <pre><code>
