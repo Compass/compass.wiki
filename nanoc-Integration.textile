@@ -6,7 +6,7 @@ Example project that works this way: http://github.com/unthinkingly/unthinkingly
 
 h2. More formal integration
 
-At the top of the Rules file, load the Compass configuration, like this:
+At the top of the Nanoc Rules file, load the Compass configuration, like this:
 
 <pre><code>require 'compass'
 
@@ -32,7 +32,7 @@ To filter the stylesheets using Sass and Compass, call the sass filter with Sass
 <pre><code>filter :sass, Compass.sass_engine_options</code></pre>
 
 
-h2. nanoc Projects:
+h2. Nanoc Projects using the formal approach:
 
 * "nanoc Bootstrap":http://github.com/adamstac/nanoc-bootstrap - a base nanoc project with support for Haml, Sass, Compass, jQuery and more.
 * "nanoc & Compass Example Project":http://github.com/ddfreyne/nanoc-bootstrap-compass
