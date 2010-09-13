@@ -16,7 +16,7 @@ configuration.sass_options = Compass.sass_engine_options
 
 If you haven't already done so, install the gem:
 <pre><code>gem sources --add http://gems.github.com
-sudo gem install chriseppstein-compass</code></pre>
+sudo gem install compass</code></pre>
 
 h2. StaticMatic Projects:
 
