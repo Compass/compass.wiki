@@ -10,4 +10,4 @@ $ compass -f your_framework_name -p your_pattern_name
 
 Most plugins provide a project pattern directory, but you needn't provide a project pattern directory unless you want folks to be able to be able to get started with your plugin at project creation time.
 
-Once you have your plugin, you make a pattern by adding a directory to the templates directory. The only requirement for a pattern template directory is that it has a @manifest.rb@ file that tells compass what files should be installed. See the "blueprint buttons template directory":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/templates/buttons for an example.
+Once you have your plugin, you make a pattern by adding a directory to the templates directory. The only requirement for a pattern template directory is that it has a @manifest.rb@ file that tells compass what files should be installed. See the "blueprint buttons template directory":http://github.com/chriseppstein/compass/tree/master/lib/compass/frameworks/blueprint/templates/buttons/ for an example.
