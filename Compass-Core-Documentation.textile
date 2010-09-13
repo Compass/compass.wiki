@@ -4,3 +4,4 @@ h2. Compass Core Modules
 
 * [[Compass Core: Reset Module]] - A comprehensive reset to make all browsers have the same starting style.
 * [[Compass Core: Utilities Module]] - Helpers that provide common styling patterns.
+* [[Compass Core: Layout Module]] - Helpers for common layout patterns.
