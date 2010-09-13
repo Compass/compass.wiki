@@ -1,6 +1,6 @@
 h2. More Official-sh Documentation
 
-On "Eric Meyer's Github page":http://github.com/ericam/compass-susy-plugin.
+Is on "Eric Meyer's Github page":http://github.com/ericam/compass-susy-plugin.
 
 h2. Introduction
 
