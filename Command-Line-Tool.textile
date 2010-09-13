@@ -1,180 +1,54 @@
 The compass command line tool is used to setup and compile your project's sass files.
 
-h2. Usage Examples
+The command line tool has changed significantly with the release of version 0.10.0.
 
-h3(#installing). Setting up a new project
+h2. Project Commands
 
-*Generate* a _simple project_ using the compass defaults and no framework:
-<pre><code>compass my_project</code></pre>
+Create a new compass project
+<pre><code>compass create path/to/project [--using blueprint] [--sass-dir=sass ...] [--project-type=rails]</code></pre>
 
-*Generate* a _blueprint project_ using the compass defaults:
-<pre><code>compass -f blueprint my_project</code></pre>
+Initialize an existing project to work with compass
+<pre><code>compass init rails path/to/project [--using blueprint]</code></pre>
 
-*Generate* a project with a _specific directory structure_ (a.k.a. install into an existing project):
-<pre><code>compass --sass-dir=src/sass --css-dir=assets/stylesheets --javascript-dir=assets/javascripts --images-dir=assets/images my_project</code></pre>
+Install a pattern from an extension into a project
+<pre><code>compass install blueprint/buttons [path/to/project]</code></pre>
 
-*Generate* a project _based on a previous compass project structure_
-<pre><code>mkdir new_project
-cp old_project/config.rb new_project/config.rb
-cd new_project
-compass -f blueprint --install</code></pre>
+Compile the project's sass files into css
+<pre><code>compass compile [path/to/project]</code></pre>
 
-*Generate* a project using a plugin:
-<pre><code>compass -r plugin_library -f framework_name my_project</code></pre>
+Watch the project for changes and compile whenever it does
+<pre><code>compass watch [path/to/project]</code></pre>
 
-*Install* into a _rails_ application:
-<pre><code>compass -f blueprint --rails my_project</code></pre>
+Emit a configuration file at the location specified.
+<pre><code>compass config [path/to/config] [--sass-dir=sass --css-dir=css ...]</code></pre>
 
-*Install* into the _current directory_:
-<pre><code>compass -f blueprint -i</code></pre>
+Validate the generated CSS.
+<pre><code>compass validate [path/to/project]</code></pre>
 
-h3(#recompiling). Compiling your project
+h2. Misc commands
 
-*Watch* a project for changes:
-<pre><code>$ cd my_project
-$ compass -w</code></pre>
+Generate a background image that can be used to verify grid alignment
+<code><pre>compass grid-img W+GxH [path/to/grid.png]</pre></code>
 
-*Watch* a project when you're not in the project directory
-<pre><code>$ compass -w my_project</code></pre>
+Enter into a console for testing SassScript in a compass environment.
+<code><pre>compass interactive</pre></code>
 
-*Recompile* only out-of-date css:
-<pre><code>$ cd my_project
-$ compass</code></pre>
+Print out statistics about your stylesheets
+<code><pre>compass stats</pre></code>
 
-*Recompile* from _another_ directory:
-<pre><code>$ compass -u my_project</code></pre>
+Emit the version of compass
+<code><pre>compass version</pre></code>
 
-*Recompile* _all files_:
-<pre><code>$ compass --force</code></pre>
+h2. Get Help on the Command Line
 
-h3(#production). Compile your stylesheets for production
+Get help on compass
+<code><pre>compass help</pre></code>
 
-*Option A*: Use the compass production defaults
-<pre><code>compass -e production --force</code></pre>
+Get help on an extension
+<code><pre>compass help extension_name</pre></code>
 
-*Option B*: Override your configuration defaults on the command line
-<pre><code>compass -s compressed --force</code></pre>
+Get help about an extension pattern
+<code><pre>compass help extension_name/pattern_name</pre></code>
 
-*Option C*: Create a separate configuration file for production
-<pre><code>$ cp config.rb prod_config.rb
-$ ..edit prod_config.rb to suit  your needs..
-$ compass -c prod_config.rb --force
-</code></pre>
-
-h3(#patterns). Working with Patterns
-
-*Stamp* a pattern:
-<pre><code>$ cd my_project
-$ compass -f blueprint -p link_icons
-   exists my_project
-directory images/link_icons/
-   exists src
-   exists stylesheets
-   create src/link_icons.sass
-   create images/link_icons/doc.png
-   create images/link_icons/email.png
-   create images/link_icons/external.png
-   create images/link_icons/feed.png
-   create images/link_icons/im.png
-   create images/link_icons/pdf.png
-   create images/link_icons/visited.png
-   create images/link_icons/xls.png
-   exists stylesheets
-unchanged src/ie.sass
-  compile src/link_icons.sass
-   create stylesheets/link_icons.css
-unchanged src/print.sass
-unchanged src/screen.sass
-
-To import your new stylesheets add the following lines of HTML (or equivalent) to your webpage:
-&lt;head&gt;<br>&nbsp;&nbsp;&lt;link href=&quot;/stylesheets/link_icons.css&quot; media=&quot;screen, projection&quot; rel=&quot;stylesheet&quot; type=&quot;text/css&quot; /&gt;<br>&lt;/head&gt;
-</code></pre>
-
-h3(#raw). How to set up a project with no generated files.
-
-<pre><code>$ mkdir my_project
-$ cd my_project
-$ compass --write-configuration --css-dir stylesheets --sass-dir sass
-   create config.rb
-$ mkdir sass
-... create sass files in the sass directory (E.g. application.sass) ...
-$ compass
-directory stylesheets/
-  compile sass/application.sass
-   create stylesheets/application.css
-</code></pre>
-
-h2(#usage). Full Usage Output
-
-<pre><code>$ compass -h
-Usage: compass [options] [project]
-
-Description:
-  The compass command line tool will help you create and manage the stylesheets for your
-  project.
-
-  To get started on a stand-alone project based on blueprint:
-
-    compass -f blueprint my_compass_project
-
-  When you change any sass files, you must recompile your project
-  using --update or --watch.
-
-Mode Options(only specify one):
-    -i, --install                    Create a new compass project.
-                                       The default mode when a project is provided.
-    -u, --update                     Update the current project.
-                                       This is the default when no project is provided.
-    -w, --watch                      Monitor the current project for changes and update
-    -p, --pattern PATTERN            Stamp out a pattern into the current project.
-                                       Must be used with -f.
-        --write-configuration        Write the current configuration to the configuration
-                                       file.
-        --list-frameworks            List compass frameworks available to use.
-        --validate                   Validate your project's compiled css. Requires Java.
-        --grid-img [DIMENSIONS]      Generate a background image to test grid alignment.
-                                       Dimension is given as <column_width>+<gutter_width>.
-                                       Defaults to 30+10.
-
-Install/Pattern Options:
-    -f, --framework FRAMEWORK        Use the specified framework. Only one may be
-                                       specified.
-    -n, --pattern-name NAME          The name to use when stamping a pattern.
-                                       Must be used in combination with -p.
-        --rails                      Sets the project type to a rails project.
-
-Configuration Options:
-    -c, --config CONFIG_FILE         Specify the location of the configuration file
-                                       explicitly.
-        --sass-dir SRC_DIR           The source directory where you keep your sass
-                                       stylesheets.
-        --css-dir CSS_DIR            The target directory where you keep your css
-                                       stylesheets.
-        --images-dir IMAGES_DIR      The directory where you keep your images.
-        --javascripts-dir JS_DIR     The directory where you keep your javascripts.
-    -e, --environment ENV            Use sensible defaults for your current environment.
-                                       One of: development, production (default)
-    -s, --output-style STYLE         Select a CSS output mode.
-                                       One of: nested, expanded, compact, compressed
-        --relative-assets            Make compass asset helpers generate relative urls to
-                                       assets.
-
-General Options:
-    -r, --require LIBRARY            Require the given ruby LIBRARY before running
-                                       commands. This is used to access compass plugins
-                                       without having a project configuration file.
-    -q, --quiet                      Quiet mode.
-        --dry-run                    Dry Run. Tells you what it plans to do.
-        --trace                      Show a full stacktrace on error
-        --force                      Force. Allows some failing commands to succeed
-                                       instead.
-        --imports                    Emit imports suitable for passing to the sass
-                                       command-line. Example:
-                                       sass `compass --imports`
-                                       Note: Compass's Sass extensions will not be
-                                       available.
-        --install-dir                Emit the location where compass is installed.
-    -?, -h, --help                   Show this message
-    -v, --version                    Print version
-</code>
-</pre>
+Get help about a particular sub command
+<code><pre>compass help command_name</pre></code>
