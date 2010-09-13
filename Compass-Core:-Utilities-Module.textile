@@ -101,7 +101,10 @@ You can import any Table Sub-Module with:
 </pre>
 
 |_<. %{white-space:nowrap;}Sub-Module% |_<. Mixin |_<. Description |
-|^. alternating_rows_and_columns |^. @+alternating-rows-and-columns(even_row_color, odd_row_color, dark_intersection)@ | Sets background colors for a table so that rows and columns alternate and are shaded correctly. This requires that you annotate your table rows with .even or .odd and your columns with .even or .odd |
+|^. "alternating_rows_and_columns":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/utilities/tables/_alternating_rows_and_columns.sass |^. @+alternating-rows-and-columns(even_row_color, odd_row_color, dark_intersection)@ | Sets background colors for a table so that rows and columns alternate and are shaded correctly. This requires that you annotate your table rows with .even or .odd and your columns with .even or .odd |
+|^. "scaffolding":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/utilities/tables/_scaffolding.sass |^. @+table-scaffolding@ | Sets some basic styles for the table's cells and defines a .numeric class for them. |
+|^. "borders":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/utilities/tables/_borders.sass |^. @+outer-table-borders([width, color])@ | Sets the borders for the outside of the table and the headers and footer. |
+|^. "borders":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/utilities/tables/_borders.sass |^. @+inner-table-borders([width, color])@ | Sets the borders for the inside of the table. |
 
 h2. Text Utilities
 
