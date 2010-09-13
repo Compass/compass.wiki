@@ -56,7 +56,7 @@ A manual recompile is also possible:
 
 h2. Your First HTML File
 
-Below is a sample index.html file that does not use any blueprint presentational class names (like __span-4__).
+Below is a sample project-name/index.html file that does not use any blueprint presentational class names (like __span-4__).
 If your project directory is in the document root directory of your web server, change
 @<link href="stylesheets...@ to
 @<link href="/stylesheets...@
