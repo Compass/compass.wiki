@@ -1,6 +1,1 @@
-The Port of YUI's CSS to Sass provides access to three modules:
-* [[YUI Base]] - After resetting, the YUI Base module is responsible for building the styles back up.
-* [[YUI Fonts]] - Sets up the YUI Typography.
-* [[YUI Grids]] - Provides tools for laying out your webpage.
-
-To use YUI as you would normally, simply mix in @+yui@ at the top level or into some scope.
+This page has "moved":http://wiki.github.com/chriseppstein/yui-compass-plugin/
