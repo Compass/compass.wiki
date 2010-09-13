@@ -6,6 +6,14 @@ h2. Introduction
 
 "Susy is a semantic CSS framework creator entirely native to Compass. Susy is an expert at fluid grids in an elastic (or fluid, or fixed) shell that will never activate that bloody side-scroll bar. Susy sets your width on the outer element (container), adds a max-width of 100% and builds the rest of your grid in percentages. The philosophy and technique are based on Natalie Downe's "CSS Systems" - which introduces difficult math in the service of beautiful structure. With the power of Compass/Sass, Susy will do that math for you."
 
+h2 Features
+
+The Susy framework is relatively new. So far it includes mixins for a grid with baseline testing, inline block list, hiding, skiplinks, opacity, border radius, multiple box-model handling, box shadow and column count. (Among other more advanced tricks.)
+
+h2. Tutorial
+
+The main Susy resource at this point is "The Oddbird Susy Tutorial":http://www.oddbird.net/susy/tutorial/
+
 h2. Basic Installation 
 
 compass -r susy -f susy <project name>
