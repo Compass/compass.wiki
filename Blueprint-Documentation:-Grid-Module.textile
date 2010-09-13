@@ -1,4 +1,4 @@
-The Reset module provides mixins that allow you to reset your html so that every element has browser-supplied _no_ styling. The source of the reset module can be found "here":http://github.com/chriseppstein/compass/tree/master/frameworks/compass/stylesheets/compass/_reset.sass.
+The Reset module provides mixins that allow you to reset your html so that every element has browser-supplied _no_ styling. The source of the grid module can be found "here":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/modules/_grid.sass.
 
 h2. Importing
 
