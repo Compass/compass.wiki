@@ -31,15 +31,15 @@ If you've already installed compass previously, this will update compass for you
 
 h2. Create your Project
 
-If you're using one of the following application technologies please read the respective pages:
+If you're using one of the following application technologies please read the respective pages (sorted alphabetically):
 
-* [[Ruby on Rails Integration]] 
 * [[Merb Integration]]
-* [[Staticmatic Integration]]
-* [[Sinatra Integration]]
-* [[Ramaze Integration]]
-* [[Webby Integration]]
 * [[nanoc Integration]]
+* [[Ramaze Integration]]
+* [[Ruby on Rails Integration]] 
+* [[Sinatra Integration]]
+* [[Staticmatic Integration]]
+* [[Webby Integration]]
 
 If you're using compass stand-alone:
 
