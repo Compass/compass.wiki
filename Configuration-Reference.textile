@@ -23,6 +23,10 @@ h2. Comments
 
 Use the hash sign @#@ to comment out everything from the hash sign to the end of the line.
 
+h2. Import Note for Windows Users
+
+The backslash character (@\@) is a special character in a string delimited by "". If you are working with folders in your paths, you should either use *single quotes* to delimit your strings or escape your backslash by doubling it like @"some\\path"@.
+
 h2. Loading Compass Plugins
 
 Compass relies on the ruby "require" mechanism to load other libraries of code. To load a compass-compatible plugin, simply require it at the top of your configuration file. If you used the -r option to access another library at project creation time, this will already be set up for you. Example:
