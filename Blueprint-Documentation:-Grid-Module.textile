@@ -1,4 +1,4 @@
-The Reset module provides mixins that allow you to reset your html so that every element has _no_ browser-supplied styling. The source of the grid module can be found "here":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/modules/_grid.sass.
+The source of the grid module can be found "here":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/modules/_grid.sass.
 
 h2. Importing
 
@@ -6,7 +6,7 @@ To import the Blueprint Grid Module to any Sass File:
 
 <pre>
 <code>
-@import blueprint/modules/grid
+@import blueprint/modules/grid.sass
 </code>
 </pre>
 
@@ -38,10 +38,10 @@ Style mixins provide styles that can be mixed into any selector.
 h2. Constants
 
 | *Name* | *Overridable?* | *Default Value* | *Description* |
-| %{white-space:nowrap;}@!layout_grid_columns@% | No | 24 | The number of grid units within a container. |
-| %{white-space:nowrap;}@!layout_grid_width@% | No | 30px | The width of a grid unit less the grid margin |
-| %{white-space:nowrap;}@!layout_grid_margin@% | No | 10px | The width of a grid margin |
-| %{white-space:nowrap;}@!layout_grid_outer_width@% | No | 40px[1] | The width of a grid unit plus margin |
-| %{white-space:nowrap;}@!layout_grid_size@% | No | 950px[1] | The width of a grid container |
+| %{white-space:nowrap;}@!blueprint_grid_columns@% | Yes | 24 | The number of grid units within a container. |
+| %{white-space:nowrap;}@!blueprint_grid_width@% | Yes | 30px | The width of a grid unit less the grid margin |
+| %{white-space:nowrap;}@!blueprint_grid_margin@% | Yes | 10px | The width of a grid margin |
+| %{white-space:nowrap;}@!blueprint_grid_outer_width@% | No | 40px[1] | The width of a grid unit plus margin |
+| %{white-space:nowrap;}@!blueprint_grid_container_size@% | No | 950px[1] | The width of a grid container |
 
 fn1. Calculated based on columns, width, and margin values.
