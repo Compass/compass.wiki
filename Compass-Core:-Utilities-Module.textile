@@ -40,7 +40,7 @@ The reset submodule is a bit special though -- see below.
 
 h3. Reset Utilities
 
-The Reset Utilities (a sub-module of the General Utilities sub-module) are a bit unique.  Since reset facilities are used often, a core "Reset Module":http://wiki.github.com/chriseppstein/compass/compass-core-reset-module was created that @imports all of the Reset Utilities. (I suppose was done to give this sub-sub-module more visibility).  See the "Reset Module":http://wiki.github.com/chriseppstein/compass/compass-core-reset-module page for mixin documentation.
+The "Reset Utilities":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/utilities/general/_reset.sass (a sub-module of the General Utilities sub-module) are a bit unique.  Since reset facilities are used often, a core "Reset Module":http://wiki.github.com/chriseppstein/compass/compass-core-reset-module was created that @imports all of the Reset Utilities. (I suppose was done to give this sub-sub-module more visibility).  See the "Reset Module":http://wiki.github.com/chriseppstein/compass/compass-core-reset-module page for mixin documentation.
 
 You can import the Reset Module with:
 <pre><code>@import compass/reset</code></pre>
