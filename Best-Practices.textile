@@ -18,6 +18,8 @@ h3. _base.sass
 // etc.
 </pre>
 
+p. The <code>_base.sass</code> file is also a great place to keep your own custom mixins, so they're available to any stylesheet that includes it.
+
 p. Then you can include this file in all other stylesheets:
 
 h3. application.sass
