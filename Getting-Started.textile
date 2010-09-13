@@ -34,6 +34,7 @@ If you're using one of the following application technologies please read the re
 * [[Ruby on Rails Integration]] 
 * [[Merb Integration]]
 * [[Staticmatic Integration]]
+* [[Ramaze Integration]]
 
 If you're using compass stand-alone:
 <pre>
@@ -43,15 +44,6 @@ If you're using compass stand-alone:
   # ... edit your sass files in the src directory...
   compass -u
   # use the css files in the stylesheets directory
-</code>
-</pre>
-
-To use compass in Ramaze, first ' require "compass" ', then in your controller add
-
-<pre>
-<code>
-    engine :Sass
-    trait[:sass_options] = {:load_paths => Compass::Frameworks::ALL.map{|f| f.stylesheets_directory}}
 </code>
 </pre>
 
