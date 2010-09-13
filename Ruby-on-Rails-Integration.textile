@@ -1,2 +1,1 @@
-Please follow the instructions found at:
-http://github.com/chriseppstein/compass-rails-sample-application
+Please follow the instructions found at "Compass Sample Rails Application":http://github.com/chriseppstein/compass-rails-sample-application
