@@ -44,9 +44,14 @@ h2{clear:both}. Want _maintainable_, *semantic* CSS? Compass will show you the w
 
 h2. Bugs Reports, Discussions, Support
 
+If you are getting an error about undefined constants or mixins, it's probably because you don't have the latest version of haml. Read the [[Getting Started]] page for installation instructions.
+
 Send a note to the "mailing list":http://groups.google.com/group/compass-users
 
-If you are getting an error about undefined constants or mixins, it's probably because you don't have the latest version of haml. Read the [[Getting Started]] page for installation instructions.
+- and/or -
+
+"File a bug":http://github.com/chriseppstein/compass/issues
+
 
 h2. Contribute
 
