@@ -19,7 +19,8 @@ h2. General Utilities
 The "General Utilities":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/utilities/_general.sass sub-module contains the following sub-modules:
 
 |_<. %{white-space:nowrap;}Sub-Module% |_<. Mixin |_<. Description |
-|^. clearfix |^. %{white-space:nowrap;}@+clearfix@% | Provides float clearing so that the bottom of an element containing floated elements falls below them. The strategy used can be found "here":http://www.sitepoint.com/blogs/2005/02/26/simple-clearing-of-floats/.|
+|^. "clearfix":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/utilities/general/_clearfix.sass |^. %{white-space:nowrap;}@+clearfix@% | Provides float clearing so that the bottom of an element containing floated elements falls below them. Uses the "overflow:hidden":http://www.sitepoint.com/blogs/2005/02/26/simple-clearing-of-floats/ strategy.  A "width is recommended":http://www.quirksmode.org/blog/archives/2005/03/clearing_floats.html. |
+|^.         |^. %{white-space:nowrap;}@+pie-clearfix@% | float clearing using generated content: "PIE Easy Clearing":http://www.positioniseverything.net/easyclearing.html |
 |^. float |^. %{white-space:nowrap;}@+float-left@% | float:left with fix for double-margin bug |
 |^.         |^. %{white-space:nowrap;}@+float-right@% | float:right with fix for double-margin bug |
 |^.         |^. %{white-space:nowrap;}@+float(side)@% | alternate syntax for the above two |
