@@ -15,7 +15,7 @@ h2. Install Compass
 <pre>
 <code>
   gem sources --add http://gems.github.com/
-  sudo gem install chriseppstein-compass
+  sudo gem install compass
 </code>
 </pre>
 
@@ -25,7 +25,7 @@ If you've already installed compass previously, this will update compass for you
 
 <pre>
 <code>
-  sudo gem update chriseppstein-compass 
+  sudo gem update compass 
 </code>
 </pre>
 
