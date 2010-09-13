@@ -1,4 +1,4 @@
 h1. Compass Core Modules
 
-* "Reset":[[Compass Core: Reset Module]]
+* "Reset"[[Compass Core: Reset Module]]
 * "Utilities":[[Compass Core: Utilities Module]]
