@@ -7,7 +7,7 @@ Compass is using some very new features of Sass. You *must* install haml 2.2 or 
 h2. Install Dependencies
 
 # Ruby - How to "install Ruby":http://www.google.com/search?q=install+ruby is outside the scope of this document. But it's really easy so don't let not having it deter you. 
-# Sass - "Sass":http://sass-lang.com/ is part of the Ruby-based project called "Haml":http://haml.hamptoncatlin.com/download/. Haml/Sass will be installed as a dependency of compass automatically during the next step.
+# Sass - "Sass":http://sass-lang.com/ is part of the Ruby-based project called "Haml":http://haml-lang.com/download.html. Haml/Sass will be installed as a dependency of compass automatically during the next step.
 # RubyGems - You need to have a fairly recent version of rubygems installed. Please upgrade to 1.3 or greater: @sudo gem update --system@
 
 h2. Install Compass
