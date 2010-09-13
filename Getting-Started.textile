@@ -50,6 +50,11 @@ h2. Automatic Recompiles
 
 Compass can "watch your project":http://wiki.github.com/chriseppstein/compass/command-line-tool#recompiling and automatically recompile files when it notices changes:
 <pre><code>compass -w</code></pre>
+Note, in v0.8.17, there is currently a bug with this feature... you may get this error:
+<pre><code>TypeError on line ["969"] of /usr/local/lib/ruby/1.9.1/pathname.rb: can't convert Pathname into String</code></pre>
+
+The bug is fixed in the (pre-release) version 0.10.0.pre4 of compass. To install:
+<pre><code>sudo gem install compass --pre </code></pre>
 
 A manual recompile is also possible:
 <pre>compass -u</pre>
