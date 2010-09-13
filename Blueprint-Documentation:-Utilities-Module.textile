@@ -1,6 +1,6 @@
 h2. Source
 
-See the "Blueprint Utilities Module":http://github.com/chriseppstein/compass/blob/master/lib/compass/frameworks/blueprint/stylesheets/blueprint/_utilities.sass.
+See the "Blueprint Utilities Module":http://github.com/chriseppstein/compass/blob/master/frameworks/blueprint/stylesheets/blueprint/_utilities.sass.
 
 h2. Importing
 
