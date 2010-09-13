@@ -1,6 +1,6 @@
 h1. Easy Compass Install
 
-It's as easy as *1, 2, 3*!
+It's as easy as _1, 2, 3_!
 
 1. Add the following lines to your environment.rb
 
