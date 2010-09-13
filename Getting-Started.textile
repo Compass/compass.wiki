@@ -92,6 +92,7 @@ If your project directory is in the document root directory of your web server, 
 </pre>
 </code>
 
+h2. Porting Stylesheets
 If you want to use the blueprint CSS presentational class names (e.g., to aid with porting some existing blueprint stylesheets), uncomment the "+blueprint" line in screen.sass:
 
 <pre>
