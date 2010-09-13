@@ -18,7 +18,7 @@ To filter the stylesheets using Sass and Compass, call the sass filter with Sass
 <pre><code>filter :sass, Compass.sass_engine_options</code></pre>
 
 
-h2. Nanoc Projects:
+h2. nanoc Projects:
 
-* "Nanoc Bootstrap":http://github.com/adamstac/nanoc-bootstrap - a base Nanoc project with support for Haml, Sass, Compass, jQuery and more.
-* "Nanoc & Compass Example Project":http://github.com/ddfreyne/nanoc-bootstrap-compass
+* "nanoc Bootstrap":http://github.com/adamstac/nanoc-bootstrap - a base nanoc project with support for Haml, Sass, Compass, jQuery and more.
+* "nanoc & Compass Example Project":http://github.com/ddfreyne/nanoc-bootstrap-compass
