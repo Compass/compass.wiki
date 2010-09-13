@@ -1,8 +1,8 @@
 h1. Compass
+
 Compass is a Meta-Framework that provides ports of many of the best of breed CSS frameworks, ported to Sass and ready to use or even mix-and-match in your website.
 
 h2. Want _maintainable_, *semantic* CSS? Compass will show you the way.
-
 
 * [[Getting Started]] - Download, Install, and set up your first project in minutes.
 * [[Supported Frameworks]] - See what frameworks are supported and view documentation for how to use each of them
