@@ -1,13 +1,3 @@
-h2. Source
+h1. This Page Has Moved
 
-See the "Blueprint Interaction Module":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/_interaction.sass.
-
-h2. Importing
-
-To import the Blueprint Interaction Module to any Sass File:
-
-<pre><code>@import blueprint/interaction.sass</code></pre>
-
-h2. Constants
-
-All of the Blueprint Color constants can be overridden. For details on overriding constants see [[Overriding Constants]].
+Please go here: "http://compass-style.org/docs/reference/blueprint/interaction/":http://compass-style.org/docs/reference/blueprint/interaction/
