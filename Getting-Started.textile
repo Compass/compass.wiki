@@ -2,7 +2,7 @@ Please read the "Compass Primer":http://acts-as-architect.blogspot.com/2008/11/c
 
 h2. Important Note
 
-Compass is using some very new features of Sass. You need to install the lastest haml code to run Compass.
+Compass is using some very new features of Sass. You *must* install the lastest haml code to run Compass.
 
 h2. Install Dependencies
 
