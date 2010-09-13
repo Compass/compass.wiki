@@ -14,8 +14,8 @@ h2. Class & Element Mixins
 
 Class mixins provide classes or define styles for elements. These will be scoped according to the selector you mix them into.
 
-| +reset-html |Mix into the html element selector to perform a complete reset for any page that includes the stylesheet. |
-| +reset-body | Mix into a body element if you want to limit the reset to pages selected by body class or id |
+| @+reset-html@ |Mix into the html element selector to perform a complete reset for any page that includes the stylesheet. |
+| @+reset-body@ | Mix into a body element if you want to limit the reset to pages selected by body class or id |
 
 h2. Style Mixins
 
