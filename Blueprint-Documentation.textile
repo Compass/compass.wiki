@@ -19,5 +19,6 @@ Blueprint modules give you access to the blueprint internals so that you can gen
 * [[Blueprint Documentation: Utilities Module]]
 
 h2. Blueprint Patterns
+
 * [[Blueprint Documentation: Buttons Pattern]]
 * [[Blueprint Documentation: Link Icons Pattern]]
