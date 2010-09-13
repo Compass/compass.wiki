@@ -1,4 +1,5 @@
 h1. Compass
+
 h2. Want _maintainable_, *semantic* CSS? Compass will show you the way.
 
 Compass is a Meta-Framework that provides ports of many of the best of breed CSS frameworks, ported to Sass and ready to use or even mix-and-match in your website.
