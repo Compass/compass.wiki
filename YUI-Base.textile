@@ -1,1 +1,1 @@
-The YUI Base module provides a single mixin @+yui-base@. This mixin will define sensible styles for your html elements so that a page with no specific styling looks ok. For details on what styles are established, go to the "source":http://github.com/chriseppstein/compass/tree/master/frameworks/yui/stylesheets/yui/modules/_base.sass.
+This page has "moved":http://wiki.github.com/chriseppstein/yui-compass-plugin/yui-base
