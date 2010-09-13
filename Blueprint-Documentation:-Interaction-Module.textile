@@ -1,6 +1,6 @@
 h2. Source
 
-See the "Blueprint Interaction Module":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/modules/_interaction.sass.
+See the "Blueprint Interaction Module":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/_interaction.sass.
 
 h2. Importing
 
