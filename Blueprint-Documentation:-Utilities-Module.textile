@@ -1,0 +1,13 @@
+h2. Source
+
+See the "Blueprint Utilities Module":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/modules/_utilities.sass.
+
+h2. Importing
+
+To import the Blueprint Utilities Module to any Sass File:
+
+<pre><code>@import blueprint/modules/utilities.sass</code></pre>
+
+h2. Constants
+
+All of the Blueprint Color constants can be overridden. For details on overriding constants see [[Overriding Constants]].
