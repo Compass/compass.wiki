@@ -5,18 +5,22 @@ h2. Install Dependencies
 
 <pre>
 <code>
-  git clone git://github.com/nex3/haml.git (or "download it":http://github.com/nex3/haml if you don't have git)
+  git clone git://github.com/nex3/haml.git
   cd haml
   rake install
 </code>
 </pre>
 
+If you don't have git installed, you can just "download an archive":http://github.com/nex3/haml
+
 h2. Install Compass
 
 <pre>
 <code>
-  git clone git://github.com/chriseppstein/compass.git (or "download it":http://github.com/chriseppstein/compass if you don't have git)
+  git clone git://github.com/chriseppstein/compass.git
   cd compass
   rake install
 </code>
 </pre>
+
+If you don't have git installed, you can just "download an archive":http://github.com/chriseppstein/compass
