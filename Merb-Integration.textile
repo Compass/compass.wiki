@@ -19,15 +19,12 @@ This step is optional, but highly recommended.  Edit @config/init.rb@ and add th
 
 <pre>
 <code>
-  Merb::Config.use do |c|
-    ...
-    # Added to support the Compass SASS MetaFramework
-    c[:compass] = {
-      :stylesheets => 'app/stylesheets',
-      :compiled_stylesheets => 'public/stylesheets/compiled'
-    }
-    ...
-  end
+Merb::BootLoader.before_app_loads do
+  Merb::Plugins.config[:compass] = {
+    :stylesheets => "app/stylesheets",
+    :compiled_stylesheets => "public/stylesheets/compiled"
+  }
+end
 </code>
 </pre>
 
