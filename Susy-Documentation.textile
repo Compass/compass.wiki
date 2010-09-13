@@ -1,4 +1,4 @@
-h2. More Official-sh Documentation
+h2. More Official-ish Documentation
 
 See "Eric Meyer's Github page":http://github.com/ericam/compass-susy-plugin.
 
