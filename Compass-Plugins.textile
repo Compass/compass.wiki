@@ -2,13 +2,15 @@ Compass allow you to easily download, install, and upgrade plugins that share de
 
 For instructions on how to install a plugin, please refer to the individual plugin's instructions.
 
+See also [[Supported Frameworks]].
+
 h1. Released Plugins
 
-* "960.gs":http://github.com/chriseppstein/compass-960-plugin
-* "Baseline":http://github.com/tdreyno/compass-baseline
-* "Compass Colors":http://github.com/chriseppstein/compass-colors
-* "Drupal Zen":http://github.com/bangpound/compass-drupal-zen-plugin
-* "Fancy Buttons":http://github.com/imathis/fancy-buttons - Mixins to get beautiful buttons with CSS gradients that degrade nicely.
+* "960.gs":http://github.com/chriseppstein/compass-960-plugin - a grid-based CSS framework
+* "Baseline":http://github.com/tdreyno/compass-baseline - a grid-based CSS framework with typography "http://baselinecss.com/":http://baselinecss.com/
+* "Compass Colors":http://github.com/chriseppstein/compass-colors - creates a <code>_theme.sass</code> "partial":http://sass-lang.com/docs/yardoc/file.SASS_REFERENCE.html#partials for working with colors in Sass, and generating color themes
+* "Drupal Zen":http://github.com/bangpound/compass-drupal-zen-plugin - adds the Drupal Zen theme STARTERKIT to Compass
+* "Fancy Buttons":http://github.com/imathis/fancy-buttons - "mixins":http://sass-lang.com/tutorial.html#mixins to get beautiful buttons with CSS gradients that degrade nicely
 * "GraphPaper":http://github.com/alexcabrera/graphpaper
 * "Grid Coordinates":http://github.com/adamstac/grid-coordinates
 * "Slickmap":http://github.com/tdreyno/compass-slickmap
