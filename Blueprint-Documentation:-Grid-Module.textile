@@ -1,4 +1,5 @@
-The source of the grid module can be found "here":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/modules/_grid.sass.
+The source of the grid module can be found "here":http://github.com/chriseppstein/compass/blob/master/lib/compass/frameworks/blueprint/stylesheets/blueprint/_grid.sass.
+
 
 h2. Importing
 
