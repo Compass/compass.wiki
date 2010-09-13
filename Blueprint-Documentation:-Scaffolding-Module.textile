@@ -1,4 +1,23 @@
-The scaffolding module from Blueprint was deprecated in Blueprint 0.9. This is what the styles were, but they're minimal:
+h2. Source
+
+See the "Blueprint Scaffolding Module":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/modules/_scaffolding.sass.
+
+h2. Importing
+
+To import the Blueprint Colors Module to any Sass File:
+
+<pre><code>@import blueprint/modules/scaffolding.sass</code></pre>
+
+h2. Constants
+
+All of the Blueprint scaffolding constants can be overridden. For details on overriding constants see [[Overriding Constants]].
+
+
+h2. Notes
+
+The scaffolding module from Blueprint was deprecated in Blueprint 0.9. 
+
+They're minimal:
 
 # top padding on the body
 # +box makes a padded box inside a column (with hardcoded background color)
