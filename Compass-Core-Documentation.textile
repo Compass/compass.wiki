@@ -2,9 +2,5 @@ Compass Core provides a common set of tools for use across all frameworks.
 
 h2. Compass Core Modules
 
-* [[Compass Core: Reset Module]]
-* [[Compass Core: Utilities Module]]
-
-h3. Compass Core: Reset Module
-
-*Q:* Does this replace the reset module provided by the other CSS frameworks? I notice that the reset.css from Blueprint is missing.
+* [[Compass Core: Reset Module]] - A comprehensive reset to make all browsers have the same starting style.
+* [[Compass Core: Utilities Module]] - Helpers that provide common styling patterns.
