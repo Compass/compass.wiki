@@ -1,3 +1,3 @@
 Please read "Tim Riley's blog post":http://log.openmonkey.com/post/73462983/using-compass-for-css-in-your-sinatra-application on this subject.
 
-Check out "the seaofclouds compass-sinatra":http://github.com/seaofclouds/compass-sinatra/ starter app and be up and running in no time!
+Check out this "sample compass-sinatra project":http://github.com/chriseppstein/compass-sinatra to get up and running in no time!
