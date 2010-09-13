@@ -30,4 +30,4 @@ p(. Fork, modify, commit, push, request pull.
 
 Have a favorite framework that's not supported?
 
-p(. Fork, modify, commit, push, request pull.
+p(. Read [[Adding Frameworks to Compass]]. Then fork, modify, commit, push, request pull.
