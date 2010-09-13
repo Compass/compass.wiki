@@ -10,7 +10,7 @@ h1. Released Plugins
 * "Drupal Zen":http://github.com/bangpound/compass-drupal-zen-plugin
 * "Fancy Buttons":http://github.com/imathis/fancy-buttons - Mixins to get beautiful buttons with CSS gradients that degrade nicely.
 * "GraphPaper":http://github.com/alexcabrera/graphpaper
-* "Grid Coordinates":http://github.com/handcrafted/grid-coordinates
+* "Grid Coordinates":http://github.com/adamstac/grid-coordinates
 * "Slickmap":http://github.com/tdreyno/compass-slickmap
 * "Susy":http://github.com/ericam/compass-susy-plugin
 
