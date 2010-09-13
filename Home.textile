@@ -38,7 +38,7 @@ h2{clear:both}. Want _maintainable_, *semantic* CSS? Compass will show you the w
 ** [[Staticmatic Integration]]
 ** [[Sinatra Integration]]
 ** [[Webby Integration]]
-* [[Scaffolds]] - Use others' designs to save time. Designers: share your designs easily.
+* [[Patterns]] - Use others' designs to save time. Designers: share your designs easily.
 
 h2. Bugs Reports, Discussions, Support
 
@@ -54,15 +54,15 @@ p(. Discuss it on the "mailing list":http://groups.google.com/group/compass-user
 
 +Know CSS like the back of your hand?+
 
-p(. Fork, modify, commit, push, request pull.
+p(. Compass needs some great designers to help kick start the plugin ecosystem. With compass, for the first time, designers can truly share designs in a semantic, customizable way. Please contact me if you would like to participate in the brainstorming and development of this new frontier.
 
 +Have a favorite framework that's not supported?+
 
-p(. Read [[Adding Frameworks to Compass]]. Then fork, modify, commit, push, request pull.
+p(. Compass has a plugin infrastructure that makes it easy to build your own and distribute it. Read [[Adding Frameworks to Compass]]. See the [960.gs Plugin](http://github.com/chriseppstein/compass-960-plugin/tree/master) for a concrete example.
 
-+Want to help support compass in other ruby frameworks?+
++Want to help support compass in other frameworks?+
 
-p(. Fork, modify, commit, push, request pull.
+p(. You just need to implement an installer that understands the directory structure of the framework and a command line switch. Contact me for details and then fork, modify, commit, push, request pull.
 
 +Can you code in Ruby?+
 
