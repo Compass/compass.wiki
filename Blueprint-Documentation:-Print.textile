@@ -1,12 +1,12 @@
 The print stylesheet does sensible things for print. 
 
 * Shows the full URL for link like this: 
-
+<code>
 =blueprint-show-link-urls
   &:after
     :content " (" attr(href) ")"
     :font-size 90%
-
+</code>
 which is pretty nice.
 
 also it does some best-guesses at making your page work for print:
