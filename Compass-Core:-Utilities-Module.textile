@@ -1,5 +1,6 @@
 h2. Class & Element Mixins
-
+NOTE: This wiki page is dreadfully out of date. Please update me!
+Until then go to the "source":http://github.com/chriseppstein/compass/tree/master/frameworks%2Fcompass%2Fstylesheets%2Fcompass%2Futilities: 
 Class mixins provide classes or define styles for elements. These will be scoped according to the selector you mix them into.
 
 No class or element mixins are provided by this module.
