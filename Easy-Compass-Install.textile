@@ -1,5 +1,7 @@
 h1. Easy Compass Install (on Rails)
 
+*NOTE!* As of 03/22/2010, this appears outdated.  Please see [[Getting Started]] instead.
+
 It's as easy as _1, 2, 3!_
 
 1. Add the following lines to your environment.rb
