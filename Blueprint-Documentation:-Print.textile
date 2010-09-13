@@ -1,15 +1,17 @@
 The print stylesheet does sensible things for print. 
 
 * Shows the full URL for link like this: 
+
 <code>
 =blueprint-show-link-urls
-  &:after
-    :content " (" attr(href) ")"
-    :font-size 90%
+&:after
+:content " (" attr(href) ")"
+:font-size 90%
 </code>
+
 which is pretty nice.
 
-also it does some best-guesses at making your page work for print:
+Also it does some best-guesses at making your page work for print:
 * adds some extra definition to hr tags
 * sets your fonts according to blueprint_font_family (which is defined by your @import modules/typography.sass )
 
