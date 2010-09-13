@@ -55,7 +55,7 @@ If you're using compass stand-alone:
 
 h2. Learn Sass
 
-If you don't yet know Sass, please take the time to read through the "documentation":http://haml.hamptoncatlin.com/docs/rdoc/classes/Sass.html.
+If you don't yet know Sass, please take the time to read through the "documentation":http://sass-lang.com/docs.html.
 
 Also note that you may find it bewildering to get started without reading the Compass source code. Reading the source code will help you understand
 
