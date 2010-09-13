@@ -12,7 +12,7 @@ The Susy framework is relatively new and so far includes mixins for a grid with 
 
 h2. Tutorial
 
-"The Oddbird Susy Tutorial":http://www.oddbird.net/susy/tutorial/
+"The Oddbird Susy Tutorial":http://susy.oddbird.net/tutorial/
 
 h2. Basic Installation 
 
