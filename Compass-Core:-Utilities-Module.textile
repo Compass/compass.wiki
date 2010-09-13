@@ -19,8 +19,8 @@ h2. General Utilities
 The "General Utilities":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/utilities/_general.sass sub-module contains the following sub-modules:
 
 |_<. %{white-space:nowrap;}Sub-Module% |_<. Mixin |_<. Description |
-|^. "clearfix":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/utilities/general/_clearfix.sass |^. %{white-space:nowrap;}@+clearfix@% | Provides float clearing so that the bottom of an element containing floated elements falls below them. Uses the "overflow:hidden":http://www.sitepoint.com/blogs/2005/02/26/simple-clearing-of-floats/ strategy.  A "width is recommended":http://www.quirksmode.org/blog/archives/2005/03/clearing_floats.html. |
-|^.         |^. %{white-space:nowrap;}@+pie-clearfix@% | float clearing using generated content: "PIE Easy Clearing":http://www.positioniseverything.net/easyclearing.html |
+|^. "clearfix":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/utilities/general/_clearfix.sass |^. %{white-space:nowrap;}@+clearfix@% | Provides float clearing so that the bottom of an element containing floated elements falls below them. Uses the "overflow:hidden":http://www.sitepoint.com/blogs/2005/02/26/simple-clearing-of-floats/ strategy.  A "width is recommended":http://www.quirksmode.org/blog/archives/2005/03/clearing_floats.html. See also comments below. |
+|^.         |^. %{white-space:nowrap;}@+pie-clearfix@% | float clearing using generated content: "PIE Easy Clearing":http://www.positioniseverything.net/easyclearing.html. See also comments below. |
 |^. float |^. %{white-space:nowrap;}@+float-left@% | float:left with fix for double-margin bug |
 |^.         |^. %{white-space:nowrap;}@+float-right@% | float:right with fix for double-margin bug |
 |^.         |^. %{white-space:nowrap;}@+float(side)@% | alternate syntax for the above two |
@@ -30,6 +30,19 @@ The "General Utilities":http://github.com/chriseppstein/compass/blob/master/fram
 |          |^. %{white-space:nowrap;}@+min-width@% |  cross browser min-width |
 |^. reset |^. many mixins | see "Reset Module documentation":http://wiki.github.com/chriseppstein/compass/compass-core-reset-module  |
 |^. tag_cloud |^. %{white-space:nowrap;}@+tag-cloud([base_size])@% | Provides class names that adjust the font-sizes for a tag cloud. |
+
+More about clearfix:
+
+The overflow:hidden technique (+clearfix) has its side-effects, but it covers many cases, and it’s short. There are two specific situations where this technique would cause you problems, where content needs to show outside the box:
+* Suckerfish-style dropdowns
+* box-shadow or other CSS3 transformations (see "blog post":http://aloestudios.com/2009/12/goodbye-overflow-clearing-hack/)
+
+The content:after technique (+pie-clearfix) avoids these side-effects, but it is verbose. Compass will cause a fair amount of repetition in the output, so this mixin is not the default. You can get around this by grouping clearfixed rulese:
+
+<pre><code>.check-one, .check-two
+  +pie-clearfix</code></pre>
+
+The bottom line is that Compass has to make a compromise. The +pie-clearfix mixin would probably be a stronger default to avoid side-effects, but the simpler overflow:hidden method is preferable to avoid massive repetition. As long as you’re aware of the issues +clearfix can present, you can decide where to switch methods or plan ahead by grouping your +pie-clearfix rules together. 
 
 You can import the entire General Utilities sub-module:
 <pre><code>@import compass/utilities/general.sass</code></pre>
@@ -77,13 +90,13 @@ You can import any List Sub-Module with:
 
 |_<. %{white-space:nowrap;}Sub-Module% |_<. Mixin |_<. Description |
 | bullets | %{white-space:nowrap;}@+no-bullet@% | Turn off the bullet for an element of a list. |
-| bullets | %{white-space:nowrap;}@+no-bullets@% | Turn off all the bullets for a list. |
-|^. bullets |^. @+pretty-bullets(bullet_icon, width, height[, line_height, padding])@ | Makes a list use a background image for a bullet.
+|            | %{white-space:nowrap;}@+no-bullets@% | Turn off all the bullets for a list. |
+|            |^. @+pretty-bullets(bullet_icon, width, height[, line_height, padding])@ | Makes a list use a background image for a bullet.
 It should be used like this for an icon that is 5x7:<pre><code>ul.pretty
   +pretty-bullets(/images/my-icon.png, 5px, 7px)</code></pre> |
 |^. horizontal_list |^. %{white-space:nowrap;}@+horizontal-list([padding])@% | A list that is laid out such that the elements are floated left and won't wrap. This is not an inline list. |
 |^. inline_list |^. %{white-space:nowrap;}@+inline-list@% | Makes a list inline so that it will flow like normal text. |
-|^. inline_list |^. %{white-space:nowrap;}@+comma-delimited-list@% | Like an inline list, but with elements separated by commas. This will not work in all browsers. "More info":http://github.com/chriseppstein/compass/tree/master/frameworks/compass/stylesheets/compass/utilities/lists/_inline_list.sass#L13. |
+|                   |^. %{white-space:nowrap;}@+comma-delimited-list@% | Like an inline list, but with elements separated by commas. This will not work in all browsers. "More info":http://github.com/chriseppstein/compass/tree/master/frameworks/compass/stylesheets/compass/utilities/lists/_inline_list.sass#L13. |
 
 h2. Table Utilities
 
