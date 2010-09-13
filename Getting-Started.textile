@@ -4,7 +4,7 @@ h2. Install Dependencies
 # Sass - Sass is part of the Ruby-based project called "Haml":http://haml.hamptoncatlin.com/download/. Compass is using some very new features of Sass. You'll need their lastest code to run Compass.
 
 <pre><code>
-git clone git://github.com/nex3/haml.git (or <a href="http://github.com/nex3/haml">download it</a> if you don't have git)
+git clone git://github.com/nex3/haml.git (or "download it":http://github.com/nex3/haml if you don't have git)
 cd haml
 rake install
 </code></pre>
@@ -12,7 +12,7 @@ rake install
 h2. Install Compass
 
 <pre><code>
-git clone git://github.com/chriseppstein/compass.git (or <a href="http://github.com/chriseppstein/compass">download it</a> if you don't have git)
+git clone git://github.com/chriseppstein/compass.git (or "download it":http://github.com/chriseppstein/compass if you don't have git)
 cd compass
 rake install
 </code></pre>
