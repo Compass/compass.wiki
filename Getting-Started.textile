@@ -29,6 +29,24 @@ h2. Install Compass
 
 If you don't have git installed, you can just "download an archive":http://github.com/chriseppstein/compass/tarball/master
 
+h2. Create your Project
+
+If you're using one of the following application technologies please read the respective pages:
+* [[Ruby on Rails Integration]] 
+* [[Merb Integration]]
+* [[Staticmatic Integration]]
+
+If you're using compass stand-alone:
+<pre>
+<code>
+  compass -f blueprint project-name
+  cd project-name
+  # ... edit your sass files in the src directory...
+  compass -u
+  # use the css files in the stylesheets directory
+</code>
+</pre>
+
 h2. Learn Sass
 
 If you don't yet know Sass, please take the time to read through the "documentation":http://haml.hamptoncatlin.com/docs/rdoc/classes/Sass.html.
