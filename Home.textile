@@ -9,7 +9,7 @@ h2{clear:both}. What the Community is Saying about Compass
 <div style="float:left; width: 300px; position: relative;">
 
 <span style="font-size: 48px; position: absolute; top: 0px; left: 0px;">&ldquo;</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Compass is exactly how I expect a CSS framework should work.
-Code less, do more. Wickedly cool<span style="position: relative">.<span style="font-size: 48px; position: absolute; bottom: 0px; right: 0px;">&rdquo;</span></span>
+Code less, do more. Wickedly cool<span style="position: relative">.<span style="font-size: 48px; position: absolute; top: -14px; left: 5px;">&rdquo;</span></span>
 
 </div>
 
