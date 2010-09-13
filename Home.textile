@@ -6,7 +6,7 @@ h2. Want _maintainable_, *semantic* CSS? Compass will show you the way.
 
 * [[Getting Started]] - Download, Install, and set up your first project in minutes.
 * [[Supported Frameworks]] - See what frameworks are supported and view documentation for how to use each of them
-* "Best Practices"[[BestPractices]] - How to easily build a Semantic web page using Compass.
-* "Command Line Tool"[[CommandLineTool]] - Full documentation and usage examples for the @compass@ comand-line utility.
-* "Ruby on Rails Integration"[[RoRIntegration]] - How to configure your RoR application to use Compass.
+* [[Best Practices]] - How to easily build a Semantic web page using Compass.
+* [[Command Line Tool]] - Full documentation and usage examples for the @compass@ comand-line utility.
+* [[Ruby on Rails Integration]] - How to configure your RoR application to use Compass.
 * [[Scaffolds]] - Use others' designs to save time. Designers: share your designs easily.
