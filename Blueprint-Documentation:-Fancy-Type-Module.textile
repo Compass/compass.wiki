@@ -15,6 +15,19 @@ Then you have to mix it in:
         +fancy-type
 </code></pre>
 
+You get this: 
+
+<pre><code>
+=fancy-type
+  +fancy-paragraphs
+  .caps
+    +caps
+  .dquo
+    +dquo
+  .alt
+    +alt
+</code></pre>
+
 Read the source code to understand what is going on!
 
 h2. Constants
