@@ -4,3 +4,7 @@ Not all compass plugins are "CSS Frameworks". They can be full page designs or c
 3. Static assets like images and javascript files.
 
 Where it makes sense, users can stamp out patterns as many times as they like and give them different names when they do.
+
+Read More:
+* [[Using Patterns]]
+* [[Sharing Patterns]]
