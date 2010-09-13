@@ -43,6 +43,7 @@ h2{clear:both}. Want _maintainable_, *semantic* CSS? Compass will show you the w
 ** [[Staticmatic Integration]]
 ** [[Sinatra Integration]]
 ** [[Webby Integration]]
+*  "bissell vacuum cleaner filter":http://astore.amazon.com/bissellcleaner-20?_encoding=UTF8&node=119
 * [[Patterns]] - Copy and pasting CSS from a blog post is *lame*.
 ** [[Using Patterns]] - Use others' designs to save time while keeping your page semantic.
 ** [[Sharing Patterns]] - Share your designs for whole pages or UI widgets. Effortlessly distribute bug fixes to your users.
