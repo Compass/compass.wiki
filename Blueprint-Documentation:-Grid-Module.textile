@@ -14,6 +14,7 @@ h2. Class & Element Mixins
 
 Class mixins provide classes or define styles for elements. These will be scoped according to the selector you mix them into.
 
+| *Mixin* | *Description* |
 | %{white-space:nowrap;}@+blueprint-grid@% | Mix into a selector to get all the blueprint grid CSS classes scoped by that selector. |
 
 h2. Style Mixins
