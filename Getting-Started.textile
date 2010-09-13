@@ -57,6 +57,8 @@ h2. Learn Sass
 
 If you don't yet know Sass, please take the time to read through the "documentation":http://sass-lang.com/docs.html.
 
+h2. Compass Source Code
+
 Also note that you may find it bewildering to get started without reading the Compass source code. Reading the source code will help you understand
 
 * Some of the included frameworks
