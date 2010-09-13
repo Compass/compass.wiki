@@ -20,6 +20,7 @@ h2. Plugins that are Works-In-Progress
 * "Aristo":http://github.com/hpoydar/compass-aristo-plugin
 * "Elastic":http://github.com/marnen/compass-elastic-plugin
 * "Fluid 960":http://github.com/jtoy/compass-fluid960-plugin
+* "jQuery":http://github.com/kosmas58/compass-jquery-plugin
 * "Winston":http://github.com/Wolfr/winston-compass-plugin
 * "YAML":http://github.com/djmaze/compass-yaml-plugin
 
