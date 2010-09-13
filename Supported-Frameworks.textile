@@ -3,3 +3,5 @@
 | Blueprint | 0.8.0 | Stable | "http://blueprintcss.org/":http://blueprintcss.org/ | [[Blueprint Documentation]] |
 | YUI | 2.5.2 | Beta | "http://developer.yahoo.com/yui/grids/":http://developer.yahoo.com/yui/grids/ | [[YUI Documentation]] |
 | 960 | 1.0 | Stable | "http://960.gs/":http://960.gs/ | "Compass 960 Plugin":http://github.com/chriseppstein/compass-960-plugin |
+
+See also [[Compass Plugins]].
