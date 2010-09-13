@@ -1,1 +1,4 @@
-Placeholder. Feel free to add documentation here.
+The Port of YUI's CSS to Sass provides access to three modules:
+* [[YUI Base]] - After resetting, the YUI Base module is responsible for building the styles back up.
+* [[YUI Fonts]] - Sets up the YUI Typography.
+* [[YUI Grids]] - Provides tools for laying out your webpage.
