@@ -1,0 +1,8 @@
+Compass allow you to easily download, install, and upgrade plugins that share design and design elements between users and projects.
+
+For instructions on how to install a plugin, please refer to the individual plugin's instructions.
+
+h1. List of Available Plugins
+
+* "960.gs":http://github.com/chriseppstein/compass-960-plugin
+* "Drupal Zen":http://github.com/bangpound/compass-drupal-zen-plugin
