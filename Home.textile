@@ -1,6 +1,6 @@
-!{margin: 0px 0px 10px 10px; float: left; width: 400px;}http://compass-style.org/images/compass.png!
+!{margin: 0px 0px 4em 10px; float: left; width: 400px;}http://compass-style.org/images/compass.png!
 
-Compass is a CSS Meta-Framework that provides ports of the best of breed CSS frameworks to Sass and ready to use in your ruby-based web application or stand-alone via a simple command-line interface.
+Compass is a stylesheet authoring tool that uses a the Sass stylesheet language to make your stylesheets smaller and your web site easier to maintain. Compass provides ports of the best of breed css frameworks that you can use without forcing you to use their presentational class names. It's a new way of thinking about stylesheets that must be seen in action!
 
 h2{clear:both}. Watch the Screencast
 
