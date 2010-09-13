@@ -33,6 +33,7 @@ h2. Create your Project
 
 If you're using one of the following application technologies please read the respective pages (sorted alphabetically):
 
+* "Jekyll Integration":http://chrononaut.net/2009/05/08/using-compass-with-jekyll.html
 * [[Merb Integration]]
 * [[nanoc Integration]]
 * [[Ramaze Integration]]
