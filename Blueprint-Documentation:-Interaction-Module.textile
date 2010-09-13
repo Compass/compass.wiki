@@ -6,7 +6,7 @@ h2. Importing
 
 To import the Blueprint Interaction Module to any Sass File:
 
-<pre><code>@import blueprint/modules/interaction.sass</code></pre>
+<pre><code>@import blueprint/interaction.sass</code></pre>
 
 h2. Constants
 
