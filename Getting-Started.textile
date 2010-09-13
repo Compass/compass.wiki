@@ -16,6 +16,12 @@ h2. Install Compass
 sudo gem install compass
 </pre>
 
+To install the latest development version of Compass (needed for example when using Compass with Drupal) use
+
+<pre>
+ sudo gem install --version '> 0.10.0.pre9' compass
+</pre>
+
 h2. Updating Compass to the latest version
 
 If you've already installed compass previously, this will update compass for you.
