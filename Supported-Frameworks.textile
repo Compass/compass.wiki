@@ -1,8 +1,5 @@
-| *Framework* | *Status* | *Homepage* | *Documentation* |
-| Compass Core | Under Development | "http://github.com/chriseppstein/compass":http://github.com/chriseppstein/compass | [[Compass Core Documentation]] |
-| Blueprint | 0.7.1 Ported | "http://blueprintcss.org/":http://blueprintcss.org/ | [[Blueprint Documentation]] |
-| YUI | 2.5.2 Partial[1] | "http://developer.yahoo.com/yui/grids/":http://developer.yahoo.com/yui/grids/ | [[YUI Documentation]] |
-| YAML | Planned | "http://www.yaml.de/en/":http://www.yaml.de/en/ | - |
-| 960 | Planned | "http://960.gs/":http://960.gs/ | - |
-
-fn1. Yahoo reset, base, fonts are ported. Grid is pending still. As is any serious QA effort.
+| *Framework* | *Version* | *Status* | *Homepage* | *Documentation* |
+| Compass Core | N/A | Alpha | "http://github.com/chriseppstein/compass":http://github.com/chriseppstein/compass | [[Compass Core Documentation]] |
+| Blueprint | 0.7.1 | Stable | "http://blueprintcss.org/":http://blueprintcss.org/ | [[Blueprint Documentation]] |
+| YUI | 2.5.2 | Beta | "http://developer.yahoo.com/yui/grids/":http://developer.yahoo.com/yui/grids/ | [[YUI Documentation]] |
+| 960 | 1.0 | Beta | "http://960.gs/":http://960.gs/ | "Compass 960 Plugin":http://github.com/chriseppstein/compass-960-plugin |
