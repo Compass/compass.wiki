@@ -8,7 +8,7 @@ h1. Released Plugins
 * "Compass Colors":http://github.com/chriseppstein/compass-colors
 * "Drupal Zen":http://github.com/bangpound/compass-drupal-zen-plugin
 * "GraphPaper":http://github.com/alexcabrera/graphpaper
-* "Grid Coordinates":http://github.com/handcrafted/compass-grid-coordinates-plugin
+* "Grid Coordinates":http://github.com/handcrafted/grid-coordinates
 * "Slickmap":http://github.com/tdreyno/compass-slickmap
 * "Susy":http://github.com/ericam/compass-susy-plugin
 
