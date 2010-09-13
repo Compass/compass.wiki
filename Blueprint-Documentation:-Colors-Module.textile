@@ -1,6 +1,6 @@
 h2. Source
 
-See the "Blueprint Colors Module":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/modules/_colors.sass.
+See the "Blueprint Colors Module":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/_colors.sass.
 
 h2. Importing
 
