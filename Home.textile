@@ -7,7 +7,7 @@ Compass is a CSS Meta-Framework that provides ports of the best of breed CSS fra
 h2{clear:both}. Want _maintainable_, *semantic* CSS? Compass will show you the way.
 
 * [[Getting Started]] - Download, Install, and set up your first project in minutes.
-* [[Supported Frameworks]] - See what frameworks are supported and view documentation for how to use each of them
+* [[Supported Frameworks]] - Summary of each supported framework, ported version, status, etc.
 ** [[Compass Core Documentation]]
 ** [[Blueprint Documentation]]
 * [[Best Practices]] - How to easily build a Semantic web page using Compass.
