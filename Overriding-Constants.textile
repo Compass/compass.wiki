@@ -1,8 +1,8 @@
 Sass provides a way of setting a variable using <a href="http://sass-lang.com/docs/yardoc/file.SASS_REFERENCE.html#optional_assignment_">conditional assignment</a>. This is useful for initializing constants with a value unless they are already set. Compass uses conditional assignment for all configurable constants.
 
-To override a compass default value for any constant create a stylesheet named _base.sass and import it before importing any compass libraries into your stylesheet. In your base stylesheet, you can now define values for configurable constants.
+To override a compass default value for any constant, create a Sass "partial":http://sass-lang.com/docs/yardoc/file.SASS_REFERENCE.html#partials file named _base.sass and define values for configurable constants in that file.  Ensure these definitions appear before importing any compass libraries that use the constants.
 
-h2. Example
+h2. Example 1
 
 h3. _base.sass
 
@@ -11,6 +11,23 @@ h3. _base.sass
 h3. screen.sass
 
 <pre><code>@import base.sass, blueprint/modules/grid.sass
+
+#header
+  +column(32)
+</code></pre>
+
+h2. Example 2
+
+h3. _base.sass
+
+<pre><code>!blueprint_grid_columns = 32
+
+@import blueprint/modules/grid.sass
+</code></pre>
+
+h3. screen.sass
+
+<pre><code>@import base.sass
 
 #header
   +column(32)
