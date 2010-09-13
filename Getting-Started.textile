@@ -23,13 +23,10 @@ h2. Install Compass
 
 <pre>
 <code>
-  git clone git://github.com/chriseppstein/compass.git
-  cd compass
-  rake install
+  gem sources --add http://gems.github.com/
+  sudo gem install chriseppstein-compass
 </code>
 </pre>
-
-If you don't have git installed, you can just "download an archive":http://github.com/chriseppstein/compass/tarball/master
 
 h2. Create your Project
 
