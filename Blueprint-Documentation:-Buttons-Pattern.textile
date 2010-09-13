@@ -1,0 +1,17 @@
+h2. Source
+
+See the "Blueprint Buttons Pattern Module":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/modules/_colors.sass.
+
+h2. Importing
+
+To import the Blueprint Colors Module to any Sass File:
+
+<pre><code>@import blueprint/modules/colors.sass</code></pre>
+
+h2. Constants
+
+All of the Blueprint constants can be overridden. For details on overriding constants see [[Overriding Constants]].
+
+h2. Notes
+
+This has a little misleadingly generic name -- really it is for anchor tags that you want to include a standard set of icons. The basic install includes files called "Cross" (for errors) "Key" (for login) and "Tick" (for green checkmarks). To work properly you must have your paths set correctly in your config file, and you must have public access to the images.
