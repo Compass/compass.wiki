@@ -12,8 +12,9 @@ h2{clear:both}. Want _maintainable_, *semantic* CSS? Compass will show you the w
 ** [[Blueprint Documentation]]
 * [[Best Practices]] - How to easily build a Semantic web page using Compass.
 * [[Command Line Tool]] - Full documentation and usage examples for the @compass@ comand-line utility.
-* [[Ruby on Rails Integration]] - How to configure your RoR application to use Compass.
-* [[Merb Integration]] - How to configure your Merb application to use Compass.
+* Application Server Integration - How to configure your application server to use Compass.
+** [[Ruby on Rails Integration]] 
+** [[Merb Integration]]
 * [[Scaffolds]] - Use others' designs to save time. Designers: share your designs easily.
 
 h2. Bugs Reports, Discussions, Support
