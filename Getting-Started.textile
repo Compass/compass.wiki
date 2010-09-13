@@ -11,7 +11,7 @@ h2. Install Dependencies
 </code>
 </pre>
 
-If you don't have git installed, you can just "download an archive":http://github.com/nex3/haml
+If you don't have git installed, you can just "download an archive":http://github.com/nex3/haml/tarball/master
 
 h2. Install Compass
 
@@ -23,4 +23,4 @@ h2. Install Compass
 </code>
 </pre>
 
-If you don't have git installed, you can just "download an archive":http://github.com/chriseppstein/compass
+If you don't have git installed, you can just "download an archive":http://github.com/chriseppstein/compass/tarball/master
