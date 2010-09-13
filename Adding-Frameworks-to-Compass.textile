@@ -1,7 +1,3 @@
-Note: This page has been ported to the new docs.
+h1. This Page Has Moved
 
-Basically, you have to add a folder under @compass/frameworks@ and then register it by creating a file in @compass/lib/compass/frameworks/@ and requiring it in @compass/lib/compass/frameworks.rb@.
-
-Follow the example of existing frameworks and then edit this wiki page to make it better.
-
-See also [[Supported Frameworks]].
+Please go to: "http://compass-style.org/docs/tutorials/extensions/":http://compass-style.org/docs/tutorials/extensions/
