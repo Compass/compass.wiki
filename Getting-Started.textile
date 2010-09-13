@@ -31,4 +31,5 @@ If you don't yet know Sass, please take the time to read through the "documentat
 
 h2. Syntax Highlighting
 
-A complete "list of Syntax Highlighting tools":http://groups-beta.google.com/group/haml/web/syntax-highlighting for Sass. If you use TextMate, I recommend the Bundle by "SeaOfClouds":http://github.com/seaofclouds/sass-textmate-bundle
+A complete "list of Syntax Highlighting tools":http://groups-beta.google.com/group/haml/web/syntax-highlighting for Sass.
+If you use TextMate, I recommend the Bundle by "SeaOfClouds":http://github.com/seaofclouds/sass-textmate-bundle
