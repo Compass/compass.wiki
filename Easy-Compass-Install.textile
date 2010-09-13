@@ -4,10 +4,12 @@ It's as easy as _1, 2, 3!_
 
 1. Add the following lines to your environment.rb
 
-<b>config.gem "haml"
-gem "chriseppstein-compass", :source => "http://gems.github.com/", :lib => "compass"</b>
+<b>gem "haml", :lib => "haml", :version => ">=2.2.0"
+config.gem "chriseppstein-compass", :source => "http://gems.github.com/", :lib => "compass"</b>
 
 2. Run <b>rake gems:install</b>
 <notextile>
 3. Then <b>compass --rails .</b>
 </notextile>
+
+Note: If you are migrating an application to a new development machine, you will _need_ to run <b>sudo gem install compass</b> to run <b>rake gems:install</b> because the compass plugin requires the gem compass and rake gems:install loads the environment.
