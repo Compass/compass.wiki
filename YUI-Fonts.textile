@@ -28,9 +28,7 @@ h2. Importing
 
 To import the YUI Fonts Module to any Sass File:
 
-<pre><code>@import yui/modules/fonts.sass
-</code>
-</pre>
+<pre><code>@import yui/modules/fonts.sass</code></pre>
 
 h2. Constants
 
