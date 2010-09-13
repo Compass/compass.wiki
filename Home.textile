@@ -8,7 +8,7 @@ h2{clear:both}. What the Community is Saying about Compass
 
 <div style="float:left; width: 300px;">
 
-&ldquo;Compass is exactly how I expect a CSS framework should work.
+<span>&ldquo;</span>Compass is exactly how I expect a CSS framework should work.
 Code less, do more. Wickedly cool.&rdquo;
 
 </div>
