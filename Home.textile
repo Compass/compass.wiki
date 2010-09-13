@@ -25,6 +25,7 @@ Code less, do more. Wickedly cool<span style="position: relative">.<span style="
 <div style="float: right" class="ohloh">
 <script type="text/javascript" src="http://www.ohloh.net/projects/26901/widgets/project_users?style=gray"></script>
 </div>
+<div style="clear:both">More quotes on <a href="https://twitter.com/chriseppstein/favorites">Twitter</a>.</div>
 
 h2{clear:both}. Want _maintainable_, *semantic* CSS? Compass will show you the way.
 
