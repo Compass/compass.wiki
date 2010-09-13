@@ -6,14 +6,11 @@ h2. Example
 
 h3. _base.sass
 
-<pre><code>
-!blueprint_grid_columns = 32
-</code></pre>
+<pre><code>!blueprint_grid_columns = 32</code></pre>
 
 h3. screen.sass
 
-<pre><code>
-@import base.sass, blueprint/modules/grid.sass
+<pre><code>@import base.sass, blueprint/modules/grid.sass
 
 #header
   +column(32)
