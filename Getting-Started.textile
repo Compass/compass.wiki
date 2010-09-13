@@ -51,7 +51,11 @@ If you're using compass stand-alone:
   # If you create an index.html file (in project-name) using the sample in
   # the Compass Primer,  be sure to uncomment the "+blueprint" line in
   # file src/screen.sass so that a .container class gets defined.  Otherwise
-  # you won't get any blueprint styling!  Recompile:
+  # you won't get any blueprint styling!  Also, as shown in the screencast above,
+  # if your project directory is not the root of your web server, change
+  # <link href="/stylesheets... links to
+  # <link href="stylesheets... to make them relative
+  # Recompile:
   compass -u
   # use the css files in the stylesheets directory
 </code>
