@@ -24,7 +24,7 @@ Style mixins provide styles that can be mixed into any selector.
 | *Mixin* | *Description* |
 | %{white-space:nowrap;}@+container@% | Defines the selector as container of columns. |
 | %{white-space:nowrap;}@+column(n[, last])@% | Defines the selector as a column. The first argument is the number of grid units to span and the second argument is a boolean that indicates whether the column is the last in the current row. E.g. @+column(12)@ or @+column(8, true)@ |
-| %{white-space:nowrap;}@+span(n[, last])@% | Defines the selector as spanning @n@ grid units in width without bringing along the other column styles. This is useful on non div elements where alignment is required but floating is not. The first argument is the number of grid units to span and the second argument is a boolean that indicates whether the column is the last in the current row. E.g. @+span(12)@ or @+span(8, true)@ |
+| %{white-space:nowrap;}@+span(n)@% | Defines the selector as spanning @n@ grid units in width without bringing along the other column styles. This is useful on non div elements where alignment is required but floating is not. The argument is the number of grid units to span. E.g. @+span(12)@ |
 | %{white-space:nowrap;}@+last@% | Declares a column is the last column in its row. This mixin is useful when you need to apply last styles separately from the column declaration. E.g. @+last@ |
 | %{white-space:nowrap;}@+append(n)@% | Appends n grid units to the right of the column. E.g. @+append(2)@ |
 | %{white-space:nowrap;}@+prepend(n)@% | Prepends n grid units to the left of the column. E.g. @+prepend(2)@ |
