@@ -5,3 +5,8 @@ See the "Blueprint Buttons Pattern Module":http://github.com/chriseppstein/compa
 h2. Notes
 
 This is for anchor tags that you want to include a standard set of icons. The basic install includes files called "Cross" (for errors) "Key" (for login) and "Tick" (for green checkmarks). To work properly you must have your paths set correctly in your config file, and you must have public access to the images.
+
+h2. Discussion
+
+This is an improvement on this: 
+http://particletree.com/features/rediscovering-the-button-element/
