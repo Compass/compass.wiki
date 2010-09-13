@@ -28,8 +28,7 @@ h2. Create a Rails app and add Compass with Susy
 <pre>
 rails *projectname*
 cd *projectname*
-haml --rails .
-compass -r susy -f susy --rails . 
+compass init rails . -r susy --using susy/project 
 </pre>
 
 h2. Discussion
