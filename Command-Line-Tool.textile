@@ -13,6 +13,12 @@ h3(#installing). Setting up a new project
 *Generate* a project with a _specific directory structure_ (a.k.a. install into an existing project):
 <pre><code>compass --sass-dir=src/sass --css-dir=assets/stylesheets --javascript-dir=assets/javascripts --images-dir=assets/images my_project</code></pre>
 
+*Generate* a project _based on a previous compass project structure_:
+<pre><code>mkdir new_project
+cp old_project/config.rb new_project/config.rb
+cd new_project
+compass -f blueprint --install</code></pre>
+
 *Generate* a project using a plugin:
 <pre><code>compass -r plugin_library -f framework_name my_project</code></pre>
 
