@@ -17,6 +17,7 @@ h2. Sass Libraries
 
 h2. Plugins that are Works-In-Progress
 
+* "Aristo":http://github.com/hpoydar/compass-aristo-plugin
 * "Elastic":http://github.com/marnen/compass-elastic-plugin
 * "Fluid 960":http://github.com/jtoy/compass-fluid960-plugin
 * "Winston":http://github.com/Wolfr/winston-compass-plugin
