@@ -1,4 +1,4 @@
-To use compass in Ramaze, first ' require "compass" ', then in your controller add
+To use compass in Ramaze, first @require "compass"@, then in your controller add
 
 <pre>
 <code>
