@@ -6,6 +6,12 @@ h2{clear:both}. Watch the Screencast
 
 <object width="660" height="371"><param name="allowfullscreen" value="true" /><param name="allowscriptaccess" value="always" /><param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=4335944&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=0&amp;show_portrait=0&amp;color=00ADEF&amp;fullscreen=1" /><embed src="http://vimeo.com/moogaloop.swf?clip_id=4335944&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=0&amp;show_portrait=0&amp;color=00ADEF&amp;fullscreen=1" type="application/x-shockwave-flash" allowfullscreen="true" allowscriptaccess="always" width="660" height="371"></embed></object>
 
+h2{clear:both}. New Documentation Project
+
+We are currently in the process of creating "new documentation for Compass":http://github.com/chriseppstein/compass/tree/docs/doc-src. The wiki docs are largely correct for compass v0.8, If you see some pages marked as ported, this means that you shouldn't edit that page and expect the change to be ported to the new docs.
+
+Note: This page has been ported to the new docs.
+
 h2{clear:both}. What the Community is Saying about Compass
 
 <div style="float:left; width: 270px; position: relative;">
