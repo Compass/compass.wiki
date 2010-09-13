@@ -60,7 +60,7 @@ p(. Compass needs some great designers to help kick start the plugin ecosystem. 
 
 +Have a favorite framework that's not supported?+
 
-p(. Compass has a plugin infrastructure that makes it easy to build your own and distribute it. Read [[Adding Frameworks to Compass]]. See the [960.gs Plugin](http://github.com/chriseppstein/compass-960-plugin/tree/master) for a concrete example.
+p(. Compass has a plugin infrastructure that makes it easy to build your own and distribute it. Read [[Adding Frameworks to Compass]]. See the "960.gs Plugin":http://github.com/chriseppstein/compass-960-plugin/tree/master for a concrete example.
 
 +Want to help support compass in other frameworks?+
 
