@@ -31,6 +31,7 @@ h2{clear:both}. Want _maintainable_, *semantic* CSS? Compass will show you the w
 ** [[Compass Core Documentation]]
 ** [[Blueprint Documentation]]
 ** [[YUI Documentation]]
+** [[960.gs Documentation]]
 * [[Best Practices]] - How to easily build a Semantic web page using Compass.
 * [[Command Line Tool]] - Full documentation and usage examples for the @compass@ comand-line utility.
 * Application Server Integration - How to configure your application server to use Compass.
