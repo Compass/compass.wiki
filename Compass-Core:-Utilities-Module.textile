@@ -1,15 +1,120 @@
-NOTE: This wiki page is dreadfully out of date. Please update me!
-Until then go to the "source":http://github.com/chriseppstein/compass/tree/master/frameworks%2Fcompass%2Fstylesheets%2Fcompass%2Futilities
+Check out the "Utilities Demo":http://www.eppsteins.net/compass/examples/compass/utilities.html to witness many of the Compass Utilities in action.
 
-h2. Class & Element Mixins
+The Utilities Module provides a wealth of useful mixins to make common styling tasks easy. It also provides common tools to be shared by compass frameworks. You can import them selectively using the specific submodule or with one import command:
 
-Class mixins provide classes or define styles for elements. These will be scoped according to the selector you mix them into.
+<pre>
+<code>@import compass/utilities.sass</code>
+</pre>
 
-No class or element mixins are provided by this module.
+The utilities module does not generate any CSS, it only provides mixins.
 
-h2. Style Mixins
+h2. General Utilities
 
-Style mixins provide styles to the selector they are mixed into.
+The General Utilities Module is broken into several sub-modules. You can import them selectively or all at once with:
 
-| %{white-space:nowrap;}@+clearfix@% | If an element contains only floated elements, use mixin to make sure the bottom falls below the contained elements. |
-| %{white-space:nowrap;}@+nowrap@% | Because @white-space: nowrap@ is too much typing, don't you agree? |
+<pre>
+<code>@import compass/utilities/general.sass</code>
+</pre>
+
+You can import any General Sub-Module with:
+<pre>
+<code>@import compass/utilities/general/[submodule].sass</code>
+</pre>
+
+|_<. %{white-space:nowrap;}Sub-Module% |_<. Mixin |_<. Description |
+|^. clearfix |^. %{white-space:nowrap;}@+clearfix@% | Provides float clearing so that the bottom of an element containing floated elements falls below them. The strategy used can be found "here":http://www.sitepoint.com/blogs/2005/02/26/simple-clearing-of-floats/.|
+|^. inline_block |^. %{white-space:nowrap;}@+inline-block@% | Makes an element behave like an inline-block. |
+|^. tag_cloud |^. %{white-space:nowrap;}@+inline-block@% | Provides class names that adjust the font-sizes for a tag cloud. |
+
+h3. Reset Utilities
+
+The Reset Utilities are used by the reset module and can also be used to selectively reset a selector when you need to clear out previous styling. Note: you shouldn't need to do this much. If you find you use selective resets frequently, you're probably not scoping your selectors well enough. Resets only reset those styles that are defaulted by browsers. They don't reset everything. You can import the Reset Utilities with:
+
+<pre>
+<code>@import compass/utilities/general/reset.sass</code>
+</pre>
+
+|^. %{white-space:nowrap;}@+reset@% | Base reset mixin - can be used to reset any element for which a more specific reset doesn't exist |
+| %{white-space:nowrap;}@+reset-quotation@% | Resets @blockquote@ and @q@ tags |
+| %{white-space:nowrap;}@+reset-table-cell@% | Resets @th@, @td@ and @caption@ tags |
+| %{white-space:nowrap;}@+reset-table@% | Resets the @table@ tag |
+| %{white-space:nowrap;}@+reset-body-tag@% | Reset the @body@ tag |
+
+h2. Link Utilities
+
+The Link Utilities Module provides utilities for dealing with anchor links. It is broken into several sub-modules. You can import them selectively or all at once with:
+
+<pre>
+<code>@import compass/utilities/links.sass</code>
+</pre>
+
+You can import any Link Sub-Module with:
+<pre>
+<code>@import compass/utilities/links/[submodule].sass</code>
+</pre>
+
+|_<. %{white-space:nowrap;}Sub-Module% |_<. Mixin |_<. Description |
+| hover_link | %{white-space:nowrap;}@+hover-link@% | Styles a link that only has an underline when you hover over it. |
+|^. link_colors |^. %{white-space:nowrap;}@+link-colors@% | <pre>Set all the colors for a link with one mixin call.
+Order of arguments is:
+normal, hover, active, visited, focus
+states not specified are left alone.
+Mixin like so:
+<code>
+a
+  +link-colors(#00c, #0cc, #c0c, #ccc, #cc0) </code></pre> |
+| unstyled_link | %{white-space:nowrap;}@+unstyled-link@% | A link that looks and acts like the text it is contained within. |
+
+h2. List Utilities
+
+The List Utilities Module provides utilities for dealing with ordered and unordered lists. It is broken into several sub-modules. You can import them selectively or all at once with:
+<pre>
+<code>@import compass/utilities/lists.sass</code>
+</pre>
+
+You can import any List Sub-Module with:
+<pre>
+<code>@import compass/utilities/lists/[submodule].sass</code>
+</pre>
+
+|_<. %{white-space:nowrap;}Sub-Module% |_<. Mixin |_<. Description |
+| bullets | %{white-space:nowrap;}@+no-bullet@% | Turn off the bullet for an element of a list. |
+| bullets | %{white-space:nowrap;}@+no-bullets@% | Turn off all the bullets for a list. |
+|^. bullets |^. %{white-space:nowrap;}@+pretty-bullets@% | <pre>Makes a list use a background image for a bullet.
+It should be used like this for an icon that is 5x7:
+<code>ul.pretty
+  +pretty-bullets(/images/my-icon.png, 5px, 7px)</code></pre> |
+|^. horizontal_list |^. %{white-space:nowrap;}@+horizontal-list@% | A list that is laid out such that the elements are floated left and won't wrap. This is not an inline list. |
+|^. inline_list |^. %{white-space:nowrap;}@+inline-list@% | Makes a list inline so that it will flow like normal text. |
+|^. inline_list |^. %{white-space:nowrap;}@+comma-delimited-list@% | Like an inline list, but with elements separated by commas. This will not work in all browsers. "More info":http://github.com/chriseppstein/compass/tree/master/frameworks/compass/stylesheets/compass/utilities/lists/_inline_list.sass#L13. |
+
+h2. Table Utilities
+
+The Table Utilities Module provides utilities for dealing with tables. It is broken into several sub-modules. You can import them selectively or all at once with:
+<pre>
+<code>@import compass/utilities/tables.sass</code>
+</pre>
+
+You can import any Table Sub-Module with:
+<pre>
+<code>@import compass/utilities/tables/[submodule].sass</code>
+</pre>
+
+|_<. %{white-space:nowrap;}Sub-Module% |_<. Mixin |_<. Description |
+|^. alternating_rows_and_columns |^. %{white-space:nowrap;}@+alternating-rows-and-columns@% | Sets background colors for a table so that rows and columns alternate and are shaded correctly. This requires that you annotate your table rows with .even or .odd and your columns with .even or .odd |
+
+h2. Text Utilities
+
+The Text Utilities Module provides utilities for dealing with text. It is broken into several sub-modules. You can import them selectively or all at once with:
+<pre>
+<code>@import compass/utilities/text.sass</code>
+</pre>
+
+You can import any Text Sub-Module with:
+<pre>
+<code>@import compass/utilities/text/[submodule].sass</code>
+</pre>
+
+|_<. %{white-space:nowrap;}Sub-Module% |_<. Mixin |_<. Description |
+|^. nowrap |^. %{white-space:nowrap;}@+nowrap@% | Remembering whether or not there's a hyphen in white-space is too hard. |
+|^. replacement |^. %{white-space:nowrap;}@+replace-text@% | Hides html text and replaces it with an image. If you use this on an inline element, you will need to also set the display to either block or inline-block. |
