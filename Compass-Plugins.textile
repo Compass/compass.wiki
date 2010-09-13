@@ -8,6 +8,10 @@ Instructions on how to create your own extension (it's easy!): "http://compass-s
 
 h1. Released Plugins
 
+h2. Gem-based Plugins
+
+Most gem based plugins can be found "here":http://rubygems.org/search?query=compass.
+
 h2. Frameworks
 * "960.gs":http://github.com/chriseppstein/compass-960-plugin - a lightweight CSS framework for producing fixed-width grid-based layouts
 * "Grid Coordinates":http://github.com/adamstac/grid-coordinates - a lightweight CSS framework for producing fixed-width grid-based layouts, based on "1KB CSS Grid":http://1kbgrid.com/ (which was loosely based on 960.gs).  Supports nested grids.
