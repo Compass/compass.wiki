@@ -1,4 +1,4 @@
-Compass allow you to easily download, install, and upgrade plugins that share design and design elements between users and projects.
+Compass allows you to easily download, install, and upgrade plugins that share design and design elements between users and projects.
 
 For instructions on how to install a plugin, please refer to the individual plugin's instructions.
 
