@@ -1,25 +1,22 @@
 Check out the "Utilities Demo":http://www.eppsteins.net/compass/examples/compass/utilities.html to witness many of the Compass Utilities in action.
 
-The Utilities Module provides a wealth of useful mixins to make common styling tasks easy. It also provides common tools to be shared by compass frameworks. You can import them selectively using the specific submodule or with one import command:
+The Utilities Module provides a wealth of useful mixins to make common styling tasks easy. It also provides common tools to be shared by compass frameworks. The Utilities Module is broken up into a number of sub-modules.  Each sub-module is then further broken up into its own sub-modules (sub-sub-modules?). You can import the entire Utilities Module with one import command:
 
 <pre>
 <code>@import compass/utilities.sass</code>
 </pre>
 
-The utilities module does not generate any CSS, it only provides mixins.
+or you can selectively import specific utility sub-modules:
+<pre><code>@import compass/utilities/[submodule].sass</code></pre>
+
+or you can selectively import specific utility sub-sub-modules:
+<pre><code>@import compass/utilities/[submodule]/[subsubmodule].sass</code></pre>
+
+The Utilities Module does not generate any CSS, it only provides mixins.
 
 h2. General Utilities
 
-The "General Utilities Module":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/utilities/_general.sass is broken into several sub-modules. You can import them selectively or all at once with:
-
-<pre>
-<code>@import compass/utilities/general.sass</code>
-</pre>
-
-You can import any General Sub-Module with:
-<pre>
-<code>@import compass/utilities/general/[submodule].sass</code>
-</pre>
+The "General Utilities":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/utilities/_general.sass sub-module contains the following sub-modules:
 
 |_<. %{white-space:nowrap;}Sub-Module% |_<. Mixin |_<. Description |
 |^. clearfix |^. %{white-space:nowrap;}@+clearfix@% | Provides float clearing so that the bottom of an element containing floated elements falls below them. The strategy used can be found "here":http://www.sitepoint.com/blogs/2005/02/26/simple-clearing-of-floats/.|
@@ -33,19 +30,22 @@ You can import any General Sub-Module with:
 |^. reset |^. many mixins | see "Reset Module documentation":http://wiki.github.com/chriseppstein/compass/compass-core-reset-module  |
 |^. tag_cloud |^. %{white-space:nowrap;}@+tag-cloud([base_size])@% | Provides class names that adjust the font-sizes for a tag cloud. |
 
+You can import the entire General Utilities sub-module:
+<pre><code>@import compass/utilities/general.sass</code></pre>
+
+or you can selectively import specific sub-modules:
+<pre><code>@import compass/utilities/general/[submodule].sass</code></pre>
+
+The reset submodule is a bit special though -- see below.
+
 h3. Reset Utilities
 
-The Reset Utilities are used by the "Reset Module":http://wiki.github.com/chriseppstein/compass/compass-core-reset-module  and can also be used to selectively reset a selector when you need to clear out previous styling. Note: you shouldn't need to do this much. If you find you use selective resets frequently, you're probably not scoping your selectors well enough. Resets only reset those styles that are defaulted by browsers. They don't reset everything. You can import the Reset Utilities with:
+The Reset Utilities (a sub-module of the General Utilities sub-module) are a bit unique.  Since reset facilities are used often, a core "Reset Module":http://wiki.github.com/chriseppstein/compass/compass-core-reset-module was created that @imports all of the Reset Utilities. (I suppose was done to give this sub-sub-module more visibility).  See the "Reset Module":http://wiki.github.com/chriseppstein/compass/compass-core-reset-module page for mixin documentation.
 
-<pre>
-<code>@import compass/utilities/general/reset.sass</code>
-</pre>
-
-|^. %{white-space:nowrap;}@+reset@% | Base reset mixin - can be used to reset any element for which a more specific reset doesn't exist |
-| %{white-space:nowrap;}@+reset-quotation@% | Resets @blockquote@ and @q@ tags |
-| %{white-space:nowrap;}@+reset-table-cell@% | Resets @th@, @td@ and @caption@ tags |
-| %{white-space:nowrap;}@+reset-table@% | Resets the @table@ tag |
-| %{white-space:nowrap;}@+reset-body-tag@% | Reset the @body@ tag |
+You can import the Reset Module with:
+<pre><code>@import compass/reset</code></pre>
+or if you prefer to think of them as a General Utilities sub-module:
+<pre><code>@import compass/utilities/general/reset.sass</code></pre>
 
 h2. Link Utilities
 
