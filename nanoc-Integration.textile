@@ -1,0 +1,14 @@
+At the top of the Rules file, add the Compass configuration, like this:
+
+<pre><code>require 'compass'
+
+Compass.configuration do |config|
+  config.project_path = File.dirname(__FILE__)
+  config.sass_dir     = './content/assets/style'
+end</code></pre>
+
+(You may need to change the value of ==sass_dir== depending on where your Sass stylesheets are located.)
+
+To filter the stylesheets using Sass and Compass, call the sass filter with Sass engine options taken from Compass, like this:
+
+<pre><code>filter :sass, Compass.sass_engine_options</code></pre>
