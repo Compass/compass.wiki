@@ -5,6 +5,4 @@
 | YAML | Planned | "http://www.yaml.de/en/":http://www.yaml.de/en/ |
 | 960 | Planned | "http://960.gs/":http://960.gs/ |
 
-fn1.
-
-Yahoo reset, base, fonts are ported. Grid is pending still. As is any serious QA effort.
+fn1. Yahoo reset, base, fonts are ported. Grid is pending still. As is any serious QA effort.
