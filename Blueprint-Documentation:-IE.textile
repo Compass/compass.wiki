@@ -3,6 +3,7 @@ h2. Basics
 This applies some styles that are useful for combat with Internet Explorer. They are not cure-alls, but serve as very helpful pointers. Make sure you read the source code.
 
 h2. Source
+
 http://github.com/chriseppstein/compass/blob/5541512c7263969f463fade1105c8f87783d5529/frameworks/blueprint/stylesheets/blueprint/_ie.sass
 
 h2. Importing
