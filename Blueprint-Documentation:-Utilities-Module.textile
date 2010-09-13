@@ -11,3 +11,6 @@ To import the Blueprint Utilities Module to any Sass File:
 h2. Constants
 
 All of the Blueprint Color constants can be overridden. For details on overriding constants see [[Overriding Constants]].
+
+h2. Notes
+Gives you .small .large .top .bottom .clearfix .nowrap and .clear
