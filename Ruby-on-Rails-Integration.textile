@@ -1,0 +1,6 @@
+<pre>
+<code>
+cd your-rails-project
+compass --rails
+</code>
+</pre>
