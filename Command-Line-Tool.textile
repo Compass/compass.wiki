@@ -28,27 +28,27 @@ Validate the generated CSS.
 h2. Misc commands
 
 Generate a background image that can be used to verify grid alignment
-<code><pre>compass grid-img W+GxH [path/to/grid.png]</pre></code>
+<pre><code>compass grid-img W+GxH [path/to/grid.png]</code></pre>
 
 Enter into a console for testing SassScript in a compass environment.
-<code><pre>compass interactive</pre></code>
+<pre><code>compass interactive</code></pre>
 
 Print out statistics about your stylesheets
-<code><pre>compass stats</pre></code>
+<pre><code>compass stats</code></pre>
 
 Emit the version of compass
-<code><pre>compass version</pre></code>
+<pre><code>compass version</code></pre>
 
 h2. Get Help on the Command Line
 
 Get help on compass
-<code><pre>compass help</pre></code>
+<pre><code>compass help</code></pre>
 
 Get help on an extension
-<code><pre>compass help extension_name</pre></code>
+<pre><code>compass help extension_name</code></pre>
 
 Get help about an extension pattern
-<code><pre>compass help extension_name/pattern_name</pre></code>
+<pre><code>compass help extension_name/pattern_name</code></pre>
 
 Get help about a particular sub command
-<code><pre>compass help command_name</pre></code>
+<pre><code>compass help command_name</code></pre>
