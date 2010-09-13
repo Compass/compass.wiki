@@ -2,7 +2,8 @@ At the top of the Rules file, load the Compass configuration, like this:
 
 <pre><code>require 'compass'
 
-Compass.configuration.parse 'compass/config.rb' </code></pre>
+Compass.add_project_configuration 'compass/config.rb' # when using Compass 0.10
+Compass.configuration.parse 'compass/config.rb'       # when using Compass < 0.10</code></pre>
 
 Your Compass configuration file (in compass/config.rb) could look like this (you may need to change the path to some directories depending on your directory structure):
 
