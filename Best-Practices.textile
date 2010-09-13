@@ -5,15 +5,15 @@ p. Create a <code>_base.sass</code> partial to initialize your stylesheets with 
 h3. _base.sass
 
 <pre>
-@import compass/reset.sass
-@import compass/utilities.sass
-@import blueprint/screen.sass
+!blueprint_grid_columns = 24
+!blueprint_grid_width = 30px
+!blueprint_grid_margin = 10px
 
 !font_color           = #333
 
-!layout_grid_columns = 24
-!layout_grid_width = 30px
-!layout_grid_margin = 10px
+@import compass/reset.sass
+@import compass/utilities.sass
+@import blueprint/screen.sass
 
 // etc.
 </pre>
