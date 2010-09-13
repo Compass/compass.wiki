@@ -45,6 +45,7 @@ The "Reset Utilities":http://github.com/chriseppstein/compass/blob/master/framew
 
 You can import the Reset Module with:
 <pre><code>@import compass/reset</code></pre>
+
 However, note that compass/_reset.sass contains "+global-reset".  So, the above @import causes reset styles to be added to the generated CSS.
 
 If you only want the mixins, import the normal way:
