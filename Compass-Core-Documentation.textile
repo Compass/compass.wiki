@@ -2,6 +2,6 @@ Compass Core provides a common set of tools for use across all frameworks.
 
 h2. Compass Core Modules
 
-* [[Compass Core: Reset Module]] - A comprehensive reset to make all browsers have the same starting style.
-* [[Compass Core: Utilities Module]] - Helpers that provide common styling patterns.  e.g., clearfix (two varieties), cross-browser floats, cross-browser min-width and min-height, IE6 hacks, tag cloud, link colors ("LVFHA":http://meyerweb.com/eric/thoughts/2007/06/04/ordering-the-link-states/), bullets or no bullets, horizontal and inline lists, alternating colors for tables, image replacement.
+* [[Compass Core: Reset Module]] - invokes a comprehensive reset (+global-reset) to make all browsers have the same starting style.  A number of targeted resets are also included: nested context, HTML5, box-model, typography, list-style, focus, etc.
+* [[Compass Core: Utilities Module]] - Helpers that provide common styling patterns.  e.g., clearfix (two varieties), cross-browser floats, cross-browser min-width and min-height, IE6 hacks, tag cloud, link colors ("LVFHA":http://meyerweb.com/eric/thoughts/2007/06/04/ordering-the-link-states/), bullets or no bullets, horizontal and inline lists, alternating colors for tables, image replacement, etc.
 * [[Compass Core: Layout Module]] - Helpers for common layout patterns.
