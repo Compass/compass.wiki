@@ -17,3 +17,17 @@ h2{clear:both}. Want _maintainable_, *semantic* CSS? Compass will show you the w
 h2. Bugs Reports, Discussions, Support
 
 Send a note to the "mailing list":http://groups.google.com/group/compass-users
+
+h2. Contribute
+
+Have an idea for a feature?
+
+)Discuss it on the "mailing list":http://groups.google.com/group/compass-users
+
+Know CSS like the back of your hand?
+
+)Fork, modify, commit, push, request pull.
+
+Have a favorite framework that's not supported?
+
+)Fork, modify, commit, push, request pull.
