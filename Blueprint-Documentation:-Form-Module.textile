@@ -1,6 +1,6 @@
 h2. Source
 
-See the "Blueprint Form Module":http://github.com/chriseppstein/compass/blob/master/lib/compass/frameworks/blueprint/stylesheets/blueprint/_form.sass.
+See the "Blueprint Form Module":http://github.com/chriseppstein/compass/blob/master/frameworks/blueprint/stylesheets/blueprint/_form.sass.
 
 h2. Importing
 
