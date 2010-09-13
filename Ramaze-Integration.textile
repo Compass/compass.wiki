@@ -1,0 +1,8 @@
+To use compass in Ramaze, first ' require "compass" ', then in your controller add
+
+<pre>
+<code>
+    engine :Sass
+    trait[:sass_options] = {:load_paths => Compass::Frameworks::ALL.map{|f| f.stylesheets_directory}}
+</code>
+</pre>
