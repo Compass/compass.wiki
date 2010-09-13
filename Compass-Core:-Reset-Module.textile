@@ -18,4 +18,4 @@ Style mixins provide styles that can be mixed into any selector.
 | %{white-space:nowrap;}@+reset-quotation@% | Resets @blockquote@ and @q@ tags |
 | %{white-space:nowrap;}@+reset-table-cell@% | Resets @th@, @td@ and @caption@ tags |
 | %{white-space:nowrap;}@+reset-table@% | Resets the @table@ tag |
-| %{white-space:nowrap;}@+reset-body-tag@% | Reset the @body@ tag |
+| %{white-space:nowrap;}@+reset-body@% | Reset the @body@ tag |
