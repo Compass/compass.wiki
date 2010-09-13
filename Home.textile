@@ -48,10 +48,10 @@ Are you a Designer?
 
 p(. we'd love to get a cool logo for compass.
 
-Want to help promote Compass?
++Want to help promote Compass?+
 
 p(. Great! You can help document it here on this wiki, or go evangelize out on the 'net.
 
-Want to give us money?
++Want to give us money?+
 
 p(. pfff. That's lame. Your help is much more appreciated. Unless it's a lot of money.
