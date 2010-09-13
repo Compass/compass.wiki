@@ -25,6 +25,8 @@ h2. Misc
 
 h1. Sass Libraries
 
+Libraries are simply Sass stylesheets or "partials":http://sass-lang.com/docs/yardoc/file.SASS_REFERENCE.html#partials.
+
 * "Handcrafted Rounded Corners":http://github.com/handcrafted/handcrafted-compass-mixins/blob/master/_border-radius.sass
 * "Ntreadway JQuery tools tabs":http://github.com/ntreadway/JQuery.tools.tabs.sass
 
