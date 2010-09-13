@@ -1,6 +1,6 @@
 h2. Source
 
-See the "Blueprint link Icons Pattern":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/templates/link_icons.
+See the "Blueprint link Icons Pattern":http://github.com/chriseppstein/compass/tree/master/lib/compass/frameworks/blueprint/templates/link_icons/.
 
 h2. Notes
 
