@@ -1,15 +1,9 @@
-* Layout [[Scaffolds]] that can be used standalone or using a rails/merb generator as a front end.
+* Plugin repository for "compass-style.org":http://github.com/chriseppstein/compass-style.org/ that will allow publishing and keep up to date on what compass plugins are available.
 * App-server specific styles - for that nice out of the box touch. Easily removed when you're ready to take the training wheels off.
-* Allow unpacking or soft linking of frameworks into a project for development purposes
-* Blueprint
-** Allow customization of all the parameters that are available in the settings.yml config file
-*** grid dimensions
-*** project path
-*** namespace?
+* Allow unpacking of plugins into a project for development purposes
 * Merb
 ** merb project generator for the compass command line to guide the user through configuration and install any files.
 * Framework Support
 ** YAML
 ** Emastic
 ** others?
-* Extract some useful stuff from "Sass Recipes":http://github.com/chriseppstein/sass-recipes
