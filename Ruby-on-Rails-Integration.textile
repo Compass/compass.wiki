@@ -5,5 +5,3 @@ haml --rails # if you haven't done it yet
 compass --rails
 </code>
 </pre>
-
-Note: This is *Not Implemented* yet.
