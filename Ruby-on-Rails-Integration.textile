@@ -6,6 +6,9 @@ You can install Compass/Sass into a new or existing rails app using our official
 for existing application, use the application template rake task:
 <code>$ rake rails:template LOCATION=http://compass-style.org/rails/installer</code>
 
+You can also set the environment variable NO_SUDO to true to disable sudo usage in the script
+<code>$ rake rails:template LOCATION=http://compass-style.org/rails/installer NO_SUDO=true</code>
+
 h2. Screencast!
 
 Having issues? Watch this quick screencast on how to set everything up:
