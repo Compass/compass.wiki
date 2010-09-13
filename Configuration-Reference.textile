@@ -57,6 +57,7 @@ h2. Configuration Properties
 |^. @http_javascripts_path@ |^. String |^. The full http path to javascripts on the web server. Defaults to @http_path + "/" + javascripts_dir@. |
 |^. @additional_import_paths@ |^. Array of Strings |^. Other paths on your system from which to import sass files. See the @add_import_path@ function for a simpler approach.|
 |^. @sass_options@ |^. Hash |^. These options are passed directly to the Sass compiler. For more details on the format of sass options, please read the "sass options documentation":http://sass-lang.com/docs/yardoc/SASS_REFERENCE.md.html#options.|
+|^. @line_comments@ |^. Boolean |^. Indicates whether line comments should be added to compiled css that says where the selectors were defined. Defaults to false in production mode, true in development mode. |
 
 h2. Configuration Functions
 
