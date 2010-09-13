@@ -8,5 +8,6 @@ This is for anchor tags that you want to include a standard set of icons. The ba
 
 h2. Discussion
 
-This is an improvement on this: 
-http://particletree.com/features/rediscovering-the-button-element/
+This module is quite useful as a pattern for understanding how larger modules of functionality can be created with Compass. 
+
+See this technique from WooFu to see an approximation of how it looks; the buttons module is an improvement on "their technique":http://particletree.com/features/rediscovering-the-button-element/ .
