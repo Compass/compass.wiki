@@ -4,3 +4,7 @@ h2. Compass Core Modules
 
 * [[Compass Core: Reset Module]]
 * [[Compass Core: Utilities Module]]
+
+h3. Compass Core: Reset Module
+
+*Q:* Does this replace the reset module provided by the other CSS frameworks? I notice that the reset.css from Blueprint is missing.
