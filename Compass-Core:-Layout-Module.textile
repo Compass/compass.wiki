@@ -1,0 +1,37 @@
+The Layout Module provides helpers for general layout solutions that aren't specifically provided by one of the framework modules. Include the layout module with:
+
+<pre>
+<code>@import compass/layout.sass</code>
+</pre>
+
+The layout module does not generate any CSS, it only provides mixins.
+
+h2. Sticky Footer
+
+This will pin your layout's footer to the bottom of the screen when page content is too short. The footer will scroll normally when the page content fills the height of the window.
+
+h3. Requirements:
+
+* A fixed footer height (px)
+* A container element for the page content, with a "clearing element" as its last child.
+* A footer element as a direct child of &lt;body&gt;.
+
+h3. Usage:
+
+Mix into the top level:
+<pre>
++sticky-footer( 180px, "#root", "#root_footer", "#footer" )
+</pre>
+
+You can specify the selectors for the three required elements. The default selectors are as shown above, but they can be changed using the last three optional parameters. The height is the only required parameter.
+
+The markup follows this structure:
+<pre>
+body
+  #root
+    #header
+    Page content goes here.
+    #root_footer
+  #footer
+    Footer content goes here.
+</pre>
