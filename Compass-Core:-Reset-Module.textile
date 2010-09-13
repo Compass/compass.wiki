@@ -19,7 +19,7 @@ Class mixins provide classes or define styles for elements. These will be scoped
 
 h2. Style Mixins
 
-Style mixins provide styles, but not any classes that can be used. Use them by mixing them into a selector.
+Style mixins provide styles that can be mixed into any selector.
 
 | %{white-space:nowrap;}@+reset@% | Base reset mixin - can be used to reset any element for which a more specific reset doesn't exist |
 | %{white-space:nowrap;}@+reset-quotation@% | Resets @blockquote@ and @q@ tags |
