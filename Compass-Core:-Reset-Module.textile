@@ -21,8 +21,8 @@ h2. Style Mixins
 
 Style mixins provide styles, but not any classes that can be used. Use them by mixing them into a selector.
 
-| +reset | Base reset mixin - can be used to reset any element for which a more specific reset doesn't exist |
-| +reset-quotation | Resets @blockquote@ and @q@ tags |
-| +reset-table-cell | Resets @th@, @td@ and @caption@ tags |
-| +reset-table | Resets the @table@ tag |
-| +reset-body-tag | Reset the @body@ tag |
+| %{white-space:nowrap;}@+reset@% | Base reset mixin - can be used to reset any element for which a more specific reset doesn't exist |
+| %{white-space:nowrap;}@+reset-quotation@% | Resets @blockquote@ and @q@ tags |
+| %{white-space:nowrap;}@+reset-table-cell@% | Resets @th@, @td@ and @caption@ tags |
+| %{white-space:nowrap;}@+reset-table@% | Resets the @table@ tag |
+| %{white-space:nowrap;}@+reset-body-tag@% | Reset the @body@ tag |
