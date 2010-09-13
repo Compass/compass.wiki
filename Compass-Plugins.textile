@@ -8,6 +8,9 @@ h1. Released Plugins
 * "Drupal Zen":http://github.com/bangpound/compass-drupal-zen-plugin
 * "GraphPaper":http://github.com/alexcabrera/graphpaper
 * "Susy":http://github.com/ericam/compass-susy-plugin
+
+h2. Sass Libraries
+
 * "Handcrafted Rounded Corners":http://github.com/handcrafted/handcrafted-rounded-corners
 
 h2. Plugins that are Works-In-Progress
