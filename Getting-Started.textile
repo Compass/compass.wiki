@@ -61,6 +61,9 @@ If you're using compass stand-alone:
 </code>
 </pre>
 
+Compass can "watch your project":http://wiki.github.com/chriseppstein/compass/command-line-tool#recompiling and automatically recompile files when it notices changes:
+<pre><code>compass -w</code></pre>
+
 Note, the blueprint (YUI and compass) framework files that screen.sass "@imports":http://sass-lang.com/docs/yardoc/file.SASS_REFERENCE.html#import are stored under your Ruby gems repository &ndash; someplace like <tt>/usr/local/lib/ruby/gems/1.9.1/gems/compass-0.8.17/frameworks/blueprint</tt>
 
 h2. Learn Sass
