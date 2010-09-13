@@ -2,8 +2,6 @@ Compass allows you to easily download, install, and upgrade plugins that share d
 
 For instructions on how to install a plugin, please refer to the individual plugin's instructions.
 
-See also [[Supported Frameworks]].
-
 h1. Released Plugins
 
 h2. Frameworks
@@ -13,6 +11,8 @@ h2. Frameworks
 * "Baseline":http://github.com/tdreyno/compass-baseline - a CSS framework for producing grid-based layouts (up to 8 columns) with typography.  See "http://baselinecss.com/":http://baselinecss.com/.
 * "Drupal Zen":http://github.com/bangpound/compass-drupal-zen-plugin - adds the Drupal Zen theme STARTERKIT to Compass
 * "Susy":http://github.com/ericam/compass-susy-plugin - a semantic CSS framework creator. Susy is an expert at fluid grids in an elastic (or fluid, or fixed) shell that will never activate the horizontal scroll bar.
+
+See also [[Supported Frameworks]].
 
 h2. Colors
 * "Compass Colors":http://github.com/chriseppstein/compass-colors - for working with colors in Sass, and generating color themes
