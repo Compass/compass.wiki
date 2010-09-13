@@ -38,7 +38,9 @@ h2{clear:both}. Want _maintainable_, *semantic* CSS? Compass will show you the w
 ** [[Staticmatic Integration]]
 ** [[Sinatra Integration]]
 ** [[Webby Integration]]
-* [[Patterns]] - Use others' designs to save time. Designers: share your designs easily.
+* [[Patterns]] - Copy and pasting CSS from a blog post is *lame*.
+** [[Using Patterns]] - Use others' designs to save time while keeping your page semantic.
+** [[Sharing Patterns]] - Share your designs for whole pages or UI widgets. Effortlessly distribute bug fixes to your users.
 
 h2. Bugs Reports, Discussions, Support
 
