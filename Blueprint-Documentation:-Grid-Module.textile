@@ -44,4 +44,4 @@ h2. Constants
 | %{white-space:nowrap;}@!layout_grid_outer_width@% | No | 40px[1] | The width of a grid unit plus margin |
 | %{white-space:nowrap;}@!layout_grid_size@% | No | 950px[1] | The width of a grid container |
 
-fn1. Calculated from columns, grid, and width values.
+fn1. Calculated based on columns, width, and margin values.
