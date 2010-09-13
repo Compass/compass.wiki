@@ -34,7 +34,7 @@ h3. application.sass
 
 h2. Write your own Custom Mixins
 
-p. Mixins let you insert any number of style rules into a selector (and its descendants!) with a single line. This is a great way to DRY up your stylesheet source code and make it much more maintainable. Using mixins will also make your stylesheet look like self-documented source code -- like using descriptive method names in a programming language. It's much more obvious to read something like <code>+round_corners(6px, #f00)</code>  than the whole list of rules which define that appearance. 
+p. Mixins let you insert any number of style rules into a selector (and its descendants!) with a single line. This is a great way to "DRY":http://c2.com/cgi/wiki?DontRepeatYourself up your stylesheet source code and make it much more maintainable. Using mixins will also make your stylesheet look like self-documented source code -- like using descriptive method names in a programming language. It's much more obvious to read something like <code>+round_corners(6px, #f00)</code>  than the whole list of rules which define that appearance. 
 
 h3. Mixin Example
 
