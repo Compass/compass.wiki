@@ -9,4 +9,4 @@ h2. Style Mixins
 Style mixins provide styles, but not any classes that can be used. Use them by mixing them into a selector.
 
 | %{white-space:nowrap;}@+clearfix@% | If an element contains only floated elements, use mixin to make sure the bottom falls below the contained elements. |
-| %{white-space:nowrap;}@+nowrap@% | @white-space: nowrap@ is too much typing, don't you agree? |
+| %{white-space:nowrap;}@+nowrap@% | Because @white-space: nowrap@ is too much typing, don't you agree? |
