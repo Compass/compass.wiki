@@ -12,6 +12,8 @@ h2. Add dependencies to @config/dependencies.rb@
 </code>
 </pre>
 
+I don't think "haml" is available in 2.1.0 yet as a gem. I installed 2.0.9 instead. (timestamp: June 4th, 2009)
+
 h2. Configure Compass
 
 This step is optional, but highly recommended.  Edit @config/init.rb@ and add the following to the config block.  The intention is to keep SASS files, which are really program files, separate from your custom CSS.  Additionally this will put your generated CSS files in the compiled dir, which will ensure they don't overwrite anything you have existing or create in the future.
