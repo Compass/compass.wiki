@@ -3,6 +3,7 @@ h2. Use a Base stylesheet file
 p. Create a <code>_base.sass</code> partial to initialize your stylesheets with common variables and the framework utilities you plan to use:
 
 h3. _base.sass
+
 <pre>
 @import compass/reset.sass
 @import compass/utilities.sass
@@ -20,6 +21,7 @@ h3. _base.sass
 p. Then you can include this file in all other stylesheets:
 
 h3. application.sass
+
 <pre>
 @import base.sass
 </pre>
