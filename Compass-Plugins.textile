@@ -18,6 +18,7 @@ h2. Plugins that are Works-In-Progress
 * "Elastic":http://github.com/marnen/compass-elastic-plugin
 * "Fluid 960":http://github.com/jtoy/compass-fluid960-plugin
 * "Winston":http://github.com/Wolfr/winston-compass-plugin
+* "YAML":http://github.com/djmaze/compass-yaml-plugin
 
 h2. Other Sass-based Projects
 
