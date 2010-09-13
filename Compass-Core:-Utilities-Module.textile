@@ -35,7 +35,7 @@ The overflow:hidden technique (+clearfix) has its side-effects, but it covers ma
 * Suckerfish-style dropdowns
 * box-shadow or other CSS3 transformations (see "blog post":http://aloestudios.com/2009/12/goodbye-overflow-clearing-hack/)
 
-The content:after technique (+pie-clearfix) avoids these side-effects, but it is verbose. Compass will cause a fair amount of repetition in the output, so this mixin is not the default. You can get around this by grouping clearfixed rulese:
+The content:after technique (+pie-clearfix) avoids these side-effects, but it is verbose. Compass will cause a fair amount of repetition in the output, so this mixin is not the default. You can get around this by grouping clearfixed rules:
 
 <pre><code>.check-one, .check-two
   +pie-clearfix</code></pre>
