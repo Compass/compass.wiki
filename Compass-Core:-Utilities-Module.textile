@@ -63,12 +63,10 @@ You can import any Link Sub-Module with:
 |_<. %{white-space:nowrap;}Sub-Module% |_<. Mixin |_<. Description |
 | hover_link | %{white-space:nowrap;}@+hover-link@% | Styles a link that only has an underline when you hover over it. |
 |^. link_colors |^. @+link-colors(normal[, hover, active, visited, focus])@ | Set all the colors for a link with one mixin call.
-Order of arguments is: normal, hover, active, visited, focus
-<br>States not specified are left alone. Mixin like so:
+Order of arguments is: normal, hover, active, visited, focus.  States not specified are left alone. Mixin like so:
 <pre><code>a
-  +link-colors(#00c, #0cc, #c0c, #ccc, #cc0) </code></pre> |
+  +link-colors(#00c, #0cc, #c0c, #ccc, #cc0) </code></pre> Generated CSS order is "LVFHA":http://meyerweb.com/eric/thoughts/2007/06/04/ordering-the-link-states/ |
 | unstyled_link | %{white-space:nowrap;}@+unstyled-link@% | A link that looks and acts like the text it is contained within. |
-
 h2. List Utilities
 
 The "List Utilities":http://github.com/chriseppstein/compass/tree/master/frameworks/compass/stylesheets/compass/utilities/lists/ sub-module provides utilities for dealing with ordered and unordered lists. It is broken into several sub-modules. You can import them selectively or all at once with:
