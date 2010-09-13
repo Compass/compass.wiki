@@ -1,10 +1,10 @@
 h1. Rails 2.3 Users:
 
 You can install Compass/Sass into a new or existing rails app using our official rails application template:
-<code>$ rails <myrailsappnamehere> -m http://www.compass-style.org/rails/installer</code>
+<code>$ rails <myrailsappnamehere> -m http://compass-style.org/rails/installer</code>
 
 for existing application, use the application template rake task:
-<code>$ rake rails:template LOCATION=http://www.compass-style.org/rails/installer</code>
+<code>$ rake rails:template LOCATION=http://compass-style.org/rails/installer</code>
 
 h2. Screencast!
 
