@@ -1,8 +1,6 @@
-The Layout Module provides helpers for general layout solutions that aren't specifically provided by one of the framework modules. Include the layout module with:
+The "Layout Module":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/_layout.sass provides helpers for general layout solutions that aren't specifically provided by one of the framework modules. Include the layout module with:
 
-<pre>
-<code>@import compass/layout.sass</code>
-</pre>
+<pre><code>@import compass/layout.sass</code></pre>
 
 The layout module does not generate any CSS, it only provides mixins.
 
@@ -19,21 +17,17 @@ h3. Requirements:
 h3. Usage:
 
 Mix into the top level:
-<pre>
-<notextile>
-+sticky-footer( 180px, "#root", "#root_footer", "#footer" )
-</notextile>
-</pre>
+<pre><code>+sticky-footer( 180px, "#root", "#root_footer", "#footer" )</code></pre>
 
 You can specify the selectors for the three required elements. The default selectors are as shown above, but they can be changed using the last three optional parameters. The height is the only required parameter.
 
 The markup follows this structure:
-<pre>
-body
+
+<pre><code>body
   #root
     #header
     Page content goes here.
     #root_footer
   #footer
     Footer content goes here.
-</pre>
+</code></pre>
