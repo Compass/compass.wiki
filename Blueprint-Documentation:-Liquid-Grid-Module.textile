@@ -24,4 +24,4 @@ By default the container takes  80% of the canvas, you can reset it by:
 
 h2. Discussion
 
-http://groups.google.com/group/compass-users/browse_thread/thread/ec0da934c4da0511
+There is a "discussion of this module":http://groups.google.com/group/compass-users/browse_thread/thread/ec0da934c4da0511 on the Compass Google Group (why not join?!) 
