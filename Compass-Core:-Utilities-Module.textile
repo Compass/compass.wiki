@@ -1,6 +1,6 @@
 Check out the "Utilities Demo":http://www.eppsteins.net/compass/examples/compass/utilities.html to witness many of the Compass Utilities in action.
 
-The Utilities Module provides a wealth of useful mixins to make common styling tasks easy. It also provides common tools to be shared by compass frameworks. The Utilities Module is broken up into a number of sub-modules.  Each sub-module is then further broken up into its own sub-modules (sub-sub-modules?). You can import the entire Utilities Module with one import command:
+The "Utilities Module":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/_utilities.sass provides a wealth of useful mixins to make common styling tasks easy. It also provides common tools to be shared by compass frameworks. The Utilities Module is broken up into a number of sub-modules.  Each sub-module is then further broken up into its own sub-modules (sub-sub-modules?). You can import the entire Utilities Module with one import command:
 
 <pre>
 <code>@import compass/utilities.sass</code>
