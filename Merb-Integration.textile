@@ -35,9 +35,9 @@ If you do not do this step, your Sass stylesheets should go in the Sass default 
 
 h2. Create Stylesheets
 
-Create your SASS stylesheets dir according to the directory of your choice from the previous step if it does not exist:
+Create your SASS stylesheets directory according to your choice from the previous step (if it does not exist):
 
-@MERB_ROOT/app/stylesheets@
+@mkdir MERB_ROOT/app/stylesheets@
 
 Add a SASS file to this dir.  You may want to copy the "master.sass":http://github.com/chriseppstein/compass-merb-sample-application/tree/master/app/stylesheets/master.sass out of the "Compass Merb Sample App":http://github.com/chriseppstein/compass-merb-sample-application.  This file recreates the master.css file which ships in a default Merb app but uses SASS and BluePrint instead of raw CSS.  You can change or extend this as you please.  You'll know if you have everything working if you see the BluePrint logo on the Merb default page.
 
