@@ -17,7 +17,12 @@ Code less, do more. Wickedly cool<span style="position: relative">.<span style="
 <span style="font-size: 48px; position: absolute; top: 0px; left: 0px;">&ldquo;</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[code written with compass] is amazingly beautiful! It is a complete pleasure to work around. I truly feel like it is the first big "whoa" I've had since I read Zeldman's book years ago<span style="position: relative">!<span style="font-size: 48px; position: absolute; top: -14px; left: 5px;">&rdquo;</span></span>
 <span style="position: absolute; right: 0px;">&mdash;&nbsp;<a href="http://www.shearshear.com/">Margaret Shear</a></span>
 </div>
-
+<style type="text/css">
+  .ohloh p {margin-top: 0px;}
+</style>
+<div style="float: right" class="ohloh">
+<script type="text/javascript" src="http://www.ohloh.net/projects/26901/widgets/project_users?style=gray"></script>
+</div>
 
 h2{clear:both}. Want _maintainable_, *semantic* CSS? Compass will show you the way.
 
