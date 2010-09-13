@@ -1,9 +1,2 @@
-<pre>
-<code>
-# Go to the root of your Rails project:
-cd your-rails-project
-# If you haven't installed HAML and Sass (which comes along with for the ride), do it now:
-haml --rails # required only once
-compass --rails
-</code>
-</pre>
+Please follow the instructions found at:
+http://github.com/chriseppstein/compass-rails-sample-application
