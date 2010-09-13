@@ -2,7 +2,20 @@ Compass allow you to easily download, install, and upgrade plugins that share de
 
 For instructions on how to install a plugin, please refer to the individual plugin's instructions.
 
-h1. List of Available Plugins
+h1. Available Plugins
 
 * "960.gs":http://github.com/chriseppstein/compass-960-plugin
 * "Drupal Zen":http://github.com/bangpound/compass-drupal-zen-plugin
+* "GraphPaper":http://github.com/alexcabrera/graphpaper
+
+h2. Plugins that are Works-In-Progress
+
+* "Elastic":http://github.com/marnen/compass-elastic-plugin
+* "Fluid 960":http://github.com/jtoy/compass-fluid960-plugin
+* "Winston":http://github.com/Wolfr/winston-compass-plugin
+
+h2. Other Sass-based Projects
+
+* "Jazen's CSS Framework":http://github.com/jazen/css - Sass library that _should_ be a compass plugin. 
+* "Sassafras":http://github.com/teejayvanslyke/sassafras - Color Scheme Generator for Sass
+* "Tenplate":http://github.com/danboy/tenplate - Another Sass library with rails helpers.
