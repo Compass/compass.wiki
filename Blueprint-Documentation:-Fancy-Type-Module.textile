@@ -1,6 +1,6 @@
 h2. Source
 
-See the "Fancy Type Module":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/modules/_fancy_type.sass.
+See the "Fancy Type Module":http://github.com/chriseppstein/compass/tree/master/frameworks/blueprint/stylesheets/blueprint/_fancy_type.sass.
 
 h2. Importing
 
