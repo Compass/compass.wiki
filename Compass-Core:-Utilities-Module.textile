@@ -10,7 +10,7 @@ The utilities module does not generate any CSS, it only provides mixins.
 
 h2. General Utilities
 
-The General Utilities Module is broken into several sub-modules. You can import them selectively or all at once with:
+The "General Utilities Module":http://github.com/chriseppstein/compass/blob/master/frameworks/compass/stylesheets/compass/utilities/_general.sass is broken into several sub-modules. You can import them selectively or all at once with:
 
 <pre>
 <code>@import compass/utilities/general.sass</code>
@@ -23,12 +23,19 @@ You can import any General Sub-Module with:
 
 |_<. %{white-space:nowrap;}Sub-Module% |_<. Mixin |_<. Description |
 |^. clearfix |^. %{white-space:nowrap;}@+clearfix@% | Provides float clearing so that the bottom of an element containing floated elements falls below them. The strategy used can be found "here":http://www.sitepoint.com/blogs/2005/02/26/simple-clearing-of-floats/.|
-|^. inline_block |^. %{white-space:nowrap;}@+inline-block@% | Makes an element behave like an inline-block. |
+|^. float |^. %{white-space:nowrap;}@+float-left@% | float:left with fix for double-margin bug |
+|^.         |^. %{white-space:nowrap;}@+float-right@% | float:right with fix for double-margin bug |
+|^.         |^. %{white-space:nowrap;}@+float(side)@% | alternate syntax for the above two |
+|^. hacks |^. %{white-space:nowrap;}@+has-layout@% | makes IE6 get layout (restores display to "block") |
+|              |^. @+bang-hack(property, hack_value, value)@ | uses the !important hack to set a different property value for IE6 and below |
+|^. min |^. %{white-space:nowrap;}@+min-height@% | cross browser min-height  |
+|          |^. %{white-space:nowrap;}@+min-width@% |  cross browser min-width |
+|^. reset |^. many mixins | see "Reset Module documentation":http://wiki.github.com/chriseppstein/compass/compass-core-reset-module  |
 |^. tag_cloud |^. %{white-space:nowrap;}@+tag-cloud([base_size])@% | Provides class names that adjust the font-sizes for a tag cloud. |
 
 h3. Reset Utilities
 
-The Reset Utilities are used by the reset module and can also be used to selectively reset a selector when you need to clear out previous styling. Note: you shouldn't need to do this much. If you find you use selective resets frequently, you're probably not scoping your selectors well enough. Resets only reset those styles that are defaulted by browsers. They don't reset everything. You can import the Reset Utilities with:
+The Reset Utilities are used by the "Reset Module":http://wiki.github.com/chriseppstein/compass/compass-core-reset-module  and can also be used to selectively reset a selector when you need to clear out previous styling. Note: you shouldn't need to do this much. If you find you use selective resets frequently, you're probably not scoping your selectors well enough. Resets only reset those styles that are defaulted by browsers. They don't reset everything. You can import the Reset Utilities with:
 
 <pre>
 <code>@import compass/utilities/general/reset.sass</code>
