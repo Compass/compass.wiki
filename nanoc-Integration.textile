@@ -16,7 +16,8 @@ images_dir   = "output/assets/images"
 
 To filter the stylesheets using Sass and Compass, call the sass filter with Sass engine options taken from Compass, like this:
 
-<pre><code>filter :sass, Compass.sass_engine_options</code></pre>
+<pre><code>filter :sass, Compass.sass_engine_options
+filter :sass, Compass.sass_engine_options.merge(:syntax => :scss) # when using SCSS</code></pre>
 
 
 h2. nanoc Projects:
