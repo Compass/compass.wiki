@@ -11,5 +11,6 @@ h2. Want _maintainable_, *semantic* CSS? Compass will show you the way.
 * [[Ruby on Rails Integration]] - How to configure your RoR application to use Compass.
 * [[Scaffolds]] - Use others' designs to save time. Designers: share your designs easily.
 
-h2. Bugs Reports & Discussions
+h2. Bugs Reports, Discussions, Support
+
 Send a note to the "mailing list":http://groups.google.com/group/compass-users
