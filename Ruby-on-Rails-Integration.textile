@@ -1,6 +1,7 @@
 <pre>
 <code>
 cd your-rails-project
+haml --rails # if you haven't done it yet
 compass --rails
 </code>
 </pre>
