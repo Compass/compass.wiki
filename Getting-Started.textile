@@ -8,6 +8,7 @@ h2. Install Dependencies
 
 # Ruby - How to "install Ruby":http://www.google.com/search?q=install+ruby is outside the scope of this document. But it's really easy so don't let not having it deter you. 
 # Sass - Sass is part of the Ruby-based project called "Haml":http://haml.hamptoncatlin.com/download/. It will be installed as a dependency of compass automatically during the next step. Please note that compass requires "haml-edge" which is a different gem than "haml" because it tracks recent development of the haml project instead of the stable version. Some users may encounter problems if both are installed. So if you have haml installed, it's recommended that you uninstall it: @sudo gem uninstall haml@
+# RubyGems - You need to have a fairly recent version of rubygems installed. Please upgrade to 1.3 or greater: @sudo gem update --system@
 
 h2. Install Compass
 
@@ -15,14 +16,6 @@ h2. Install Compass
 <code>
   gem sources --add http://gems.github.com/
   sudo gem install chriseppstein-compass
-</code>
-</pre>
-
-or
-
-<pre>
-<code>
- sudo gem install chriseppstein-compass --source=http://gems.github.com/
 </code>
 </pre>
 
