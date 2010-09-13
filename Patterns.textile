@@ -1,3 +1,4 @@
+h2. Copy and Pasting CSS from Blog Posts is LAME
 Not all compass plugins are "CSS Frameworks". They can be full page designs or collections of widgets complete with images and corresponding javascript files. Patterns allow for splitting designs into three parts:
 
 # Core style support as mixins that can be customized. For example: the "blueprint buttons module":http://github.com/chriseppstein/compass/blob/master/frameworks/blueprint/stylesheets/blueprint/modules/_buttons.sass
