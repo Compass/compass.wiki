@@ -8,6 +8,8 @@ h2{clear:both}. Want _maintainable_, *semantic* CSS? Compass will show you the w
 
 * [[Getting Started]] - Download, Install, and set up your first project in minutes.
 * [[Supported Frameworks]] - See what frameworks are supported and view documentation for how to use each of them
+** [[Compass Core Documentation]]
+** [[Blueprint Documentation]]
 * [[Best Practices]] - How to easily build a Semantic web page using Compass.
 * [[Command Line Tool]] - Full documentation and usage examples for the @compass@ comand-line utility.
 * [[Ruby on Rails Integration]] - How to configure your RoR application to use Compass.
