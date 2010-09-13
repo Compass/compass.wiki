@@ -19,6 +19,16 @@ h2. Install Compass
 </code>
 </pre>
 
+h2. Updating Compass to the latest version
+
+If you've already installed compass previously, this will update compass for you.
+
+<pre>
+<code>
+  sudo gem update chriseppstein-compass 
+</code>
+</pre>
+
 h2. Create your Project
 
 If you're using one of the following application technologies please read the respective pages:
