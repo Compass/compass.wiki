@@ -20,31 +20,31 @@ Send a note to the "mailing list":http://groups.google.com/group/compass-users
 
 h2. Contribute
 
-Have an idea for a feature?
++Have an idea for a feature?+
 
 p(. Discuss it on the "mailing list":http://groups.google.com/group/compass-users
 
-Know CSS like the back of your hand?
++Know CSS like the back of your hand?+
 
 p(. Fork, modify, commit, push, request pull.
 
-Have a favorite framework that's not supported?
++Have a favorite framework that's not supported?+
 
 p(. Read [[Adding Frameworks to Compass]]. Then fork, modify, commit, push, request pull.
 
-Want to help support compass in other ruby frameworks?
++Want to help support compass in other ruby frameworks?+
 
 p(. Fork, modify, commit, push, request pull.
 
-Can you code in Ruby?
++Can you code in Ruby?+
 
-p(. Read the [[ToDo List]]. Then fork, modify, commit, push, request pull.
+p(. Read the [[ToDo List]]. Then fork, modify, commit, push, request pull. Might want to check in with the mailing list first to make sure it's not already being worked on.
 
-Want to make sure we don't break stuff?
++Want to make sure we don't break stuff?+
 
 p(. Me too. If you have good ideas for how to QA a visual project where browser support is a major issue, I'm all ears. Hopefully we won't screw up the frameworks during porting, but you never know.
 
-Are you a Designer?
++Are you a Designer?+
 
 p(. we'd love to get a cool logo for compass.
 
