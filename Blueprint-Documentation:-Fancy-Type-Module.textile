@@ -17,7 +17,7 @@ Then you have to mix it in:
 
 You get some styles to mix in and some very interesting tools -- check out the source code to see what it does!
 
-Here is par of the source code:
+Here is part of the source code:
 
 <pre><code>
 =fancy-type
