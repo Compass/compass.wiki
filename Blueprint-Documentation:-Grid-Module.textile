@@ -42,6 +42,6 @@ h2. Constants
 | %{white-space:nowrap;}@!blueprint_grid_width@% | Yes | 30px | The width of a grid unit less the grid margin |
 | %{white-space:nowrap;}@!blueprint_grid_margin@% | Yes | 10px | The width of a grid margin |
 | %{white-space:nowrap;}@!blueprint_grid_outer_width@% | No | 40px[1] | The width of a grid unit plus margin |
-| %{white-space:nowrap;}@!blueprint_grid_container_size@% | No | 950px[1] | The width of a grid container |
+| %{white-space:nowrap;}@!blueprint_container_size@% | No | 950px[1] | The width of a grid container |
 
 fn1. Calculated based on columns, width, and margin values.
