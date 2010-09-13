@@ -24,3 +24,7 @@ h2. Install Compass
 </pre>
 
 If you don't have git installed, you can just "download an archive":http://github.com/chriseppstein/compass/tarball/master
+
+h2. Learn Sass
+
+If you don't yet know Sass, please take the time to read through the documentation:http://haml.hamptoncatlin.com/docs/rdoc/classes/Sass.html. 
