@@ -31,3 +31,15 @@ p(. Fork, modify, commit, push, request pull.
 Have a favorite framework that's not supported?
 
 p(. Read [[Adding Frameworks to Compass]]. Then fork, modify, commit, push, request pull.
+
+Want to help support compass in other ruby frameworks?
+
+p(. Fork, modify, commit, push, request pull.
+
+Can you code in Ruby?
+
+p(. Read the [[ToDo List]]. Then fork, modify, commit, push, request pull.
+
+Want to make sure we don't break stuff?
+
+p(. Me too. If you have good ideas for how to QA a visual project where browser support is a major issue, I'm all ears. Hopefully we won't screw up the frameworks during porting, but you never know.
