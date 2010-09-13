@@ -21,13 +21,52 @@ Mix into the top level:
 
 You can specify the selectors for the three required elements. The default selectors are as shown above, but they can be changed using the last three optional parameters. The height is the only required parameter.
 
-The markup follows this structure:
+The markup for this simple example follows this structure:
 
 <pre><code>body
   #root
-    #header
     Page content goes here.
     #root_footer
   #footer
     Footer content goes here.
+</code></pre>
+
+Of course the page content can contain further definition with divs.  Just be sure the "#root_footer" empty div is the last div contained in the "#root" div.  For instance the following structure might be a bit more useful:
+
+<pre><code>body
+  #root
+    #header
+      Header content goes here.
+    #page-content
+      Page content goes here.
+    #root_footer
+  #footer
+    Footer content goes here.
+</code></pre>
+
+h3. Usage with the "Blueprint module":http://wiki.github.com/chriseppstein/compass/blueprint-documentation:
+
+Sticky footers can also be used within a grid framework, such as Blueprint.
+
+You'll need to include Blueprint:
+
+<pre><code>@import blueprint.sass</code></pre>
+
+Mix into the top level:
+
+<pre><code>+sticky-footer( 180px, "#root", "#root_footer", "#footer" )
+.container
+  +container
+</code></pre>
+
+The markup with Blueprint columns follows this structure:
+
+<pre><code>body
+  #root
+    .container
+      Page columns go here.
+    #root_footer
+  #footer
+    .container
+      Footer columns go here.
 </code></pre>
