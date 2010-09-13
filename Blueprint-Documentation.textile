@@ -1,6 +1,6 @@
 h2. Blueprint Basic Library
 
-The basic library is the starting point for working with blueprint in compass. It can be used to generate CSS that is virtually identical to the Blueprint CSS. If all you want is an easy way to customize the grid or typography, you'll be using these libraries which are built on top of the blueprint modules.
+The basic library is the starting point for working with blueprint in compass. It can be used to generate CSS that is virtually identical to the Blueprint CSS. If all you want is an easy way to customize the grid or typography, you'll be using these libraries. Since the basic library is built on top of the blueprint modules, customization will require that you refer to the particular module you want to customize.
 * [[Blueprint Documentation: Screen]]
 * [[Blueprint Documentation: Print]]
 * [[Blueprint Documentation: IE]]
