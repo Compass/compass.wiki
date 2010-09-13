@@ -1,4 +1,4 @@
-| Framework | Status | Homepage |
+| *Framework* | *Status* | *Homepage* |
 | Compass Core | Under Development | "http://github.com/chriseppstein/compass":http://github.com/chriseppstein/compass |
 | Blueprint | 0.7.1 Ported | "http://blueprintcss.org/":http://blueprintcss.org/ |
 | YUI | Planned | "http://developer.yahoo.com/yui/grids/":http://developer.yahoo.com/yui/grids/ |
