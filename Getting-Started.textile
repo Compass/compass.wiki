@@ -14,7 +14,6 @@ h2. Install Compass
 
 <pre>
 <code>
-  gem sources --add http://gems.github.com/
   sudo gem install compass
 </code>
 </pre>
