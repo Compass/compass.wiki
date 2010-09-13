@@ -41,5 +41,7 @@ h2. Constants
 | %{white-space:nowrap;}@!layout_grid_columns@% | No | 24 | The number of grid units within a container. |
 | %{white-space:nowrap;}@!layout_grid_width@% | No | 30px | The width of a grid unit less the grid margin |
 | %{white-space:nowrap;}@!layout_grid_margin@% | No | 10px | The width of a grid margin |
-| %{white-space:nowrap;}@!layout_grid_outer_width@% | No | 40px | The width of a grid unit |
-| %{white-space:nowrap;}@!layout_grid_size@% | No | 950px | The width of a grid container |
+| %{white-space:nowrap;}@!layout_grid_outer_width@% | No | 40px[1] | The width of a grid unit plus margin |
+| %{white-space:nowrap;}@!layout_grid_size@% | No | 950px[1] | The width of a grid container |
+
+fn1. Calculated from columns, grid, and width values.
