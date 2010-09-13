@@ -9,8 +9,7 @@
 * Merb
 ** merb project generator for the compass command line to guide the user through configuration and install any files.
 * Framework Support
-** 960.gs
 ** YAML
-** YUI Grids
+** Emastic
 ** others?
 * Extract some useful stuff from "Sass Recipes":http://github.com/chriseppstein/sass-recipes
