@@ -1,3 +1,5 @@
+h1. StaticMatic Integration
+
 To load compass into your Staticmatic project, set up your <code>src/configuration.rb</code> with the following options:
 
 <notextile><pre><code>require 'compass'
@@ -17,3 +19,7 @@ configuration.sass_options = Compass.sass_engine_options
 If you haven't already done so, install the gem:
 <pre><code>gem sources --add http://gems.github.com
 sudo gem install chriseppstein-compass</code></pre>
+
+h2. StaticMatic Projects:
+
+* "StaticMatic Bootstrap":http://github.com/adamstac/staticmatic-bootstrap - a base StaticMatic project with support for Haml, Sass, Compass, jQuery and more.
