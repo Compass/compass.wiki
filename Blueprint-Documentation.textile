@@ -17,3 +17,7 @@ Blueprint modules give you access to the blueprint internals so that you can gen
 * [[Blueprint Documentation: Liquid Grid Module]]
 * [[Blueprint Documentation: Scaffolding Module]]
 * [[Blueprint Documentation: Utilities Module]]
+
+h2. Blueprint Patterns
+* [[Blueprint Documentation: Buttons Pattern]]
+* [[Blueprint Documentation: Link Icons Pattern]]
