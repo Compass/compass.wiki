@@ -27,7 +27,7 @@ h2. Colors
 
 h2. Widgets
 * "Fancy Buttons":http://github.com/imathis/fancy-buttons - "mixins":http://sass-lang.com/tutorial.html#mixins to get beautiful buttons with CSS gradients that degrade nicely.  Uses Compass Colors.
-* "jQuery":http://github.com/kosmas58/compass-jquery-plugin - adds jRails, jQuery, jQuery UI, jQTouch and some other jQuery plugins to compass (beta 1 for haml3 and compass 0.10 released) .
+* "jQuery":http://github.com/kosmas58/compass-jquery-plugin - adds jRails, jQuery, jQuery UI, jQTouch and some other jQuery plugins to compass (beta for haml 3.0 and compass 0.10 released) .
 
 h2. Misc
 * "Slickmap":http://github.com/tdreyno/compass-slickmap - plugin for "slickmap":http://astuteo.com/slickmap/ sitemaps
