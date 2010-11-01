@@ -1,3 +1,5 @@
+h1. Rails 3
+
 h1. Rails 2.3 Users:
 
 You can install Compass/Sass into a new or existing rails app using our official rails application template.
