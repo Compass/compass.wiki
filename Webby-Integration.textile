@@ -9,6 +9,8 @@ end
 Webby.site.sass_options.update(Compass.sass_engine_options)
 </code></pre>
 
+Replace the sass_dir config parameters with the path to your sass or scss stylesheet source files if they are located in a directory other than <code>src/stylesheets</code>.
+
 If you haven't already done so, install the gem:
 <pre><code>sudo gem install compass</code></pre>
 
