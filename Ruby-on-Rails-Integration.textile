@@ -1,5 +1,7 @@
 h1. Rails 3:
 
+<code>$ compass init rails /path/to/myrailsproject</code>
+
 h1. Rails 2.3 Users:
 
 You can install Compass/Sass into a new or existing rails app using our official rails application template.
