@@ -19,6 +19,7 @@ h2. Frameworks
 * "Baseline":http://github.com/tdreyno/compass-baseline - a CSS framework for producing grid-based layouts (up to 8 columns) with typography.  See "http://baselinecss.com/":http://baselinecss.com/.
 * "Drupal Zen":http://github.com/bangpound/compass-drupal-zen-plugin - adds the Drupal Zen theme STARTERKIT to Compass
 * "Susy":http://github.com/ericam/compass-susy-plugin - a semantic CSS framework creator. Susy is an expert at fluid grids in an elastic (or fluid, or fixed) shell that will never activate the horizontal scroll bar.
+* "Less Framework 3":http://github.com/willhw/compass-less-plugin - a cross-device CSS grid system based on using inline media queries.
 
 See also [[Supported Frameworks]].
 
