@@ -1,8 +1,16 @@
-h1. Rails 3:
+h1. Moved
+
+Go to [[http://compass-style.org/help/]]
+
+
+----
+
+
+h3. Rails 3:
 
 <code>$ compass init rails /path/to/myrailsproject</code>
 
-h1. Rails 2.3 Users:
+h3. Rails 2.3 Users:
 
 You can install Compass/Sass into a new or existing rails app using our official rails application template.
 
@@ -17,12 +25,12 @@ You can also set the environment variable NO_SUDO to true to disable sudo usage 
 
 If you have an existing application, and are already using Haml, and don't want to use the application template (which tries to install Haml for you), you can manually install compass by "following these directions":http://compass-style.org/docs/
 
-h2. Screencast!
+h4. Screencast!
 
 Having issues? Watch this quick screencast on how to set everything up:
 <object width="501" height="263"><param name="allowfullscreen" value="true" /><param name="allowscriptaccess" value="always" /><param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=6080671&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=00ADEF&amp;fullscreen=1" /><embed src="http://vimeo.com/moogaloop.swf?clip_id=6080671&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=00ADEF&amp;fullscreen=1" type="application/x-shockwave-flash" allowfullscreen="true" allowscriptaccess="always" width="501" height="263"></embed></object>
 
-h2. Rails Pre-2.3:
+h3. Rails Pre-2.3:
 
 Please follow "these instructions":http://compass-style.org/docs/
 
