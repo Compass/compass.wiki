@@ -1,6 +1,6 @@
 h1. Moved
 
-Go to [[http://compass-style.org/help/]]
+Outdated, please go to [[http://compass-style.org/help/]]
 
 
 ----
