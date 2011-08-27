@@ -34,7 +34,7 @@ h2. Widgets
 h2. Misc
 * "Slickmap":http://github.com/tdreyno/compass-slickmap - plugin for "slickmap":http://astuteo.com/slickmap/ sitemaps
 * "HTML5 Boilerplate":http://github.com/sporkd/compass-html5-boilerplate - The professional badass's base HTML/CSS/JS template for a fast, robust and future-proof site based on Paul Irish's HTML5 Boilerplate "template":http://html5boilerplate.com.
-* "Responsive Sass":http://github.com/ntreadway/responsive-sass - Responsive Sass mixins currently supports background image resizing, killing mobile zoom and works in all modern desktop/mobile browsers.).
+* "Responsive Sass":http://github.com/ntreadway/responsive-sass - Responsive Sass mixins currently supports background image resizing, killing mobile zoom and works in all modern desktop/mobile browsers.
 
 h1. Sass Libraries
 
