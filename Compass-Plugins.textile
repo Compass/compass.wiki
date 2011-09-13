@@ -21,7 +21,7 @@ h2. Frameworks
 * "Susy":http://github.com/ericam/compass-susy-plugin - a semantic CSS framework creator. Susy is an expert at fluid grids in an elastic (or fluid, or fixed) shell that will never activate the horizontal scroll bar.
 * "Less Framework 4":http://github.com/willhw/compass-less-plugin - a cross-device CSS grid system based on using inline media queries.
 * "52 Framework":https://github.com/fabiokr/compass-52-framework - an HTML5 and CSS3 ready grid framework. 
-
+* "Twitter Bootstrap":https://github.com/hecbuma/compass-bootstrap - Bootstrap is a toolkit from Twitter designed to kickstart development of webapps and sites. It includes base CSS and HTML for typography, forms, buttons, tables, grids, navigation, and more. And now you can add it to compass.
 See also [[Supported Frameworks]].
 
 h2. Colors
