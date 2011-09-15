@@ -28,6 +28,7 @@ If you have an existing application, and are already using Haml, and don't want 
 h4. Screencast!
 
 Having issues? Watch this quick screencast on how to set everything up:
+"Get Compass and Sass working with Rails FAST!":http://vimeo.com/6080671
 <object width="501" height="263"><param name="allowfullscreen" value="true" /><param name="allowscriptaccess" value="always" /><param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=6080671&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=00ADEF&amp;fullscreen=1" /><embed src="http://vimeo.com/moogaloop.swf?clip_id=6080671&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=0&amp;color=00ADEF&amp;fullscreen=1" type="application/x-shockwave-flash" allowfullscreen="true" allowscriptaccess="always" width="501" height="263"></embed></object>
 
 h3. Rails Pre-2.3:
