@@ -1,5 +1,4 @@
 To use compass in Ramaze, first @require "compass"@, then in your controller add
-NOTE: This isn't really tested, please remove this notice if you test this configuration and make any necessary changes.
 
 In theory you can place this in another file or you can load a compass configuration file using @Compass.configuration.parse("path/to/config.rb")@.
 <pre><code>engine :Sass
