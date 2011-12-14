@@ -18,7 +18,7 @@ h2. Frameworks
 * "GraphPaper":http://github.com/alexcabrera/graphpaper - a lightweight CSS framework for producing fixed-width grid-based layouts
 * "Baseline":http://github.com/tdreyno/compass-baseline - a CSS framework for producing grid-based layouts (up to 8 columns) with typography.  See "http://baselinecss.com/":http://baselinecss.com/.
 * "Susy":http://github.com/ericam/compass-susy-plugin - a semantic CSS framework creator. Susy is an expert at fluid grids in an elastic (or fluid, or fixed) shell that will never activate the horizontal scroll bar.
-* "Less Framework 4":http://github.com/willhw/compass-less-plugin - a cross-device CSS grid system based on using inline media queries.
+* "Less Framework 4":https://github.com/bluntpeak/compass-less-plugin - a cross-device CSS grid system based on using inline media queries.
 * "52 Framework":https://github.com/fabiokr/compass-52-framework - an HTML5 and CSS3 ready grid framework. 
 * "Twitter Bootstrap":https://github.com/hecbuma/compass-bootstrap - Bootstrap is a toolkit from Twitter designed to kickstart development of webapps and sites. It includes base CSS and HTML for typography, forms, buttons, tables, grids, navigation, and more. And now you can add it to compass.
 * "Foundation":https://github.com/styx/compass-foundation - Foundation is a toolkit from ZURB:http://foundation.zurb.com/ designed to kickstart development of webapps and sites. It includes base CSS and HTML for typography, forms, buttons, grids, and more. And now you can add it to compass.
