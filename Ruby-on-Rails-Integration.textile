@@ -1,8 +1,7 @@
-
 h2. Compass-Rails
 
 Using the Compass gem by itself in Rails projects no longer works since version 0.12.rc.0.
-There is now a [compass-rails gem](https://github.com/compass/compass-rails) that should be included in the assets group of your Gemfile.
+There is now a "compass-rails gem":https://github.com/compass/compass-rails that should be included in the assets group of your Gemfile.
 
 h1. Moved
 
