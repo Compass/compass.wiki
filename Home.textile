@@ -11,7 +11,6 @@ h1. These Pages Remain
 * [[Ruby on Rails Integration]]
 * [[Sinatra Integration]]
 * [[Staticmatic Integration]]
-* [[Supported Frameworks]]
 * [[Susy Documentation]]
 * [[TextMate-bundle]]
 * [[Web Readability Project Integration]]
