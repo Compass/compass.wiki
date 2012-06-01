@@ -22,7 +22,7 @@ h2. Frameworks
 * "52 Framework":https://github.com/fabiokr/compass-52-framework - an HTML5 and CSS3 ready grid framework. 
 * "Twitter Bootstrap":https://github.com/hecbuma/compass-bootstrap - Bootstrap is a toolkit from Twitter designed to kickstart development of webapps and sites. It includes base CSS and HTML for typography, forms, buttons, tables, grids, navigation, and more. And now you can add it to compass.
 * "Foundation":https://github.com/zurb/foundation-sass - Foundation is a toolkit from ZURB:http://foundation.zurb.com/ designed to kickstart development of webapps and sites. It includes base CSS and HTML for typography, forms, buttons, grids, and more. And now you can add it to compass.
-* "Blankwork - Flexible Grid System":https://github.com/Methemer/Blankwork-Grid - Blankwork is a flexible and semantic grid system. No additional markup, just pure layout. You can view more on "www.blankwork.net":http://www.blankwork.net
+* "Blankwork - Flexible Grid System":https://github.com/justnorris/Blankwork-Flexible-SASS-Grid-System - Blankwork is a flexible and semantic grid system. No additional markup, just pure layout. You can view more on "www.blankwork.net":http://www.blankwork.net
 
 See also [[Supported Frameworks]].
 
