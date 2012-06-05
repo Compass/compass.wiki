@@ -5,6 +5,7 @@ Please go to: "http://compass-style.org/docs/":http://compass-style.org/docs/
 h1. These Pages Remain
 
 * [[Compass Plugins]]
+* [[Jekyll Integration]]
 * [[Merb Integration]]
 * [[nanoc Integration]]
 * [[Ramaze Integration]]
