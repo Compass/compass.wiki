@@ -1,27 +1,7 @@
-h2. More Official-ish Documentation
+h2. Official Documentation
 
-See "Eric Meyer's Github page":http://github.com/ericam/compass-susy-plugin.
-
-h2. Introduction
-
-Susy is a semantic CSS framework entirely native to Compass. Susy is expert at fluid grids in an elastic (or fluid, or fixed) shell. It will never activate that bloody side-scroll bar. Susy sets your width on the outer element (container), adds a max-width of 100% and builds the rest of your grid in percentages. The philosophy and technique are based on Natalie Downe's "CSS Systems":http://natbat.net/2008/Sep/28/css-systems/ - which introduces difficult math in the service of beautiful structure. With the power of Compass/Sass, Susy will do that math for you.
-
-h2. Features
-
-The Susy framework is relatively new and so far includes mixins for a grid with baseline testing, inline block list, hiding, skiplinks, opacity, border radius, multiple box-model handling, box shadow and column count, plus a few more advanced tricks.
-
-h2. Tutorial
-
-"The Oddbird Susy Tutorial":http://susy.oddbird.net/tutorial/
-
-h2. Basic Installation 
-
-<pre>
-sudo gem install compass
-sudo gem install compass-susy-plugin
-
-compass -r susy -f susy *project name*
-</pre>
+See the "Susy Website":http://susy.oddbird.net/
+or "Eric Meyer's Github page":http://github.com/ericam/compass-susy-plugin.
 
 h2. Create a Rails app and add Compass with Susy
 
