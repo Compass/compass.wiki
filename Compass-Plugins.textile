@@ -31,6 +31,7 @@ h2. Colors
 
 h2. Widgets
 * "Fancy Buttons":http://github.com/imathis/fancy-buttons - "mixins":http://sass-lang.com/tutorial.html#mixins to get beautiful buttons with CSS gradients that degrade nicely.  Uses Compass Colors.
+* "Sassy Buttons":http://jaredhardy.com/sassy-buttons/ - Another mixin library for beautiful CSS buttons.
 * "jQuery":http://github.com/kosmas58/compass-jquery-plugin - adds jRails, jQuery, jQuery UI, jQTouch and some other jQuery plugins to compass (see "example app":http://github.com/kosmas58/compass-jquery-plugin-sample) .
 
 h2. Misc
