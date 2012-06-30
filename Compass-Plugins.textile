@@ -24,6 +24,7 @@ h2. Frameworks
 * "Foundation":https://github.com/zurb/foundation-sass - Foundation is a toolkit from ZURB:http://foundation.zurb.com/ designed to kickstart development of webapps and sites. It includes base CSS and HTML for typography, forms, buttons, grids, and more. And now you can add it to compass.
 * "Blankwork - Flexible Grid System":https://github.com/justnorris/Blankwork-Flexible-SASS-Grid-System - Blankwork is a flexible and semantic grid system. No additional markup, just pure layout. You can view more on "www.blankwork.net":http://www.blankwork.net
 
+
 See also [[Supported Frameworks]].
 
 h2. Colors
@@ -39,6 +40,8 @@ h2. Misc
 * "HTML5 Boilerplate":http://github.com/sporkd/compass-html5-boilerplate - The professional badass's base HTML/CSS/JS template for a fast, robust and future-proof site based on Paul Irish's HTML5 Boilerplate "template":http://html5boilerplate.com.
 * "Responsive Sass Gem":http://github.com/ntreadway/responsive-sass - Responsive Sass currently supports the Frameless grid, background image resizing, killing mobile zoom and works in all modern desktop/mobile browsers.
 * "normalize.css":https://github.com/jroettger/compass-normalize-plugin - the famous normalize.css framework.
+* "Modular Scale":https://github.com/scottkellum/modular-scale - "mixin that calculates the incremental values of the "modular scale":http://modularscale.com in proportion to a set size and ratio." Can be optionally used outside of Compass.
+* "Breakpoint":https://github.com/canarymason/breakpoint Media queries made simple.
 
 h1. Sass Libraries
 
@@ -54,6 +57,7 @@ h1. Plugins that are Works-In-Progress
 * "Fluid 960":http://github.com/jtoy/compass-fluid960-plugin
 * "Winston":http://github.com/Wolfr/winston-compass-plugin
 * "YAML":http://github.com/djmaze/compass-yaml-plugin
+* "Singularity":https://github.com/scottkellum/singularity - Grid framework with asymmetric and compound grids built in.
 
 h1. Other Sass-based Projects
 
