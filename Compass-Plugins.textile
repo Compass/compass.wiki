@@ -1,4 +1,4 @@
-Note: This page has been ported to the new docs.
+Note: This page has been ported to the "new docs":http://compass-style.org/frameworks/ .
 
 Compass allows you to easily download, install, and upgrade plugins that share design and design elements between users and projects.
 
