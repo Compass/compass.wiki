@@ -21,7 +21,7 @@ h2. Frameworks
 * "Less Framework 4":https://github.com/bluntpeak/compass-less-plugin - a cross-device CSS grid system based on using inline media queries.
 * "52 Framework":https://github.com/fabiokr/compass-52-framework - an HTML5 and CSS3 ready grid framework. 
 * "Twitter Bootstrap":https://github.com/hecbuma/compass-bootstrap - Bootstrap is a toolkit from Twitter designed to kickstart development of webapps and sites. It includes base CSS and HTML for typography, forms, buttons, tables, grids, navigation, and more. And now you can add it to compass.
-* "Foundation":https://github.com/zurb/foundation-sass - Foundation is a toolkit from ZURB:http://foundation.zurb.com/ designed to kickstart development of webapps and sites. It includes base CSS and HTML for typography, forms, buttons, grids, and more. And now you can add it to compass.
+* "Foundation":https://github.com/zurb/foundation-sass - Foundation is a toolkit from "ZURB":http://foundation.zurb.com/ designed to kickstart development of webapps and sites. It includes base CSS and HTML for typography, forms, buttons, grids, and more. And now you can add it to compass.
 * "Blankwork - Flexible Grid System":https://github.com/justnorris/Blankwork-Flexible-SASS-Grid-System - Blankwork is a flexible and semantic grid system. No additional markup, just pure layout. You can view more on "www.blankwork.net":http://www.blankwork.net
 * "Stitch":http://anthonyshort.github.com/stitch-css/ - Common CSS patterns in the form of mixins and classes
 
@@ -36,6 +36,7 @@ h2. Widgets
 * "Sassy Buttons":http://jaredhardy.com/sassy-buttons/ - Another mixin library for beautiful CSS buttons.
 * "jQuery":http://github.com/kosmas58/compass-jquery-plugin - adds jRails, jQuery, jQuery UI, jQTouch and some other jQuery plugins to compass (see "example app":http://github.com/kosmas58/compass-jquery-plugin-sample) .
 * "Compass CSS Lightbox":https://github.com/ericam/compass-css-lightbox - Pure CSS lightbox
+* "Compass CSS Slideshow":https://github.com/ericam/compass-css-slideshow - CSS-only slideshows that work in IE6+, Mozilla and Webkit. Requires progressive JS support to work in Opera.
 
 h2. Misc
 * "Slickmap":http://github.com/tdreyno/compass-slickmap - plugin for "slickmap":http://astuteo.com/slickmap/ sitemaps
