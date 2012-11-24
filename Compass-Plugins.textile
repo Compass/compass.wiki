@@ -55,11 +55,11 @@ Libraries are simply Sass stylesheets or "partials":http://sass-lang.com/docs/ya
 
 h1. Plugins that are Works-In-Progress
 
-* "Aristo":http://github.com/hpoydar/compass-aristo-plugin
-* "Elastic":http://github.com/marnen/compass-elastic-plugin
-* "Fluid 960":http://github.com/jtoy/compass-fluid960-plugin
-* "Winston":http://github.com/Wolfr/winston-compass-plugin
-* "YAML":http://github.com/djmaze/compass-yaml-plugin
+* "Aristo":http://github.com/hpoydar/compass-aristo-plugin (Last updated 3 years ago as of 2012-11-23)
+* "Elastic":http://github.com/marnen/compass-elastic-plugin (Last updated 4 years ago as of 2012-11-23)
+* "Fluid 960":http://github.com/jtoy/compass-fluid960-plugin (Last updated 3 years ago as of 2012-11-23)
+* "Winston":http://github.com/Wolfr/winston-compass-plugin (Link does not exist)
+* "YAML":http://github.com/djmaze/compass-yaml-plugin (Last updated 3 years ago as of 2012-11-23)
 * "Singularity":https://github.com/scottkellum/singularity - Grid framework with asymmetric and compound grids built in.
 
 h1. Other Sass-based Projects
