@@ -49,6 +49,7 @@ h2. Misc
 * "normalize.css":https://github.com/jroettger/compass-normalize-plugin - the famous normalize.css framework.
 * "Modular Scale":https://github.com/scottkellum/modular-scale - "mixin that calculates the incremental values of the "modular scale":http://modularscale.com in proportion to a set size and ratio." Can be optionally used outside of Compass.
 * "Breakpoint":https://github.com/canarymason/breakpoint Media queries made simple.
+* "Sassy Math":https://github.com/scottkellum/Sassy-math - Extends Compass math functions with trigonometry, logarithms, random number generation and more.
 * "Toolkit":https://github.com/Snugug/toolkit - a huge collection of other plugins and small but very useful tools.
 
 h1. Sass Libraries
