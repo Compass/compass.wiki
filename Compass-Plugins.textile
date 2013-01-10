@@ -30,6 +30,7 @@ See also [[Supported Frameworks]].
 
 h2. Colors
 * "Compass Colors":http://github.com/chriseppstein/compass-colors - for working with colors in Sass, and generating color themes
+* "Color Schemer":https://github.com/scottkellum/color-schemer - Rapidly build color schemes with Sass. This also adds numerous color functions including RYB color model manipulation.
 
 h2. Widgets
 * "Fancy Buttons":http://github.com/imathis/fancy-buttons - "mixins":http://sass-lang.com/tutorial.html#mixins to get beautiful buttons with CSS gradients that degrade nicely.  Uses Compass Colors.
@@ -45,6 +46,7 @@ h2. Misc
 * "normalize.css":https://github.com/jroettger/compass-normalize-plugin - the famous normalize.css framework.
 * "Modular Scale":https://github.com/scottkellum/modular-scale - "mixin that calculates the incremental values of the "modular scale":http://modularscale.com in proportion to a set size and ratio." Can be optionally used outside of Compass.
 * "Breakpoint":https://github.com/canarymason/breakpoint Media queries made simple.
+* "Toolkit":https://github.com/Snugug/toolkit - a huge collection of other plugins and small but very useful tools.
 
 h1. Sass Libraries
 
