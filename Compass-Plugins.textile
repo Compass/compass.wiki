@@ -17,16 +17,19 @@ h2. Frameworks
 * "Grid Coordinates":http://github.com/adamstac/grid-coordinates - a lightweight CSS framework for producing fixed-width grid-based layouts, based on "1KB CSS Grid":http://1kbgrid.com/ (which was loosely based on 960.gs).  Supports nested grids.
 * "GraphPaper":http://github.com/alexcabrera/graphpaper - a lightweight CSS framework for producing fixed-width grid-based layouts
 * "Baseline":http://github.com/tdreyno/compass-baseline - a CSS framework for producing grid-based layouts (up to 8 columns) with typography.  See "http://baselinecss.com/":http://baselinecss.com/.
-* "Susy":http://github.com/ericam/compass-susy-plugin - a semantic CSS framework creator. Susy is an expert at fluid grids in an elastic (or fluid, or fixed) shell that will never activate the horizontal scroll bar.
 * "Less Framework 4":https://github.com/bluntpeak/compass-less-plugin - a cross-device CSS grid system based on using inline media queries.
 * "52 Framework":https://github.com/fabiokr/compass-52-framework - an HTML5 and CSS3 ready grid framework. 
 * "Twitter Bootstrap":https://github.com/hecbuma/compass-bootstrap - Bootstrap is a toolkit from Twitter designed to kickstart development of webapps and sites. It includes base CSS and HTML for typography, forms, buttons, tables, grids, navigation, and more. And now you can add it to compass.
 * "Foundation":https://github.com/zurb/foundation-sass - Foundation is a toolkit from "ZURB":http://foundation.zurb.com/ designed to kickstart development of webapps and sites. It includes base CSS and HTML for typography, forms, buttons, grids, and more. And now you can add it to compass.
-* "Blankwork - Flexible Grid System":https://github.com/justnorris/Blankwork-Flexible-SASS-Grid-System - Blankwork is a flexible and semantic grid system. No additional markup, just pure layout. You can view more on "www.blankwork.net":http://www.blankwork.net
 * "Stitch":http://anthonyshort.github.com/stitch-css/ - Common CSS patterns in the form of mixins and classes
-* "Adaptive Grid":http://github.com/gmurphey/compass-adaptive-grid-plugin - easy fluid and adaptive grids
 
 See also [[Supported Frameworks]].
+
+h2. Dedicated grid systems
+* "Susy":http://github.com/ericam/compass-susy-plugin - a semantic CSS framework creator. Susy is an expert at fluid grids in an elastic (or fluid, or fixed) shell that will never activate the horizontal scroll bar.
+* "Salsa":https://github.com/tsi/Salsa - Salsa is a simple yet very smart and flexible fluid layout system. It uses the power of Sass to provide a lightweight and semantic output.
+* "Blankwork - Flexible Grid System":https://github.com/justnorris/Blankwork-Flexible-SASS-Grid-System - Blankwork is a flexible and semantic grid system. No additional markup, just pure layout. You can view more on "www.blankwork.net":http://www.blankwork.net
+* "Adaptive Grid":http://github.com/gmurphey/compass-adaptive-grid-plugin - easy fluid and adaptive grids
 
 h2. Colors
 * "Compass Colors":http://github.com/chriseppstein/compass-colors - for working with colors in Sass, and generating color themes
