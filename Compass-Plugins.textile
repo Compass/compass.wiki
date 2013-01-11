@@ -26,7 +26,7 @@ h2. Frameworks
 See also [[Supported Frameworks]].
 
 h2. Dedicated grid systems
-* "Susy":http://github.com/ericam/compass-susy-plugin - a semantic CSS framework creator. Susy is an expert at fluid grids in an elastic (or fluid, or fixed) shell that will never activate the horizontal scroll bar.
+* "Susy":https://github.com/ericam/susy/ - a semantic CSS framework creator. Susy is an expert at fluid grids in an elastic (or fluid, or fixed) shell that will never activate the horizontal scroll bar.
 * "Salsa":https://github.com/tsi/Salsa - Salsa is a simple yet very smart and flexible fluid layout system. It uses the power of Sass to provide a lightweight and semantic output.
 * "Blankwork - Flexible Grid System":https://github.com/justnorris/Blankwork-Flexible-SASS-Grid-System - Blankwork is a flexible and semantic grid system. No additional markup, just pure layout. You can view more on "www.blankwork.net":http://www.blankwork.net
 * "Adaptive Grid":http://github.com/gmurphey/compass-adaptive-grid-plugin - easy fluid and adaptive grids
