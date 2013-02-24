@@ -46,7 +46,7 @@ h2. Misc
 * "Slickmap":http://github.com/tdreyno/compass-slickmap - plugin for "slickmap":http://astuteo.com/slickmap/ sitemaps
 * "HTML5 Boilerplate":http://github.com/sporkd/compass-html5-boilerplate - The professional badass's base HTML/CSS/JS template for a fast, robust and future-proof site based on Paul Irish's HTML5 Boilerplate "template":http://html5boilerplate.com.
 * "Responsive Sass Gem":http://github.com/ntreadway/responsive-sass - Responsive Sass currently supports the Frameless grid, background image resizing, killing mobile zoom and works in all modern desktop/mobile browsers.
-* "normalize.css":https://github.com/jroettger/compass-normalize-plugin - the famous normalize.css framework.
+* "normalize.css":https://github.com/jzorn/compass-normalize-plugin - the famous normalize.css framework.
 * "Modular Scale":https://github.com/scottkellum/modular-scale - "mixin that calculates the incremental values of the "modular scale":http://modularscale.com in proportion to a set size and ratio." Can be optionally used outside of Compass.
 * "Breakpoint":https://github.com/canarymason/breakpoint Media queries made simple.
 * "Sassy Math":https://github.com/scottkellum/Sassy-math - Extends Compass math functions with trigonometry, logarithms, random number generation and more.
