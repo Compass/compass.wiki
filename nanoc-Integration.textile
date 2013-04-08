@@ -31,6 +31,16 @@ To filter the stylesheets using Sass and Compass, call the sass filter with Sass
 
 <pre><code>filter :sass, Compass.sass_engine_options</code></pre>
 
+If you are using nanoc's autocompiler and getting stack overflow errors, you can use this fix. 
+
+<pre><code>
+unless defined? LOADED_DEFAULT_CONFIG
+  LOADED_DEFAULT_CONFIG = true
+  require 'compass'
+  Compass.add_project_configuration 'compass/config.rb' 
+end
+</code></pre>
+
 
 h2. Nanoc Projects using the formal approach
 
