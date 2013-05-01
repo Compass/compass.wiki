@@ -49,9 +49,10 @@ h2. Misc
 * "Responsive Sass Gem":http://github.com/ntreadway/responsive-sass - Responsive Sass currently supports the Frameless grid, background image resizing, killing mobile zoom and works in all modern desktop/mobile browsers.
 * "normalize.css":https://github.com/jzorn/compass-normalize-plugin - the famous normalize.css framework.
 * "Modular Scale":https://github.com/scottkellum/modular-scale - "mixin that calculates the incremental values of the "modular scale":http://modularscale.com in proportion to a set size and ratio." Can be optionally used outside of Compass.
-* "Breakpoint":https://github.com/canarymason/breakpoint Media queries made simple.
+* "Breakpoint":https://github.com/canarymason/breakpoint - Media queries made simple.
 * "Sassy Math":https://github.com/scottkellum/Sassy-math - Extends Compass math functions with trigonometry, logarithms, random number generation and more.
 * "Toolkit":https://github.com/Snugug/toolkit - a huge collection of other plugins and small but very useful tools.
+* "Harsh":http://www.bookcasey.com/harsh/ - Randomly generated CSS3 gradients with harsh color stops—like magical diamonds.
 
 h1. Sass Libraries
 
