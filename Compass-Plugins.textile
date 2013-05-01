@@ -53,6 +53,7 @@ h2. Misc
 * "Sassy Math":https://github.com/scottkellum/Sassy-math - Extends Compass math functions with trigonometry, logarithms, random number generation and more.
 * "Toolkit":https://github.com/Snugug/toolkit - a huge collection of other plugins and small but very useful tools.
 * "Harsh":http://www.bookcasey.com/harsh/ - Randomly generated CSS3 gradients with harsh color stops—like magical diamonds.
+* "Fittext":http://www.bookcasey.com/fittext/ - Creates progressively larger media queries and font‑sizes for inflating text - no JavaScript necessary.
 
 h1. Sass Libraries
 
