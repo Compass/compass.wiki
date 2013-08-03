@@ -51,6 +51,7 @@ h2. Misc
 * "Compass Normalize":https://github.com/ksmandersen/compass-normalize - normalize.css that takes your level of legacy support into account
 * "Modular Scale":https://github.com/scottkellum/modular-scale - "mixin that calculates the incremental values of the "modular scale":http://modularscale.com in proportion to a set size and ratio." Can be optionally used outside of Compass.
 * "Breakpoint":https://github.com/canarymason/breakpoint - Media queries made simple.
+* "Breakpoint Slicer":https://github.com/lolmaus/breakpoint-slicer - A very quick and handy way to slice your media queries, based on Breakpoint.
 * "Sassy Math":https://github.com/scottkellum/Sassy-math - Extends Compass math functions with trigonometry, logarithms, random number generation and more.
 * "Toolkit":https://github.com/Snugug/toolkit - a huge collection of other plugins and small but very useful tools.
 * "Harsh":http://www.bookcasey.com/harsh/ - Randomly generated CSS3 gradients with harsh color stops—like magical diamonds.
